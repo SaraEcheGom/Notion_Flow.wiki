@@ -41,14 +41,33 @@ Estas actividades no funcionan como simples cuadernos digitales, sino como herra
 
 * _Versión Premium:_ Se puede acceder a través de un plan anual con tarifa reducida o mediante una suscripción mensual, que cuesta cerca de $9.99 USD mensuales. Esta versión proporciona acceso ilimitado, exportación a gran escala de tarjetas de estudio, manejo de referencias bibliográficas y acceso a funciones avanzadas para analizar y organizar contenido académico.
 
-**Diferencia:**  Mientras Scholarcy se enfoca en resumir y analizar documentos académicos para facilitar la comprensión individual del contenido, nuestra solución está orientada al entorno educativo escolar y a la práctica pedagógica activa. 
+**Diferencia:** A diferencia de Scholarcy, que está pensado como una herramienta de apoyo individual para estudiantes e investigadores que necesitan sintetizar información académica, nuestra propuesta se concibe como una solución institucional orientada al contexto escolar. 
 
-En lugar de limitarse a generar resúmenes o tarjetas de estudio, nuestra aplicación móvil utiliza inteligencia artificial para transformar documentos académicos en actividades educativas dinámicas, alineadas con materias específicas del colegio. 
+Scholarcy facilita la comprensión de textos mediante resúmenes automáticos y apoyo al estudio personal, mientras que nuestra aplicación forma parte de una dinámica educativa estructurada, donde intervienen directivos, docentes y estudiantes. 
 
-Además, permite que docentes y directivos carguen material, lo conviertan en ejercicios prácticos enfocados en mejorar el rendimiento estudiantil, lo asignen directamente a sus alumnos y realicen seguimiento detallado del progreso individual, convirtiendo así el contenido en una herramienta de aprendizaje y evaluación continua, y no solo en un recurso de consulta.
+El sistema no solo procesa información, sino que se integra al proceso formativo del colegio, permitiendo planificar actividades, asignarlas dentro del aula digital y monitorear el desempeño académico de manera continua, alineado con los objetivos pedagógicos de cada materia.
 
 **Imagen:** 
 
 <img src="https://github.com/user-attachments/assets/8c22b944-5c41-4718-b880-e7191de77467" width="50%" />
 
+### 3. Notion AI
+
+**Empresa:**  Notion AI es una herramienta desarrollada por Notion Labs, integrada dentro de la plataforma de productividad Notion.
+
+**Costo:** Notion AI se presenta como una función integrada en los planes de suscripción de Notion, fusionando una versión gratuita con planes pagos que proporcionan acceso a funciones avanzadas de inteligencia artificial en el espacio laboral.
+
+ * _Versión gratuita:_ Posibilita la colaboración en documentos, la organización de información y la gestión de contenido. No obstante, el acceso a las funciones integrales de inteligencia artificial es restringido o puede estar disponible únicamente como prueba.
+
+* _Versión Premium:_  Esta version necesita un plan de pago, como Business o Enterprise, cuyo precio es de aproximadamente $20 USD por usuario al mes. Esto posibilita el uso generalizado de herramientas para crear contenido, resumir automáticamente, asistir en la redacción y automatizar tareas dentro del entorno colaborativo.
+
+**Diferencia:** Aunque Notion AI fue creado como una herramienta de productividad general, enfocada en la organización, redacción, anotación y automatización dentro de un espacio colaborativo laboral, nuestro sistema está dirigido particularmente al ámbito escolar educativo. 
+
+En vez de enfocarse en la gestión de documentos y la productividad, nuestra aplicación móvil emplea inteligencia artificial para crear automáticamente actividades educativas basadas en documentos académicos. De esta manera, los directivos y maestros pueden cargar material, convertirlo en ejercicios prácticos relacionados con las materias escolares y asignar estas actividades a sus estudiantes directamente. 
+
+Asimismo, incluye el monitoreo de avances y la evaluación constante, con el propósito de mejorar el desempeño académico de los alumnos; una función que Notion AI no proporciona como característica principal.
+
+**Imagen:** 
+
+<img src="https://github.com/user-attachments/assets/ae3111ff-ca0f-47b0-b08c-3e80983f6316" width="50%" alt="image" />
 
