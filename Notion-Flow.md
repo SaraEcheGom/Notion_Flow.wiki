@@ -71,3 +71,22 @@ Asimismo, incluye el monitoreo de avances y la evaluación constante, con el pro
 
 <img src="https://github.com/user-attachments/assets/ae3111ff-ca0f-47b0-b08c-3e80983f6316" width="50%" alt="image" />
 
+### 4. Kahoot
+**Empresa:**  Es una plataforma educativa desarrollada por Kahoot! Group.
+
+**Costo:** Hoy en día, Kahoot funciona bajo un modelo freemium: proporciona una versión gratuita con funciones básicas y varias suscripciones que aumentan las posibilidades de la plataforma.
+
+ * _Versión gratuita:_ Posibilita la creación de encuestas interactivas con un número restringido de participantes y opciones de personalización. Incluye instrumentos esenciales para llevar a cabo evaluaciones de tipo trivia en tiempo real dentro del salón de clases.
+
+* _Versión Premium:_ Se puede acceder a través de una suscripción mensual o anual, cuyos precios dependen del tipo de plan. Estos formatos posibilitan un número más alto de participantes, la personalización del contenido, el uso de bancos de preguntas sofisticados, acceso a informes detallados sobre el rendimiento y herramientas complementarias para el análisis.
+
+**Diferencia:**  A pesar de que Kahoot se centra en la gamificación a través de cuestionarios interactivos elaborados por el profesor, nuestra solución incorpora inteligencia artificial para automatizar la formulación de actividades basándose en documentos académicos. 
+
+El sistema convierte el contenido educativo en ejercicios estructurados que se alinean con las asignaturas concretas de la escuela, en vez de basarse solamente en preguntas formuladas por el docente. 
+
+Adicionalmente, nuestra aplicación se enfoca en la supervisión constante del desempeño académico, lo que posibilita el seguimiento individualizado del progreso, asignaciones personalizadas y un respaldo pedagógico sostenido en el ambiente escolar; mientras que Kahoot da prioridad a las dinámicas de juego en tiempo real.
+
+**Imagen:** 
+
+<img src="https://github.com/user-attachments/assets/bd888a2f-529d-4cb5-93af-2897a843eec3" width="50%" alt="image" />
+
