@@ -41,11 +41,11 @@ El propósito del Sprint 1 es desarrollar e implementar la funcionalidad base de
 
 Este propósito se encuentra alineado con la **_Épica 1: Gestión de Usuarios y Acceso al Sistema_**, cuyo objetivo es garantizar un control de acceso basado en roles y establecer los cimientos estructurales del MVP. El incremento resultante de este sprint permitirá contar con un sistema funcional de registro e inicio de sesión con diferenciación de roles, requisito indispensable para la implementación posterior de la creación, asignación y seguimiento de actividades académicas dentro de la plataforma.
 
-**Capacidad del Sprint**
+### Capacidad del Sprint
 * **Duración:** Se estima que el desarrollo de las historias de usuario incluidas en este Sprint tendrá una duración aproximada de dos semanas.
 * **Capacidad estimada del equipo:** 23 puntos
 
-**Historias De Usuario**
+### **Historias De Usuario**
 
 **1. Crear cuenta de profesor:**
 
