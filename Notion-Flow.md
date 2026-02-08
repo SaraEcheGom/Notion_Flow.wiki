@@ -1,13 +1,13 @@
 
  ---
-# **Descripción del problema y solución**
+## **Descripción del problema y solución**
  ---
-# **Personas y roles del proyecto**
+## **Personas y roles del proyecto**
 ---
-# **Público objetivo y contexto**
+## **Público objetivo y contexto**
  ---
-# **Descripción del proceso de interacción**
+## **Descripción del proceso de interacción**
  ---
-#  **Glosario**
+##  **Glosario**
  ---
-#  **Análisis de la competencia**
+##  **Análisis de la competencia**
