@@ -3,7 +3,7 @@
 ---
 **Personas y roles del proyecto**
 ---
-** Público objetivo y contexto**
+**Público objetivo y contexto**
 ---
 **Descripción del proceso de interacción**
 ---
