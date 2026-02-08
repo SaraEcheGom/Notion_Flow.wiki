@@ -1,5 +1,18 @@
 ## Semana 1
 ### Resumen semanal
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
+Responsable | Área / Entregable | Lo que debía hacer | Lo que realizó esta semana | Bloqueos | Próximas actividades
+-- | -- | -- | -- | -- | --
+Sara Echeverri Gómez | Story Mapping, Backlog, Sprint Planning y Análisis de la Competencia | Organizar el proyecto bajo metodología ágil y planificar el sprint | Elaboró el Story Mapping del sistema (flujo general de uso), construyó el backlog con más de 20 historias de usuario agrupadas por épicas, desarrolló la planificación del Sprint 1 y realizó el análisis comparativo de la competencia (NotebookLM, Scholarcy, Notion AI y Kahoot). | No se presentaron bloqueos. | Iniciar la implementación técnica del modelo Profesor y apoyar ajustes finales de arquitectura.
+Paula Andrea Arroyave | Sección 1 – Generalidades del Proyecto | Documentar la idea general del proyecto | Redactó la descripción del problema y solución, definió personas y roles del proyecto, público objetivo, contexto del sistema, proceso de interacción y glosario de términos. | No se presentaron bloqueos. | Apoyar documentación complementaria y comenzar implementación del modelo Estudiante.
+Juan Pablo Corena | Requisitos Funcionales y Diseño de Arquitectura | Definir requerimientos del sistema y estructura técnica | Documentó cómo se identificaron los requisitos funcionales y estructuró el diseño de arquitectura del sistema, incluyendo componentes principales y bases del MVP. | No se presentaron bloqueos. | Traducir la arquitectura en estructura técnica inicial (modelo de base de datos y endpoints principales).
+Juan Carlos Muñoz | Diseño de Interfaces | Diseñar las vistas principales del sistema | Diseñó las interfaces clave de la aplicación móvil (pantalla de inicio de sesión, vista de profesor, lista de alumnos y estructura de navegación general). | No se presentaron bloqueos. | Ajustar interfaces según la arquitectura definida y preparar integración con el backend.
+
+</body></html><!--EndFragment-->
+</body>
+</html>
 
 ## Sprint 1
 El propósito del Sprint 1 es desarrollar e implementar la funcionalidad base del sistema, centrada en la gestión inicial de cuentas y la autenticación de usuarios dentro de la aplicación móvil. Durante este sprint se habilitará el acceso al sistema mediante roles diferenciados (Profesor, Estudiante y Administrador) y se definirá la estructura necesaria para la asignación de estudiantes a docentes.
