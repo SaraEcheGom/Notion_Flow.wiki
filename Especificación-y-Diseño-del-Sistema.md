@@ -1,9 +1,9 @@
-**Story Mapping**
+## **Story Mapping**
 ---
-**Requisitos funcionales**
+## **Requisitos funcionales**
 ---
-**Diseño de Arquitectura**
+## **Diseño de Arquitectura**
 ---
-**Diseño de Interfaces**
+## **Diseño de Interfaces**
 ---
-**BackLog**
+## **BackLog**
