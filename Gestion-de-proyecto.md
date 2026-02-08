@@ -42,7 +42,7 @@ _Para_ que gestionen sus alumnos y actividades
 
 * El profesor puede iniciar sesión desde la app móvil
 
-**Responsable:** Juan Carlos Muñoz
+**Responsable:** Sara Echeverri Gómez
 
 **2. Registrar estudiantes:**
 
@@ -86,7 +86,7 @@ _Para_ hacer seguimiento a su progreso
 
 **Prioridad:** Media
 
-**Estimación:** 3
+**Estimación:** 5 puntos
 
 **Tareas:**
 
@@ -103,3 +103,37 @@ _Para_ hacer seguimiento a su progreso
 * Muestra lista con nombre y grado
 
 * Permite acceder al perfil individual
+
+**Responsable:** Juan Carlos Muñoz
+
+**4. Inicio de sesión móvil:**
+
+_Como_ usuario
+
+_Quiero_ iniciar sesión desde la app
+
+_Para_ acceder a mis funciones según mi rol
+
+**Prioridad:** Alta
+
+**Estimación:** 8 Puntos
+
+**Tareas:**
+
+* Diseñar interfaz de login
+
+* Implementar endpoint de autenticación
+
+* Implementar validación de credenciales
+
+* Generar y validar token de sesión
+
+* Configurar redirección según rol
+
+**Criterios:**
+
+* Login con correo y contraseña
+
+* Redirección según rol
+
+**Responsable:** Juan Pablo Corena
