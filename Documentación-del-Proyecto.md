@@ -9,4 +9,5 @@
 ---
  **Glosario**
 ---
+
  **Análisis de la competencia**
