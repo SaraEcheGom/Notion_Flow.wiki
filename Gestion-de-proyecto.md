@@ -7,7 +7,7 @@ Paula Andrea Arroyave | Generalidades del Proyecto | Documentar la idea general 
 Juan Pablo Corena | Requisitos Funcionales y Diseño de Arquitectura | Definir requerimientos del sistema y estructura técnica | Documentó cómo se identificaron los requisitos funcionales y estructuró el diseño de arquitectura del sistema, incluyendo componentes principales y bases del MVP. | No se presentaron bloqueos. | Traducir la arquitectura en estructura técnica inicial.
 Juan Carlos Muñoz | Diseño de Interfaces | Diseñar las vistas principales del sistema | Diseñó las interfaces clave de la aplicación móvil (pantalla de inicio de sesión, vista de profesor, lista de alumnos y estructura de navegación general). | No se presentaron bloqueos. | Ajustar interfaces según la arquitectura definida y preparar integración con el backend.
 
-## Retrospectiva
+### Retrospectiva
 * **_Objetivo:_** Poner en marcha la funcionalidad base del sistema, estableciendo la gestión de usuarios, autenticación y la planificación del MVP, incluyendo documentación inicial, Story Mapping, backlog, diseño de interfaces y análisis de la competencia.
 
 * _**Lo que fue bien:**_
