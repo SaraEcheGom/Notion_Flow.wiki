@@ -128,25 +128,25 @@ Fuera de alcance del MVP (para futuras versiones):
 - RNF-09: Accesibilidad básica: tamaños de letra, contraste y navegación clara.
 
 #### *Mantenibilidad*
-_ RNF-10: Arquitectura modular por servicios/módulos (quizzes, apuntes, IA, etc.).
-_ RNF-11: Logging y manejo de errores estandarizado para facilitar soporte.
+- RNF-10: Arquitectura modular por servicios/módulos (quizzes, apuntes, IA, etc.).
+- RNF-11: Logging y manejo de errores estandarizado para facilitar soporte.
 
 
 ### *Modelado del dominio*
 #### *Entidades principales*
-Usuario (id, nombre, email, rol, estado)
-Curso/Grupo (id, nombre, grado, año)
-Matrícula (id, idEstudiante, idCurso)
-Tema (id, idCurso, título, descripción, fechaPublicación)
-Recurso (id, idTema, tipo, url/archivo)
-Quiz (id, idTema, título, tiempo, intentosMax, estado)
-Pregunta (id, idQuiz, tipo, enunciado, opciones, respuestaCorrecta, explicación)
-IntentoQuiz (id, idQuiz, idEstudiante, inicio, fin, puntaje)
-Respuesta (id, idIntento, idPregunta, respuesta, correcta)
-Apunte (id, idEstudiante, idTema, título, contenido, fecha)
-AdjuntoApunte (id, idApunte, url, tipo)
-ChatIA (id, idEstudiante, idTema, fecha)
-MensajeIA (id, idChatIA, rolMensaje, contenido, timestamp)
+- Usuario (id, nombre, email, rol, estado)
+- Curso/Grupo (id, nombre, grado, año)
+- Matrícula (id, idEstudiante, idCurso)
+- Tema (id, idCurso, título, descripción, fechaPublicación)
+- Recurso (id, idTema, tipo, url/archivo)
+- Quiz (id, idTema, título, tiempo, intentosMax, estado)
+- Pregunta (id, idQuiz, tipo, enunciado, opciones, respuestaCorrecta, explicación)
+- IntentoQuiz (id, idQuiz, idEstudiante, inicio, fin, puntaje)
+- Respuesta (id, idIntento, idPregunta, respuesta, correcta)
+- Apunte (id, idEstudiante, idTema, título, contenido, fecha)
+- AdjuntoApunte (id, idApunte, url, tipo)
+- ChatIA (id, idEstudiante, idTema, fecha)
+- MensajeIA (id, idChatIA, rolMensaje, contenido, timestamp)
 
 #### *Relacionamiento*
 
@@ -162,50 +162,47 @@ MensajeIA (id, idChatIA, rolMensaje, contenido, timestamp)
 #### *Clientes*
 
 - App móvil (Estudiante/Profesor)
-Funciones: ver temas, hacer quizzes, apuntes, chat IA, notificaciones.
-Tecnología sugerida: 
+  - Funciones: ver temas, hacer quizzes, apuntes, chat IA, notificaciones.
+  - Tecnología sugerida: 
 
 - Panel web (Profesor/Admin)
-Funciones: crear temas/quizzes, ver reportes, gestión básica.
-Tecnología sugerida:
+  - Funciones: crear temas/quizzes, ver reportes, gestión básica.
+  - Tecnología sugerida:
 
 #### *Backend (servicios/módulos)*
 
 - API Backend (Gateway)
-Expone endpoints y enruta a módulos (REST).
-Tech sugerida: 
+  - Expone endpoints y enruta a módulos (REST).
+  - Tech sugerida: 
 
 - Auth/RBAC
-Login, tokens, permisos por rol.
+  - Login, tokens, permisos por rol.
 
 - Servicio Académico
-Cursos, matrículas, temas, recursos.
+  - Cursos, matrículas, temas, recursos.
 
 - Servicio de Quizzes
-Creación de quizzes, banco de preguntas, intentos, calificación automática (selección múltiple/VF).
+  - Creación de quizzes, banco de preguntas, intentos, calificación automática (selección múltiple/VF).
 
 - Servicio de Apuntes
-CRUD de apuntes, adjuntos, búsqueda.
+  - CRUD de apuntes, adjuntos, búsqueda.
 
 - Servicio IA 
-Construye contexto (tema + recursos autorizados) y consulta el modelo.
-Aplica reglas: modo evaluación, límites de uso, filtros.
+  - Construye contexto (tema + recursos autorizados) y consulta el modelo.
+  - Aplica reglas: modo evaluación, límites de uso, filtros.
 
 - Servicio de Analítica
-Progreso por tema, desempeño, reportes exportables.
+  - Progreso por tema, desempeño, reportes exportables.
 
 - Servicio de Notificaciones
-Maneja push y bandeja interna.
+  - Maneja push y bandeja interna.
 
 #### *Infraestructura*
 
-Base de datos relacional: PostgreSQL.
-
-Almacenamiento de archivos: 
-
-Notificaciones PUSH: 
-
-Proveedor IA: 
+- Base de datos relacional: PostgreSQL.
+- Almacenamiento de archivos: 
+- Notificaciones PUSH: 
+- Proveedor IA: 
 
 
 ### *Diagrama de componentes del sistema*
