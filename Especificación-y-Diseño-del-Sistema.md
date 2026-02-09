@@ -45,7 +45,7 @@
 
 ### *RF-08. Notificaciones*
 - RF-29: El sistema debe enviar notificaciones cuando se publique un nuevo tema.
-- RF-30: El sistema debe enviar notificaciones cuando se publique un nuevo quiz.
+- RF-30: El sistema debe enviar notificaciones cuando se publique una nueva evaluación.
 
 ## **Diseño de Arquitectura**
 ---
