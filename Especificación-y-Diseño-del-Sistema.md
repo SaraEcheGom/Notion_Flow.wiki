@@ -1,4 +1,11 @@
 ## **Story Mapping**
+
+[Mapa](https://www.figma.com/board/MxfJiYUImtVD5JS5bno0Wi/User-Story-Mapping?node-id=0-1&t=6zNAu21J9c179cwO-1)
+
+****Vista previa:****
+
+<img src="https://github.com/user-attachments/assets/c473308c-7e26-4f5a-8adf-4dda902a9330" width="50%" alt="image" />
+
 ---
 ## **Requisitos funcionales**
 ### *RF-1. Autenticación y gestión de usuarios*
