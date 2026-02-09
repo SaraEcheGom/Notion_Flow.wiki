@@ -1,25 +1,25 @@
 ## **Story Mapping**
 ---
 ## **Requisitos funcionales**
-### *RF-01. Autenticación y gestión de usuarios*
+### *RF-1. Autenticación y gestión de usuarios*
 - RF-01: El sistema debe permitir el inicio de sesión mediante correo/usuario institucional y contraseña.
 - RF-02: El sistema debe permitir la recuperación de contraseña a través de correo.
 - RF-03: El sistema debe manejar roles: Estudiante, Profesor y Administrador.
 - RF-04: El sistema debe aplicar control de acceso por rol (RBAC) para limitar acciones y acceso a información.
 - RF-05: El sistema debe permitir al usuario actualizar su perfil (nombre, foto, grado/curso).
 
-### *RF-02. Gestión de cursos, grupos y temas (Profesor)*
+### *RF-2. Gestión de cursos, grupos y temas (Profesor)*
 - RF-06: El profesor debe poder crear y administrar cursos/grupos.
 - RF-07: El profesor debe poder publicar temas de clase con título, descripción y fecha.
 - RF-08: El profesor debe poder adjuntar recursos a un tema (PDF, enlaces, imágenes).
 - RF-09: El profesor debe poder editar o archivar temas previamente publicados.
 
-### *RF-03. Visualización de contenidos (Estudiante)*
+### *RF-3. Visualización de contenidos (Estudiante)*
 - RF-10: El estudiante debe poder ver los temas asociados a sus cursos/grupos.
 - RF-11: El estudiante debe poder acceder a los recursos publicados por el profesor.
 - RF-12: El estudiante debe poder marcar temas como pendiente, en progreso o completado.
 
-### *RF-04. Quizzes y evaluaciones*
+### *RF-4. Quizzes y evaluaciones*
 - RF-13: El profesor debe poder crear quizzes asociados a un tema con: duración, número de intentos y fecha de cierre.
 - RF-14: El sistema debe soportar preguntas tipo: opción múltiple, verdadero/falso y respuesta corta.
 - RF-15: El estudiante debe poder presentar quizzes desde la app móvil.
@@ -28,16 +28,16 @@
 - RF-18: El estudiante debe poder ver el historial de intentos (fecha, puntaje, número de intento).
 - RF-19: El profesor debe poder consultar resultados por evaluación y por estudiante.
 
-### *RF-05. Apuntes del estudiante*
+### *RF-5. Apuntes del estudiante*
 - RF-20: El estudiante debe poder crear, editar y eliminar apuntes asociados a un tema.
 - RF-21: El estudiante debe poder adjuntar archivos a apuntes (imágenes/PDF).
 
-### *RF-06. Seguimiento y control del profesor*
+### *RF-6. Seguimiento y control del profesor*
 - RF-22: El sistema debe ofrecer al profesor un dashboard del curso con: progreso por tema, promedio de quizzes y participación.
 - RF-23: El profesor debe poder ver el detalle por estudiante: puntajes, intentos y progreso.
 - RF-24: El profesor debe poder exportar reportes por curso (CSV/PDF).
 
-### *RF-07. Administración del sistema*
+### *RF-7. Administración del sistema*
 - RF-25: El administrador debe poder crear, editar, desactivar o eliminar usuarios.
 - RF-26: El administrador debe poder asignar roles y permisos.
 - RF-27: El administrador debe poder crear y administrar cursos/grupos.
@@ -47,22 +47,21 @@
 - RF-31: El administrador debe poder consultar reportes globales por curso/grado.
 - RF-32: El sistema debe permitir al administrador ver un registro de auditoría (quién hizo qué cambios y cuándo).
 
-
-### *RF-08. Asistente de IA*
+### *RF-8. Asistente de IA*
 - RF-33: El estudiante debe poder chatear con la IA sobre un tema específico.
 - RF-34: La IA debe responder usando contexto del tema y recursos.
 - RF-35: La IA debe poder explicar conceptos, dar ejemplos y generar preguntas de práctica.
 - RF-36: El sistema debe guardar el historial del chat.
 
-### *RF-09. Gamificación (Insignias)*
-- RF-47: El sistema debe otorgar automáticamente insignias a estudiantes cuando cumplan los criterios definidos.
+### *RF-9. Gamificación (Insignias)*
+- RF-37: El sistema debe otorgar automáticamente insignias a estudiantes cuando cumplan los criterios definidos.
 - RF-38: El estudiante debe poder ver su lista de insignias obtenidas y las disponibles.
 - RF-39: El profesor/admin debe poder consultar qué insignias ha obtenido un estudiante.
 - RF-40: El profesor/admin debe poder habilitar o deshabilitar insignias por curso/grupo.
 
 ### *RF-10. Notificaciones*
 - RF-41: El sistema debe enviar notificaciones cuando se publique un nuevo tema.
-- RF-42: El sistema debe enviar notificaciones cuando se publique una nueva evaluación.
+- RF-42: El sistema debe enviar notificaciones cuando se publique un nuevo quiz.
 - RF-43: El sistema debe enviar notificaciones cuando se obtenga una insignia.
 
 
@@ -72,7 +71,7 @@ El MVP consiste en una app móvil educativa para un colegio, donde:
 
 Estudiante puede:
 - Ver temas publicados por el profesor.
-- Realizar quizzes (selección múltiple / V-F / preguntas abiertas).
+- Realizar quizzes (selección múltiple / V-F / preguntas abiertas(calificables por el profesor)).
 - Crear y organizar apuntes por tema.
 - Recibir apoyo mediante un chat con IA por tema.
 
@@ -120,7 +119,7 @@ Fuera de alcance del MVP (para futuras versiones):
 
 #### *Rendimiento y disponibilidad*
 - RNF-05: Operaciones comunes deben responder < 2s (95% de las veces).
-- RNF-06: Quizzes deben soportar picos de 150+ estudiantes simultáneos por curso/grado.
+- RNF-06: Quizzes deben soportar picos de 200+ estudiantes simultáneos por curso/grado.
 - RNF-07: Disponibilidad objetivo: 99% en horario escolar.
 
 #### *Usabilidad y accesibilidad*
@@ -130,6 +129,9 @@ Fuera de alcance del MVP (para futuras versiones):
 #### *Mantenibilidad*
 - RNF-10: Arquitectura modular por servicios/módulos (quizzes, apuntes, IA, etc.).
 - RNF-11: Logging y manejo de errores estandarizado para facilitar soporte.
+
+#### *Privacidad*
+- RNF-12: La IA no debe exponer información personal ni mezclar datos entre estudiantes.
 
 
 ### *Modelado del dominio*
@@ -152,7 +154,7 @@ Fuera de alcance del MVP (para futuras versiones):
 
 - Curso 1—N Tema
 - Tema 1—N Quiz 1—N Pregunta
-- Estudiante N—N Curso 
+- Estudiante N—N Curso (matrícula) 
 - Estudiante 1—N IntentoQuiz 1—N Respuesta
 - Estudiante 1—N Apunte 1—N AdjuntoApunte
 - Estudiante 1—N ChatIA 1—N MensajeIA
