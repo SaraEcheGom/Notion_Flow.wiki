@@ -110,6 +110,108 @@ Fuera de alcance del MVP (para futuras versiones):
 - Quizzes/intentos: miles de registros.
 - Adjuntos (PDF/imágenes): 10–100 GB (según cantidad de material).
 
+
+### *Requisitos no funcionales*
+#### *Seguridad y privacidad*
+- RNF-01: Toda comunicación debe ir por HTTPS/TLS.
+- RNF-02: Autenticación con tokens (JWT o equivalente) y control de acceso por rol (RBAC).
+- RNF-03: Contraseñas almacenadas con hash seguro.
+- RNF-04: Registrar auditoría para acciones críticas (crear/editar quiz, cambios de rol, publicación de temas).
+
+#### *Rendimiento y disponibilidad*
+- RNF-05: Operaciones comunes deben responder < 2s (95% de las veces).
+- RNF-06: Quizzes deben soportar picos de 150+ estudiantes simultáneos por curso/grado.
+- RNF-07: Disponibilidad objetivo: 99% en horario escolar.
+
+#### *Usabilidad y accesibilidad*
+- RNF-08: Flujo “hacer quiz” debe ser directo (máx. 3 pasos desde el tema).
+- RNF-09: Accesibilidad básica: tamaños de letra, contraste y navegación clara.
+
+#### *Mantenibilidad*
+_ RNF-10: Arquitectura modular por servicios/módulos (quizzes, apuntes, IA, etc.).
+_ RNF-11: Logging y manejo de errores estandarizado para facilitar soporte.
+
+
+### *Modelado del dominio*
+#### *Entidades principales*
+Usuario (id, nombre, email, rol, estado)
+Curso/Grupo (id, nombre, grado, año)
+Matrícula (id, idEstudiante, idCurso)
+Tema (id, idCurso, título, descripción, fechaPublicación)
+Recurso (id, idTema, tipo, url/archivo)
+Quiz (id, idTema, título, tiempo, intentosMax, estado)
+Pregunta (id, idQuiz, tipo, enunciado, opciones, respuestaCorrecta, explicación)
+IntentoQuiz (id, idQuiz, idEstudiante, inicio, fin, puntaje)
+Respuesta (id, idIntento, idPregunta, respuesta, correcta)
+Apunte (id, idEstudiante, idTema, título, contenido, fecha)
+AdjuntoApunte (id, idApunte, url, tipo)
+ChatIA (id, idEstudiante, idTema, fecha)
+MensajeIA (id, idChatIA, rolMensaje, contenido, timestamp)
+
+#### *Relacionamiento*
+
+Curso 1—N Tema
+Tema 1—N Quiz 1—N Pregunta
+Estudiante N—N Curso 
+Estudiante 1—N IntentoQuiz 1—N Respuesta
+Estudiante 1—N Apunte 1—N AdjuntoApunte
+Estudiante 1—N ChatIA 1—N MensajeIA
+
+
+### *Descripción de los componentes*
+#### *Clientes*
+
+- App móvil (Estudiante/Profesor)
+Funciones: ver temas, hacer quizzes, apuntes, chat IA, notificaciones.
+Tecnología sugerida: 
+
+- Panel web (Profesor/Admin)
+Funciones: crear temas/quizzes, ver reportes, gestión básica.
+Tecnología sugerida:
+
+#### *Backend (servicios/módulos)*
+
+- API Backend (Gateway)
+Expone endpoints y enruta a módulos (REST).
+Tech sugerida: 
+
+- Auth/RBAC
+Login, tokens, permisos por rol.
+
+- Servicio Académico
+Cursos, matrículas, temas, recursos.
+
+- Servicio de Quizzes
+Creación de quizzes, banco de preguntas, intentos, calificación automática (selección múltiple/VF).
+
+- Servicio de Apuntes
+CRUD de apuntes, adjuntos, búsqueda.
+
+- Servicio IA 
+Construye contexto (tema + recursos autorizados) y consulta el modelo.
+Aplica reglas: modo evaluación, límites de uso, filtros.
+
+- Servicio de Analítica
+Progreso por tema, desempeño, reportes exportables.
+
+- Servicio de Notificaciones
+Maneja push y bandeja interna.
+
+#### *Infraestructura*
+
+Base de datos relacional: PostgreSQL.
+
+Almacenamiento de archivos: 
+
+Notificaciones PUSH: 
+
+Proveedor IA: 
+
+
+### *Diagrama de componentes del sistema*
+
+<img width="1398" height="506" alt="imagen_2026-02-09_135826850" src="https://github.com/user-attachments/assets/d85ea711-4162-4d2b-a079-d492d804280d" />
+
 ## **Diseño de Interfaces**
 ---
 ## **BackLog**
