@@ -220,6 +220,13 @@ Fuera de alcance del MVP (para futuras versiones):
 <img width="1398" height="506" alt="imagen_2026-02-09_135826850" src="https://github.com/user-attachments/assets/d85ea711-4162-4d2b-a079-d492d804280d" />
 
 ## **Diseño de Interfaces**
+[MockUp](https://www.figma.com/design/bN4ODPPfAi0rlXCKWmsyS3/Notequest2.0?node-id=0-1&t=yaAIfiPD6axZaVWg-1)
+
+**Vista previa:**
+
+<img src="https://github.com/user-attachments/assets/d806e20a-3a90-4f03-9e54-6e2e284b2ad2" width="50%" alt="image" />
+<img src="https://github.com/user-attachments/assets/5a9e3dfa-bbf7-4976-a1c1-41265573cbc2" width="50%" alt="image" />
+
 ---
 ## **BackLog**
 [Proyecto](https://github.com/users/SaraEcheGom/projects/5/views/1)
