@@ -116,22 +116,23 @@ Fuera de alcance del MVP (para futuras versiones):
 - RNF-02: Autenticación con tokens (JWT o equivalente) y control de acceso por rol (RBAC).
 - RNF-03: Contraseñas almacenadas con hash seguro.
 - RNF-04: Registrar auditoría para acciones críticas (crear/editar quiz, cambios de rol, publicación de temas).
+- RNF-05: La IA no debe exponer información personal ni mezclar datos entre estudiantes.
 
 #### *Rendimiento y disponibilidad*
-- RNF-05: Operaciones comunes deben responder < 2s (95% de las veces).
-- RNF-06: Quizzes deben soportar picos de 200+ estudiantes simultáneos por curso/grado.
-- RNF-07: Disponibilidad objetivo: 99% en horario escolar.
+- RNF-06: Operaciones comunes deben responder < 2s (95% de las veces).
+- RNF-07: Quizzes deben soportar picos de 200+ estudiantes simultáneos por curso/grado.
+- RNF-08: Disponibilidad objetivo: 99% en horario escolar.
 
 #### *Usabilidad y accesibilidad*
-- RNF-08: Flujo “hacer quiz” debe ser directo (máx. 3 pasos desde el tema).
-- RNF-09: Accesibilidad básica: tamaños de letra, contraste y navegación clara.
+- RNF-09: Flujo “hacer quiz” debe ser directo (máx. 3 pasos desde el tema).
+- RNF-10: Accesibilidad básica: tamaños de letra, contraste y navegación clara.
 
 #### *Mantenibilidad*
-- RNF-10: Arquitectura modular por servicios/módulos (quizzes, apuntes, IA, etc.).
-- RNF-11: Logging y manejo de errores estandarizado para facilitar soporte.
+- RNF-11: Arquitectura modular por servicios/módulos (quizzes, apuntes, IA, etc.).
+- RNF-12: Logging y manejo de errores estandarizado para facilitar soporte.
 
-#### *Privacidad*
-- RNF-12: La IA no debe exponer información personal ni mezclar datos entre estudiantes.
+
+
 
 
 ### *Modelado del dominio*
