@@ -37,15 +37,26 @@
 - RF-23: El profesor debe poder ver el detalle por estudiante: puntajes, intentos y progreso.
 - RF-24: El profesor debe poder exportar reportes por curso (CSV/PDF).
 
-### *RF-07. Asistente de IA*
-- RF-25: El estudiante debe poder chatear con la IA sobre un tema específico.
-- RF-26: La IA debe responder usando contexto del tema y recursos.
-- RF-27: La IA debe poder explicar conceptos, dar ejemplos y generar preguntas de práctica.
-- RF-28: El sistema debe guardar el historial del chat.
+### *RF-07. Administración del sistema*
+- RF-25: El administrador debe poder crear, editar, desactivar o eliminar usuarios.
+- RF-26: El administrador debe poder asignar roles y permisos.
+- RF-27: El administrador debe poder crear y administrar cursos/grupos.
+- RF-28: El administrador debe poder matricular o desmatricular estudiantes en cursos/grupos.
+- RF-29: El administrador debe poder asignar profesores a cursos/grupos.
+- RF-30: El administrador debe poder configurar parámetros del sistema: intentos máximos, políticas de IA.
+- RF-31: El administrador debe poder consultar reportes globales por curso/grado.
+- RF-32: El sistema debe permitir al administrador ver un registro de auditoría (quién hizo qué cambios y cuándo).
 
-### *RF-08. Notificaciones*
-- RF-29: El sistema debe enviar notificaciones cuando se publique un nuevo tema.
-- RF-30: El sistema debe enviar notificaciones cuando se publique una nueva evaluación.
+
+### *RF-08. Asistente de IA*
+- RF-33: El estudiante debe poder chatear con la IA sobre un tema específico.
+- RF-34: La IA debe responder usando contexto del tema y recursos.
+- RF-35: La IA debe poder explicar conceptos, dar ejemplos y generar preguntas de práctica.
+- RF-36: El sistema debe guardar el historial del chat.
+
+### *RF-09. Notificaciones*
+- RF-37: El sistema debe enviar notificaciones cuando se publique un nuevo tema.
+- RF-38: El sistema debe enviar notificaciones cuando se publique una nueva evaluación.
 
 ## **Diseño de Arquitectura**
 ---
