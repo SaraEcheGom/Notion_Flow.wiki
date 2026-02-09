@@ -54,12 +54,62 @@
 - RF-35: La IA debe poder explicar conceptos, dar ejemplos y generar preguntas de práctica.
 - RF-36: El sistema debe guardar el historial del chat.
 
-### *RF-09. Notificaciones*
-- RF-37: El sistema debe enviar notificaciones cuando se publique un nuevo tema.
-- RF-38: El sistema debe enviar notificaciones cuando se publique una nueva evaluación.
+### *RF-09. Gamificación (Insignias)*
+- RF-47: El sistema debe otorgar automáticamente insignias a estudiantes cuando cumplan los criterios definidos.
+- RF-38: El estudiante debe poder ver su lista de insignias obtenidas y las disponibles.
+- RF-39: El profesor/admin debe poder consultar qué insignias ha obtenido un estudiante.
+- RF-40: El profesor/admin debe poder habilitar o deshabilitar insignias por curso/grupo.
+
+### *RF-10. Notificaciones*
+- RF-41: El sistema debe enviar notificaciones cuando se publique un nuevo tema.
+- RF-42: El sistema debe enviar notificaciones cuando se publique una nueva evaluación.
+- RF-43: El sistema debe enviar notificaciones cuando se obtenga una insignia.
+
 
 ## **Diseño de Arquitectura**
----
+### *Alcance*
+El MVP consiste en una app móvil educativa para un colegio, donde:
+
+Estudiante puede:
+- Ver temas publicados por el profesor.
+- Realizar quizzes (selección múltiple / V-F / preguntas abiertas).
+- Crear y organizar apuntes por tema.
+- Recibir apoyo mediante un chat con IA por tema.
+
+Profesor puede:
+- Crear cursos/grupos.
+- Publicar temas y recursos.
+- Crear quizzes por tema.
+- Ver control y seguimiento (puntajes, intentos, progreso).
+
+Administrador puede:
+- Gestionar usuarios, cursos, roles y habilitación de módulos (IA, quizzes, etc.).
+
+Fuera de alcance del MVP (para futuras versiones):
+- Gamificación avanzada (más allá de insignias básicas).
+- Videollamadas o clases en vivo.
+- Integración con plataformas externas del colegio (LMS).
+- Calificación automática de preguntas abiertas con IA.
+
+
+### *Dimensiones estimadas del sistema*
+#### *Usuarios esperados:*
+- 300–1500 estudiantes
+- 20–100 profesores
+- 1–5 administradores
+
+#### *Concurrencia estimada (pico):*
+- 100–300 estudiantes conectados simultáneamente (quizzes en horario de clase)
+
+#### *Carga estimada:*
+- 10–40 solicitudes/segundo en uso normal
+- 50–120 solicitudes/segundo en picos (inicio/cierre de quiz)
+- IA: 1–5 solicitudes/segundo (depende del uso del chat)
+
+#### *Almacenamiento (aprox. anual):*
+- Quizzes/intentos: miles de registros.
+- Adjuntos (PDF/imágenes): 10–100 GB (según cantidad de material).
+
 ## **Diseño de Interfaces**
 ---
 ## **BackLog**
