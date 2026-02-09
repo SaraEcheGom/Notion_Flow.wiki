@@ -150,12 +150,12 @@ MensajeIA (id, idChatIA, rolMensaje, contenido, timestamp)
 
 #### *Relacionamiento*
 
-Curso 1—N Tema
-Tema 1—N Quiz 1—N Pregunta
-Estudiante N—N Curso 
-Estudiante 1—N IntentoQuiz 1—N Respuesta
-Estudiante 1—N Apunte 1—N AdjuntoApunte
-Estudiante 1—N ChatIA 1—N MensajeIA
+- Curso 1—N Tema
+- Tema 1—N Quiz 1—N Pregunta
+- Estudiante N—N Curso 
+- Estudiante 1—N IntentoQuiz 1—N Respuesta
+- Estudiante 1—N Apunte 1—N AdjuntoApunte
+- Estudiante 1—N ChatIA 1—N MensajeIA
 
 
 ### *Descripción de los componentes*
