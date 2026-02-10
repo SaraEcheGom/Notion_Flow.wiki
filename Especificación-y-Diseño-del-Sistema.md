@@ -173,46 +173,68 @@ Fuera de alcance del MVP (para futuras versiones):
 
 - App móvil (Estudiante/Profesor)
   - Funciones: ver temas, hacer quizzes, apuntes, chat IA, notificaciones.
-  - Tecnología sugerida: 
+  - Tecnología sugerida: .NET MAUI
 
 - Panel web (Profesor/Admin)
   - Funciones: crear temas/quizzes, ver reportes, gestión básica.
-  - Tecnología sugerida:
+  - Tecnología sugerida: ASP.NET Core (.NET)
 
 #### *Backend (servicios/módulos)*
 
 - API Backend (Gateway)
   - Expone endpoints y enruta a módulos (REST).
-  - Tech sugerida: 
+  - Tech sugerida: ASP.NET Core Web API (.NET) 
 
 - Auth/RBAC
   - Login, tokens, permisos por rol.
+  - Tech sugerida: 
+   - ASP.NET Identity + JWT (.NET)
+   - Firebase Authentication 
 
 - Servicio Académico
   - Cursos, matrículas, temas, recursos.
+  - Tech sugerida: 
+   - NET (ASP.NET Core)
+   - Entity Framework Core + PostgreSQL
 
 - Servicio de Quizzes
   - Creación de quizzes, banco de preguntas, intentos, calificación automática (selección múltiple/VF).
+  - Tech sugerida: 
+   - .NET (ASP.NET Core)
+   - Entity Framework Core
 
 - Servicio de Apuntes
   - CRUD de apuntes, adjuntos, búsqueda.
+  - Tech sugerida: 
+   - .NET (ASP.NET Core)
+   - Firebase Storage
 
 - Servicio IA 
   - Construye contexto (tema + recursos autorizados) y consulta el modelo.
   - Aplica reglas: modo evaluación, límites de uso, filtros.
+  - Tech sugerida: 
+   - .NET
+   - Integración con proveedor IA externo
 
 - Servicio de Analítica
   - Progreso por tema, desempeño, reportes exportables.
+  - Tech sugerida: 
+   - .NET (ASP.NET Core)
+   - PostgreSQL
+
 
 - Servicio de Notificaciones
   - Maneja push y bandeja interna.
+  - Tech sugerida: 
+   - .NET (ASP.NET Core)
+   - Firebase Cloud Messaging (FCM)
 
 #### *Infraestructura*
 
 - Base de datos relacional: PostgreSQL.
-- Almacenamiento de archivos: 
-- Notificaciones PUSH: 
-- Proveedor IA: 
+- Almacenamiento de archivos: Firebase Storage 
+- Notificaciones PUSH: Firebase Messaging
+- Proveedor IA: API externa
 
 
 ### *Diagrama de componentes del sistema*
