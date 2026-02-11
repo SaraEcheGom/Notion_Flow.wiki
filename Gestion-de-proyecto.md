@@ -34,6 +34,9 @@ Juan Carlos Muñoz | Diseño de Interfaces | Diseñar las vistas principales del
   * Detallar cada historia de usuario con criterios de aceptación y estimaciones precisas antes de comenzar su desarrollo.
 
   * Iniciar tareas de backend en paralelo con ajustes de diseño para preparar la integración con las interfaces.
+
+<img width="1863" height="834" alt="image" src="https://github.com/user-attachments/assets/98114d95-8d62-42df-bc4e-d918d868bf4e" />
+
  
 ---
 ## Sprint 1
