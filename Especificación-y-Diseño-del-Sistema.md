@@ -93,8 +93,6 @@ Administrador puede:
 
 Fuera de alcance del MVP (para futuras versiones):
 - Gamificación avanzada (más allá de insignias básicas).
-- Videollamadas o clases en vivo.
-- Integración con plataformas externas del colegio (LMS).
 - Calificación automática de preguntas abiertas con IA.
 
 
