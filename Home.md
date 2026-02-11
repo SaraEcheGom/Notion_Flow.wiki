@@ -27,6 +27,8 @@ La aplicación está pensada para dispositivos móviles y computadores, con una 
 
 El sistema está dirigido a estudiantes de educación básica y media (entre 10 y 17 años) de un colegio ubicado en un corregimiento, donde no existen plataformas educativas digitales como Moodle o Google Classroom.
 
+<img width="372" height="244" alt="Captura de pantalla 2026-02-11 a la(s) 2 16 11 p  m" src="https://github.com/user-attachments/assets/35c9e84f-6d59-4959-bf35-e701ebb47d06" />
+
 ### Tipos de usuarios
 - Estudiantes que necesitan organizar sus apuntes digitalmente.
 - Estudiantes que desean practicar mediante cuestionarios automáticos.
