@@ -18,8 +18,8 @@ La aplicación está pensada para dispositivos móviles y computadores, con una 
 |------------|-----------|---------------------|
 | Sara Echeverri Gómez | Product Owner | Representa las necesidades de los usuarios finales, define los requerimientos y prioriza las funcionalidades del sistema. |
 | Paula Andrea Arroyave | Scrum Master | Coordina el proceso ágil, organiza las reuniones del equipo y asegura el cumplimiento de la metodología Scrum. |
-| Juan Pablo Corena | Developer | Desarrolla funcionalidades del sistema y participa en la lógica del backend. |
-| Juan Carlos Muñoz | Developer | Se encarga del desarrollo de la interfaz y la experiencia de usuario. |
+| Juan Carlos Muñoz | Developer | Desarrolla funcionalidades del sistema y participa en la lógica del backend. |
+| Juan Pablo Corena | Developer | Se encarga del desarrollo de la interfaz y la experiencia de usuario. |
 
 ---
 
