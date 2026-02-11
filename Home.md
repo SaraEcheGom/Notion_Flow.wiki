@@ -1,13 +1,86 @@
- ---
-## **Descripción del problema y solución**
- ---
-## **Personas y roles del proyecto**
+# Sección 1. Generalidades del Proyecto
+
+## 1.1. Descripción del problema y su solución software
+
+En muchas instituciones educativas ubicadas en corregimientos, los estudiantes no cuentan con plataformas digitales que les ayuden a organizar sus apuntes, repasar contenidos o evaluar su aprendizaje. A diferencia de otros colegios que utilizan herramientas como Moodle o Google Classroom, estos entornos dependen principalmente de cuadernos físicos, lo que dificulta el acceso a la información y la práctica constante.
+
+Esta situación afecta el rendimiento académico, ya que los estudiantes no tienen un sistema centralizado para estudiar, generar ejercicios o revisar su progreso.
+
+Notion Flow es una aplicación educativa diseñada para cubrir esta necesidad. Su propósito es permitir a los estudiantes crear, organizar y mejorar sus apuntes mediante inteligencia artificial, además de generar cuestionarios automáticos que refuercen el aprendizaje.
+
+La aplicación está pensada para dispositivos móviles y computadores, con una interfaz simple y adaptada a estudiantes de colegio. Con su implementación, se busca mejorar la organización del estudio, fomentar la práctica autónoma y contribuir al aumento del rendimiento académico institucional.
+
 ---
-## **Público objetivo y contexto**
- ---
-## **Descripción del proceso de interacción**
- ---
-##  **Glosario**
+
+## 1.2. Personas y roles del proyecto
+
+| Integrante | Rol Scrum | Descripción del rol |
+|------------|-----------|---------------------|
+| Sara Echeverri Gómez | Product Owner | Representa las necesidades de los usuarios finales, define los requerimientos y prioriza las funcionalidades del sistema. |
+| Paula Andrea Arroyave | Scrum Master | Coordina el proceso ágil, organiza las reuniones del equipo y asegura el cumplimiento de la metodología Scrum. |
+| Juan Pablo Corena | Developer | Desarrolla funcionalidades del sistema y participa en la lógica del backend. |
+| Juan Carlos Muñoz | Developer | Se encarga del desarrollo de la interfaz y la experiencia de usuario. |
+
+---
+
+## 1.3. Público objetivo y contexto
+
+El sistema está dirigido a estudiantes de educación básica y media (entre 10 y 17 años) de un colegio ubicado en un corregimiento, donde no existen plataformas educativas digitales como Moodle o Google Classroom.
+
+### Tipos de usuarios
+- Estudiantes que necesitan organizar sus apuntes digitalmente.
+- Estudiantes que desean practicar mediante cuestionarios automáticos.
+- Docentes que orientan el uso de la aplicación en el aula.
+
+### Contexto de uso
+- Instituciones educativas con acceso limitado a plataformas tecnológicas.
+- Uso dentro y fuera del salón de clases.
+- Acceso desde teléfonos móviles o computadores.
+
+### Impacto esperado
+- Mejor organización del material académico.
+- Mayor práctica autónoma por parte de los estudiantes.
+- Incremento del rendimiento académico de la institución.
+- Introducción de herramientas digitales en el proceso educativo.
+
+---
+
+## 1.4. Descripción del proceso de interacción
+
+### Interacción del estudiante con el sistema
+
+1. El estudiante abre la aplicación en su dispositivo.
+2. Inicia sesión en su cuenta personal.
+3. Accede a sus materias o temas.
+4. Crea una nueva nota o sube una imagen o archivo.
+5. La aplicación procesa el contenido con inteligencia artificial.
+6. Se generan:
+   - Resúmenes automáticos.
+   - Conceptos clave.
+   - Cuestionarios de práctica.
+7. El estudiante responde los cuestionarios.
+8. La aplicación muestra resultados y progreso.
+9. El estudiante continúa estudiando o crea nuevas notas.
+
+---
+
+## 1.5. Glosario de términos
+
+| Término | Definición |
+|--------|------------|
+| Notion Flow | Aplicación educativa para organizar apuntes y generar material de estudio automáticamente. |
+| Nota digital | Apunte creado dentro de la aplicación sobre un tema específico. |
+| Materia | Espacio donde se agrupan las notas relacionadas con una asignatura. |
+| Inteligencia Artificial | Tecnología que analiza el contenido de las notas y genera resúmenes o preguntas automáticamente. |
+| OCR | Tecnología que convierte imágenes de texto en texto digital editable. |
+| Cuestionario | Conjunto de preguntas generadas automáticamente para practicar un tema. |
+| Resumen automático | Versión corta del contenido de una nota generada por la inteligencia artificial. |
+| Conceptos clave | Ideas principales extraídas automáticamente de una nota o archivo. |
+| Progreso académico | Registro del desempeño del estudiante en los cuestionarios. |
+| Gamificación | Uso de puntajes, niveles o logros para motivar el aprendizaje. |
+| Usuario | Estudiante o docente que utiliza la aplicación. |
+| Archivo de estudio | Documento o imagen subida a la aplicación para procesar su contenido. |
+
  ---
 ##  **Análisis de la competencia**
 
