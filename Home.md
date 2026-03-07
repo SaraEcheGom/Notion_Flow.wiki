@@ -1,4 +1,4 @@
-# Sección 1. Generalidades del Proyecto
+# 1.  Generalidades del Proyecto
 
 ## 1.1. Descripción del problema y su solución software
 
