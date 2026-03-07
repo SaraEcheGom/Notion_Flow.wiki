@@ -165,3 +165,78 @@ Adicionalmente, nuestra aplicación se enfoca en la supervisión constante del d
 
 <img src="https://github.com/user-attachments/assets/bd888a2f-529d-4cb5-93af-2897a843eec3" width="50%" alt="image" />
 
+
+# 2.  Caso de Negocio
+
+## 2.1 Descripción del Negocio
+
+Notion Flow es una propuesta de tecnología educativa diseñada para optimizar la organización y el estudio de contenidos académicos. Mediante el uso de Inteligencia Artificial, la plataforma convierte apuntes convencionales en recursos dinámicos, tales como resúmenes automáticos y evaluaciones de práctica, facilitando un aprendizaje autónomo y estructurado.
+
+Su modelo de negocio se centra en cerrar la brecha digital en instituciones que carecen de herramientas propias, ofreciendo una solución que mejora la gestión del conocimiento. A futuro, la visión de la empresa es liderar la transformación digital escolar, integrando metodologías pedagógicas modernas con tecnología de vanguardia.
+
+### 2.1.1 Misión
+
+La misión de Notion Flow es potenciar el rendimiento académico mediante una plataforma digital que optimiza la gestión y comprensión del conocimiento. A través de Inteligencia Artificial, transformamos materiales convencionales en recursos de estudio estructurados, como evaluaciones y síntesis de contenido. Nuestro enfoque busca fomentar la autonomía del estudiante y proporcionar a los docentes herramientas avanzadas para el seguimiento pedagógico, facilitando la transición hacia un entorno educativo plenamente digitalizado.
+
+### 2.1.2 Visión
+
+La visión de Notion Flow es consolidarse como un referente de innovación pedagógica que integra herramientas de análisis de progreso y funciones avanzadas de aprendizaje. Proyectamos un crecimiento escalable hacia diversas instituciones, donde nuestra plataforma no solo organice el conocimiento, sino que optimice los procesos de enseñanza. Nos visualizamos como un motor de eficiencia académica que utiliza la analítica de datos y la IA para personalizar y mejorar la experiencia educativa en cualquier contexto.
+
+----
+
+## 2.2 Análisis del Mercado
+
+### Investigación de mercado
+
+A nivel global, el crecimiento acelerado de las plataformas digitales de aprendizaje ha transformado la educación. No obstante, existe un segmento crítico y desatendido: las instituciones en contextos vulnerables y zonas rurales. En estos entornos, la desconexión tecnológica obliga a estudiantes y docentes a depender exclusivamente de métodos manuales (apuntes físicos y papel), lo que genera tres barreras principales:
+
+* Dificultad organizativa: La información se dispersa y se pierde con facilidad.
+
+* Falta de práctica: El estudio se vuelve pasivo y carece de herramientas de autoevaluación.
+
+* Desigualdad cognitiva: Se pierde el beneficio del desarrollo de habilidades digitales que organismos como la UNESCO y el Banco Mundial consideran vitales hoy en día.
+
+Notion Flow se posiciona como la solución estratégica para cerrar esta brecha. Mediante la implementación de Inteligencia Artificial, la plataforma digitaliza y dinamiza los apuntes tradicionales, transformándolos en recursos de aprendizaje autónomo y estructurado,por eso el impacto que queremos generar es:
+
+* Modernización Inmediata: Convierte el estudio analógico en digital de forma accesible, alineando a las instituciones con los estándares internacionales de calidad.
+
+* Optimización del Rendimiento: Facilita la comprensión profunda mediante la generación automática de resúmenes y cuestionarios.
+
+* Eficiencia Pedagógica: Provee una infraestructura tecnológica en lugares donde antes no existía, permitiendo un seguimiento real del progreso estudiantil.
+---
+
+### 2.2.1 Segmentación del mercado
+
+El mercado objetivo de Notion Flow se define por una combinación de factores generacionales, geográficos y de carencia tecnológica, dividiéndose en los siguientes ejes estratégicos:
+
+
+**_1. Perfil Demográfico y Formativo:_**
+El usuario principal son estudiantes de educación básica y media (10 a 17 años). Esta audiencia se encuentra en una etapa crítica de desarrollo cognitivo donde la formación de hábitos de estudio y la estructuración del pensamiento son determinantes para su éxito académico futuro.
+
+**_2. Enfoque Geográfico y Acceso:_**
+La aplicación prioriza instituciones en corregimientos y zonas con brecha digital. El proyecto se especializa en atender contextos donde la oferta de herramientas EdTech es escasa o nula, diferenciándose de las soluciones saturadas en entornos urbanos y posicionándose donde la necesidad de transformación es más urgente.
+
+**_3. Segmentación por Necesidades Críticas:_**
+Hemos identificado cuatro pilares de demanda en nuestros usuarios:
+
+* _Gestión del Conocimiento:_ Optimización de apuntes dispersos.
+
+* _Refuerzo Cognitivo:_ Mejora en la comprensión de temáticas complejas.
+
+* _Evaluación Formativa:_  Disponibilidad de cuestionarios dinámicos para la práctica constante.
+
+* _Omnicanalidad:_ Acceso flexible desde dispositivos móviles o de escritorio.
+
+**_4. Segmento Institucional (B2B / Alianzas):_**
+Más allá del estudiante, el mercado incluye a docentes e instituciones que buscan digitalizar su seguimiento pedagógico. Este segmento requiere herramientas que reduzcan la carga administrativa en la creación de actividades y proporcionen datos claros sobre el progreso del alumnado.
+
+--- 
+
+### 2.2.2 Clientes objetivo
+
+El público principal de Notion Flow se concentra en estudiantes de educación básica y media que enfrentan el reto de gestionar grandes volúmenes de información con herramientas limitadas. Se trata de jóvenes que, si bien están familiarizados con el uso de teléfonos móviles y computadores para sus deberes, carecen de un ecosistema digital especializado que dé sentido a sus notas. Para ellos, la aplicación actúa como un puente que transforma el contenido estático en material de estudio estructurado, resolviendo la desorganización que suele generar el uso exclusivo de cuadernos físicos.
+
+El perfil conductual de estos estudiantes revela una clara inclinación por soluciones tecnológicas que prioricen la agilidad y la simplicidad. Buscan herramientas que minimicen el tiempo dedicado a transcribir o clasificar información, permitiéndoles enfocarse en la comprensión real de los temas. Además, muestran una mayor motivación cuando los recursos incluyen interactividad, como sistemas de seguimiento de progreso, cuestionarios dinámicos y elementos de gamificación que hacen del estudio una actividad menos monótona y más gratificante.
+
+Por otro lado, el proyecto extiende su impacto hacia un público objetivo indirecto compuesto por docentes y directivos. Para este grupo, la plataforma no es solo un soporte para el alumno, sino una herramienta de gestión pedagógica que facilita la asignación de ejercicios y la supervisión del avance académico. Al integrar Notion Flow en su dinámica diaria, las instituciones pueden modernizar sus procesos de enseñanza, asegurando que el conocimiento esté mejor organizado y que los estudiantes mejoren su rendimiento mediante una práctica constante y tecnológicamente respaldada.
+
