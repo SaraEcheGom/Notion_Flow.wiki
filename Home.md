@@ -240,3 +240,66 @@ El perfil conductual de estos estudiantes revela una clara inclinación por solu
 
 Por otro lado, el proyecto extiende su impacto hacia un público objetivo indirecto compuesto por docentes y directivos. Para este grupo, la plataforma no es solo un soporte para el alumno, sino una herramienta de gestión pedagógica que facilita la asignación de ejercicios y la supervisión del avance académico. Al integrar Notion Flow en su dinámica diaria, las instituciones pueden modernizar sus procesos de enseñanza, asegurando que el conocimiento esté mejor organizado y que los estudiantes mejoren su rendimiento mediante una práctica constante y tecnológicamente respaldada.
 
+----
+
+## 2.3 Producto o Servicio
+
+###  Descripción del Producto / Servicio 
+###  2.3.1 Claridad en la descripción de características y funcionalidades
+
+Notion Flow es una aplicación educativa diseñada para ayudar a los estudiantes a organizar sus apuntes, comprender mejor los contenidos académicos y practicar lo aprendido mediante herramientas automatizadas basadas en Inteligencia Artificial.
+Entre sus principales características y funcionalidades se encuentran:
+1. Creación y organización de notas digitales
+Los estudiantes pueden crear notas directamente dentro de la aplicación o subir archivos e imágenes con contenido académico. Estas notas se organizan por materias o temas, permitiendo una gestión estructurada del material de estudio.
+2. Procesamiento de contenido con Inteligencia Artificial
+La plataforma analiza automáticamente el contenido de las notas y archivos cargados por el estudiante para identificar información relevante.
+3. Generación automática de resúmenes
+A partir del contenido cargado, el sistema produce versiones resumidas del material de estudio, facilitando la comprensión de los temas principales.
+4. Identificación de conceptos clave
+La aplicación extrae las ideas más importantes del contenido para ayudar al estudiante a reconocer los puntos fundamentales del tema.
+5. Creación automática de cuestionarios
+El sistema genera preguntas de práctica basadas en el contenido de las notas, permitiendo a los estudiantes evaluar su comprensión del tema.
+6. Seguimiento del progreso académico
+Los resultados de los cuestionarios se almacenan en la plataforma, lo que permite visualizar el progreso del estudiante y reforzar las áreas que requieren mayor estudio.
+7. Acceso multiplataforma
+La aplicación puede utilizarse desde dispositivos móviles o computadores, facilitando el acceso tanto dentro como fuera del salón de clases.
+Estas funcionalidades están diseñadas para ofrecer una experiencia de estudio más organizada, interactiva y eficiente para los estudiantes.
+----
+###  2.3.2 ¿Cómo el producto resuelve el problema del cliente?
+
+El problema principal identificado es la falta de herramientas digitales educativas en instituciones ubicadas en corregimientos, donde los estudiantes dependen únicamente de cuadernos físicos para organizar y estudiar la información.
+Esta situación genera varias dificultades:
+Desorganización de apuntes.
+Poca práctica autónoma de los contenidos.
+Falta de seguimiento del aprendizaje.
+Limitado acceso a herramientas tecnológicas educativas.
+Notion Flow aborda este problema mediante una plataforma digital que transforma los apuntes tradicionales en recursos interactivos de aprendizaje.
+Cuando el estudiante carga o crea una nota dentro del sistema, la aplicación analiza el contenido utilizando Inteligencia Artificial y genera automáticamente materiales de estudio como resúmenes, conceptos clave y cuestionarios. Esto permite que el contenido académico no solo se almacene, sino que también se transforme en una herramienta activa de aprendizaje.
+Además, el sistema facilita la organización del material por materias, lo que reduce la pérdida de información y mejora la gestión del estudio. Al mismo tiempo, el seguimiento del progreso académico permite que los estudiantes identifiquen sus fortalezas y debilidades en cada tema.
+De esta manera, Notion Flow convierte el estudio tradicional basado en papel en una experiencia digital estructurada que mejora la comprensión, la práctica y el rendimiento académico.
+----
+###  2.3.3 Claridad en la propuesta de valor
+La propuesta de valor de Notion Flow se centra en transformar apuntes tradicionales en herramientas digitales de aprendizaje inteligente mediante el uso de Inteligencia Artificial.
+A diferencia de otras plataformas educativas que están orientadas a contextos universitarios o corporativos, Notion Flow está específicamente diseñado para estudiantes de educación básica y media en instituciones que no cuentan con plataformas digitales.
+La aplicación no solo organiza la información, sino que también la convierte automáticamente en material de estudio dinámico. Esto permite que los estudiantes pasen de un modelo de estudio pasivo basado en la lectura de cuadernos a un modelo activo basado en la comprensión, la práctica y la retroalimentación.
+Además, el sistema integra funciones de análisis de progreso que permiten evaluar el aprendizaje de manera continua, proporcionando información útil tanto para los estudiantes como para los docentes.
+En este sentido, Notion Flow no es simplemente una herramienta de notas digitales, sino una plataforma educativa que facilita el aprendizaje autónomo y la modernización del proceso educativo en contextos con brecha tecnológica.
+----
+###  2.3.4
+Los principales beneficios que ofrece Notion Flow para los estudiantes y las instituciones educativas son los siguientes:
+1. Mejor organización del estudio
+Los estudiantes pueden almacenar y clasificar sus apuntes de manera digital, evitando la pérdida de información y facilitando el acceso a los contenidos.
+2. Comprensión más rápida de los temas
+Los resúmenes automáticos y los conceptos clave ayudan a identificar las ideas principales de cada tema, lo que mejora el proceso de aprendizaje.
+3. Práctica constante mediante cuestionarios
+Los cuestionarios generados automáticamente permiten que los estudiantes refuercen sus conocimientos y evalúen su nivel de comprensión.
+4. Seguimiento del progreso académico
+La plataforma registra los resultados de los cuestionarios, permitiendo observar el avance del estudiante y detectar áreas que necesitan refuerzo.
+5. Mayor motivación para estudiar
+El uso de herramientas digitales, cuestionarios interactivos y seguimiento de progreso hace que el estudio sea más dinámico y atractivo.
+6. Apoyo para docentes e instituciones
+Los docentes pueden utilizar la plataforma como apoyo pedagógico para asignar actividades y monitorear el desempeño de los estudiantes.
+7. Reducción de la brecha digital
+La aplicación introduce herramientas tecnológicas en instituciones que no cuentan con plataformas educativas digitales, contribuyendo a la modernización del proceso de enseñanza.
+
+
