@@ -38,6 +38,8 @@ Juan Carlos Muñoz | Diseño de Interfaces | Diseñar las vistas principales del
 **Imagen:**
 
  <img src="https://github.com/user-attachments/assets/98114d95-8d62-42df-bc4e-d918d868bf4e" width="75%" alt="image" />
+---
+
 ## Semana 2
 ---
 Responsable | Área| Lo que debía hacer | Lo que realizó esta semana | Bloqueos | Próximas actividades
@@ -186,6 +188,7 @@ Juan Carlos Muñoz | Backend | Estabilidad del sistema | Verificó el funcionami
 * **Acciones de mejora:**
   * Mejorar la estimación de tareas dentro del sprint.
   * Mantener reuniones de seguimiento constantes.
+
 ---
 ## Sprint 1
 El propósito del Sprint 1 es desarrollar e implementar la funcionalidad base del sistema, centrada en la gestión inicial de cuentas y la autenticación de usuarios dentro de la aplicación móvil. Durante este sprint se habilitará el acceso al sistema mediante roles diferenciados (Profesor, Estudiante y Administrador) y se definirá la estructura necesaria para la asignación de estudiantes a docentes.
