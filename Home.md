@@ -278,6 +278,7 @@ Cuando el estudiante carga o crea una nota dentro del sistema, la aplicación an
 Además, el sistema facilita la organización del material por materias, lo que reduce la pérdida de información y mejora la gestión del estudio. Al mismo tiempo, el seguimiento del progreso académico permite que los estudiantes identifiquen sus fortalezas y debilidades en cada tema.
 De esta manera, Notion Flow convierte el estudio tradicional basado en papel en una experiencia digital estructurada que mejora la comprensión, la práctica y el rendimiento académico.
 ----
+## Propuesta de Valor
 ###  2.3.3 Claridad en la propuesta de valor
 La propuesta de valor de Notion Flow se centra en transformar apuntes tradicionales en herramientas digitales de aprendizaje inteligente mediante el uso de Inteligencia Artificial.
 A diferencia de otras plataformas educativas que están orientadas a contextos universitarios o corporativos, Notion Flow está específicamente diseñado para estudiantes de educación básica y media en instituciones que no cuentan con plataformas digitales.
@@ -285,7 +286,8 @@ La aplicación no solo organiza la información, sino que también la convierte 
 Además, el sistema integra funciones de análisis de progreso que permiten evaluar el aprendizaje de manera continua, proporcionando información útil tanto para los estudiantes como para los docentes.
 En este sentido, Notion Flow no es simplemente una herramienta de notas digitales, sino una plataforma educativa que facilita el aprendizaje autónomo y la modernización del proceso educativo en contextos con brecha tecnológica.
 ----
-###  2.3.4
+###  2.3.4 Beneficios clave para el cliente
+
 Los principales beneficios que ofrece Notion Flow para los estudiantes y las instituciones educativas son los siguientes:
 1. Mejor organización del estudio
 Los estudiantes pueden almacenar y clasificar sus apuntes de manera digital, evitando la pérdida de información y facilitando el acceso a los contenidos.
