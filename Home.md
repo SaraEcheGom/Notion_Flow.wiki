@@ -389,9 +389,9 @@ La metodología de estimación de costos utilizada en este presupuesto se basó 
 
 ---
 
-## 4.2 Presupuesto de la Operacion 
+## 3.2 Presupuesto de la Operacion 
 
-### 4.2.1 Costos Fijos
+### 3.2.1 Costos Fijos
 | RUBRO | VALOR MENSUAL |
 |---|---|
 | **PERSONAL (Equipo Operativo)** | |
@@ -421,7 +421,7 @@ La metodología de estimación de costos utilizada en este presupuesto se basó 
 | | |
 | **TOTAL COSTOS FIJOS** | **$48.620.000** |
 
-### 4.2.2 Costos Variables
+### 3.2.2 Costos Variables
 
 Costos asociados a la cantidad de usuarios activos:
  
@@ -434,9 +434,9 @@ Costos asociados a la cantidad de usuarios activos:
 | **TOTAL COSTOS VARIABLES** | **$16.800 por usuario/mes** |
 
 ---
-## 4. Riesgos
+# 4. Riesgos
 
-### 4.1 Inventario de Riesgos
+## 4.1 Inventario de Riesgos
 
 | Código | Riesgo | Descripción |
 |---|---|---|
@@ -466,7 +466,7 @@ Costos asociados a la cantidad de usuarios activos:
 | R24 | Pérdida total BD | Fallos graves causando pérdida completa. |
 | R25 | Cero usuarios post-lanzamiento | Falta total de adopción en mercado. |
 
-### 4.2 Matriz de Probabilidad e Impacto
+## 4.2 Matriz de Probabilidad e Impacto
 
 * _Imagen de guia:_
 <img width="611" height="248" alt="image" src="https://github.com/user-attachments/assets/44c4bd38-832e-42e0-89b0-55c4bcdee982" />
@@ -474,9 +474,53 @@ Costos asociados a la cantidad de usuarios activos:
 * _Matriz Notion Flow:_ 
 <img width="753" height="151" alt="image" src="https://github.com/user-attachments/assets/eb9f176b-6358-49bb-b6f6-ffc3cbd09846" />
 
+## 4.3  Matriz RACI - Gestión de Riesgos
+
+| Actividad de Gestión de Riesgos | Scrum Master| Product Owner| Tech Lead| Equipo de Desarrollo | Docentes| Cliente |
+|---|---|---|---|---|---|---|
+| **1. Identificar riesgos** | R | A | C | C | C | I |
+| **2. Analizar probabilidad e impacto** | A | C | R | C | C | I |
+| **3. Priorizar riesgos** | R | A | C | C | C | I |
+| **4. Diseñar planes de mitigación** | R | C | A | C | C | C |
+| **5. Implementar controles de riesgo** | C | I | A | R | C | C |
+| **6. Monitorear riesgos** | A | C | R | C | C | I |
+| **7. Comunicar cambios de riesgo** | R | A | C | C | C | I |
+| **8. Revisar matriz de riesgos** | R | A | C | I | C | I |
+| **9. Escalar riesgos críticos** | R | A | C | I | C | I |
+| **10. Reportar estado de riesgos** | R | A | C | C | C | I |
+
+### 4.3.1 Descripción de Responsabilidades
+
+####  _Scrum Master_
+- **Responsible (R)**: Facilita reuniones de identificación, análisis y monitoreo de riesgos
+- **Accountable (A)**: Asegura que el proceso de gestión de riesgos se sigue correctamente
+- **Consulted (C)**: Perspectiva sobre impacto en el proceso Scrum
+
+####  _Product Owner_
+- **Accountable (A)**: Responsable final de los riesgos relacionados con requerimientos y visión del producto
+- **Responsible (R)**: Prioriza y comunica riesgos al equipo
+- **Consulted (C)**: Opinión sobre viabilidad y impacto de mitigaciones
+- **Informed (I)**: Recibe notificaciones de estado
+
+####  _Tech Lead_
+- **Responsible (R)**: Analiza riesgos técnicos y propone soluciones técnicas
+- **Accountable (A)**: Responsable de implementar controles técnicos
+- **Consulted (C)**: Opinión experta en arquitectura y seguridad
+
+####  _Equipo de Desarrollo_
+- **Responsible (R)**: Implementa controles de riesgo identificados
+- **Consulted (C)**: Opinión técnica sobre factibilidad y esfuerzo
+- **Informed (I)**: Recibe actualizaciones sobre riesgos que afectan desarrollo
+
+####  _Docentes_
+- **Consulted (C)**: Proporcionan feedback sobre riesgos operacionales y de usabilidad
+- **Responsible (R)**: Implementan controles de uso en instituciones
+- **Informed (I)**: Notificaciones sobre riesgos que afectan enseñanza
+
+####  _Cliente_
+- **Consulted (C)**: Proporcionan feedback sobre riesgos del negocio y adopción
+- **Informed (I)**: Notificaciones sobre riesgos críticos que afectan servicio
+- **Responsible (R)**: Responsables de adopción y operación de la plataforma
+
 ---
-
-
-
-
 
