@@ -386,3 +386,50 @@ La metodología de estimación de costos utilizada en este presupuesto se basó 
 | Contingencia | unidades | $1.850.000 | 1 | $1.850.000 |
 | | | | | |
 | **TOTAL** | | | | **$37.872.000** |
+
+---
+
+## 4.2 Presupuesto de la Operacion 
+
+### 4.2.1 Costos Fijos
+| RUBRO | VALOR MENSUAL |
+|---|---|
+| **PERSONAL (Equipo Operativo)** | |
+| 2 Developers | $5.000.000 |
+| 1 Product Manager | $2.100.000 |
+| 1 Community Manager/Soporte técnico | $2.000.000 |
+| | |
+| **INFRAESTRUCTURA Y HOSTING** | |
+| Servidor en la nube (AWS - post créditos) | $2.520.000 |
+| Almacenamiento y base de datos | $840.000 |
+| | |
+| **HERRAMIENTAS Y SERVICIOS DIGITALES** | |
+| APIs de IA (Claude/OpenAI) | $8.400.000 |
+| Monitoreo y análisis | $840.000 |
+| | |
+| **MARKETING Y CRECIMIENTO** | |
+| Publicidad digital / Redes sociales | $2.520.000 |
+| Creación de contenidos educativos | $1.680.000 |
+| | |
+| **ADMINISTRACIÓN Y LEGAL** | |
+| Asesoría legal | $420.000 |
+| Contabilidad | $420.000 |
+| | |
+| **OTROS** | |
+| Dominio y certificados SSL | $420.000 |
+| Suscripciones de software | $420.000 |
+| | |
+| **TOTAL COSTOS FIJOS** | **$48.620.000** |
+
+### 4.2.2 Costos Variables
+
+Costos asociados a la cantidad de usuarios activos:
+ 
+| RUBRO | VALOR POR USUARIO/MES |
+|---|---|
+| Procesamiento de IA  | $8.400|
+| Almacenamiento de datos por usuario | $2.520 |
+| Consumo de API | $4.200 |
+| Soporte técnico | $1.680|
+| **TOTAL COSTOS VARIABLES** | **$16.800 por usuario/mes** |
+ 
