@@ -336,4 +336,53 @@ Los docentes pueden utilizar la plataforma como apoyo pedagógico para asignar a
 7. Reducción de la brecha digital  
 La aplicación introduce herramientas tecnológicas en instituciones que no cuentan con plataformas educativas digitales, contribuyendo a la modernización del proceso de enseñanza.
 
+# 3 Finanzas
 
+## 3.1 Presupuesto Pre-Operación
+
+La metodología de estimación de costos utilizada en este presupuesto se basó en la investigación de múltiples fuentes de información en internet. Se realizó un análisis de salarios mediante la consulta de plataformas especializadas en empleo tecnológico, como LinkedIn Salaries, Glassdoor y sitios de empleo colombianos, con el fin de determinar los sueldos promedio de profesionales junior en el sector. Asimismo, se consideraron los costos de servicios en la nube a partir de información referencial de AWS, Google Cloud Platform y Azure, incluyendo precios de servidores, almacenamiento y bases de datos orientados a startups. También se incorporaron precios de APIs mediante la revisión de plataformas de inteligencia artificial como OpenAI y Anthropic (Claude), para estimar costos reales de procesamiento y uso. Adicionalmente, se tomaron en cuenta estudios de mercado del sector EdTech en contextos latinoamericanos y colombianos, así como benchmarks operacionales basados en reportes públicos sobre costos típicos en empresas tecnológicas emergentes. En conjunto, estos valores representan estimaciones conservadoras y realistas, adaptadas al contexto de nuestro euipo a lo largo de aproximadamente 5 meses. 
+
+| RUBROS | UNIDAD | COSTO UNITARIO | CANTIDAD | SUBTOTAL |
+|---|---|---|---|---|
+| **PERSONAL** | | | | |
+| Product Owner | persona-mes | $2.100.000 | 5 | $10.500.000 |
+| Scrum Master  | persona-mes | $2.100.000 | 5 | $10.500.000 |
+| Developer Backend    | persona-mes | $2.500.000 | 5 | $12.500.000 |
+|  Developer Frontend | persona-mes | $2.500.000 | 5 | $12.500.000 |
+| | | | | |
+| **EQUIPOS** | | | | |
+| Laptops | unidades | $0  | 4 | $0 |
+| Servidores AWS | créditos | $0  | 1 | $0 |
+| Adaptador HDMI/cables diversos | unidades | $50.000 | 2 | $100.000 |
+| Materiales office (papelería) | unidades | $30.000 | 1 | $30.000 |
+| | | | | |
+| **LICENCIAS** | | | | |
+| APIs de IA (Claude/OpenAI) | mes | $168.000 | 5 | $840.000 |
+| Herramientas desarrollo (Version Gratuita) | mes | $0 (GitHub, Figma) | 5 | $0 |
+| | | | | |
+| **ACTIVOS DIGITALES** | | | | |
+| Diseño e identidad visual | unidades | $0 | 1 | $0 |
+| Desarrollo backend | unidades | $0 | 1 | $0 |
+| Desarrollo frontend | unidades | $0 | 1 | $0 |
+| Integración de APIs de IA | unidades | $0  | 1 | $0 |
+| Base de datos (Firebase Free) | unidades | $0  | 1 | $0 |
+| | | | | |
+| **TRANSPORTE** | | | | |
+| Transporte público equipo (5 meses) | mes | $80.000 | 5 | $400.000 |
+| Reuniones presenciales y eventos | unidades | $120.000 | 5 | $600.000 |
+| | | | | |
+| **REGISTRO DE PROPIEDAD INTELECTUAL** | | | | |
+| Dominio web (.co) | unidades | $252.000 | 1 | $252.000 |
+| Términos de servicio | unidades | $100.000 | 1 | $100.000 |
+| | | | | |
+| **PUBLICIDAD** | | | | |
+| Campaña de lanzamiento (diseño/copys) | unidades | $0 | 1 | $0 |
+| Materiales promocionales | unidades | $150.000 | 1 | $150.000 |
+| Publicidad digital inicial | unidades | $200.000 | 1 | $200.000 |
+| | | | | |
+| **OTROS GASTOS** | | | | |
+| Refrigerios para reuniones del equipo | mes | $40.000 | 5 | $200.000 |
+| Documentación y copias | unidades | $50.000 | 1 | $50.000 |
+| Contingencia | unidades | $1.850.000 | 1 | $1.850.000 |
+| | | | | |
+| **TOTAL** | | | | **$37.872.000** |
