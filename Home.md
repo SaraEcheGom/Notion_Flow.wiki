@@ -522,5 +522,109 @@ Costos asociados a la cantidad de usuarios activos:
 - **Informed (I)**: Notificaciones sobre riesgos críticos que afectan servicio
 - **Responsible (R)**: Responsables de adopción y operación de la plataforma
 
+
+## 4.4 Estrategias de Mitigación 
+
+### Cambios menores en UI
+ 
+El riesgo de cambios menores en UI presenta una severidad baja, con probabilidad segura e impacto despreciable. Este riesgo se refiere a cambios cosméticos en colores o iconos que no afectan la funcionalidad del sistema. Los responsables RACI son el Tech Lead como responsable y el Equipo de Desarrollo como ejecutor. La estrategia de mitigación se basa en mantener un design system consistente, implementar pruebas visuales automáticas y realizar code review de todos los cambios UI. Las acciones específicas incluyen crear un design system estándar en Figma, automatizar pruebas de regresión visual en el CI/CD pipeline y revisar todos los cambios antes de hacer merge al repositorio principal. Esta estrategia se implementa de forma continua durante todo el proyecto.
+
+### Retrasos leves en reuniones
+
+El riesgo de retrasos leves en reuniones tiene severidad moderada, con probabilidad segura e impacto marginal. Se refiere a reuniones que se extienden unos minutos más de lo planeado, lo que puede afectar la productividad del equipo. El Scrum Master es responsable de ejecutar esta mitigación mientras que el Equipo de Desarrollo es consultado. La estrategia incluye establecer horarios fijos para las reuniones, crear agendas claras 24 horas antes, establecer una duración máxima de 1 hora y usar un timer visible. Las acciones específicas son publicar un calendario semanal de reuniones, enviar la agenda por email 24 horas antes, y registrar las decisiones en un acta formal. Esta actividad se revisa en cada reunión.
+
+### Errores en documentación
+
+El riesgo de errores en documentación presenta severidad moderada, con probabilidad segura e impacto moderado. Se refiere a errores ortográficos o de formato en documentos técnicos que pueden confundir al equipo. El Tech Lead es consultado mientras que el Equipo de Desarrollo es responsable. La estrategia de mitigación incluye establecer un proceso de revisión documentado, implementar spell checker automático y usar templates estándar para toda la documentación. Las acciones específicas son implementar un Markdown linter en el repositorio, designar un revisor de documentación por sprint, usar herramientas como Grammarly e implementar un checklist de documentación. Esta estrategia se implementa en cada commit al repositorio.
+
+###  Falla temporal servidor
+
+El riesgo de falla temporal del servidor presenta severidad extrema, con probabilidad segura e impacto catastrófico. Se refiere a caídas breves de AWS que se recuperan automáticamente pero que afectan la disponibilidad del servicio. El Tech Lead es accountable mientras que el Equipo de Desarrollo es responsable de ejecutar. La estrategia incluye implementar redundancia en AWS mediante Multi-AZ deployment, configurar auto-scaling automático, establecer alertas en tiempo real y mantener un SLA de 99.5%. Las acciones son usar AWS Multi-AZ deployment, configurar Auto Scaling Groups, crear CloudWatch alerts y probar failover mensualmente. La implementación se realiza en el Sprint 2 y se prueba mensualmente.
+
+###  Error crítico en deploy
+
+El riesgo de error crítico en deploy presenta severidad extrema, con probabilidad segura e impacto catastrófico. Se refiere a errores graves durante el despliegue que afectan servicios críticos del sistema. El Tech Lead es accountable y el Equipo de Desarrollo es responsable. La estrategia de mitigación incluye implementar CI/CD con tests automáticos, rollback automático en caso de error, usar canary deployments y monitoreo en tiempo real. Las acciones específicas son usar GitHub Actions para CI/CD, lograr 100% test coverage en código crítico, implementar canary deployments que escalen de 5% a 50% a 100%, y configurar rollback automático. La implementación inicia en Sprint 1 y continúa de forma continua.
+
+###  Falta memoria caché
+
+El riesgo de falta memoria caché presenta severidad baja, con probabilidad muy probable e impacto despreciable. Se refiere a ausencia de datos en caché que causa reloads innecesarios. El Tech Lead es accountable y el Equipo de Desarrollo es responsable de ejecutar. La estrategia incluye implementar Redis para almacenamiento en caché, configurar políticas de expiración automática y monitorear el uso de memoria en tiempo real. Las acciones específicas son integrar Redis desde el Sprint 1, configurar TTL máximo de 24 horas en los datos, y crear alertas cuando el uso de memoria exceda 80%. La implementación se completa en el Sprint 1.
+
+### Retrasos sprint 3-5 días
+
+El riesgo de retrasos en el sprint de 3-5 días presenta severidad moderada, con probabilidad muy probable e impacto marginal. Se refiere a extensión moderada del timeline de desarrollo que puede afectar la entrega del MVP. El Scrum Master es responsable de ejecutar y el Product Owner es accountable. La estrategia incluye realizar estimaciones realistas usando técnicas como planning poker, implementar un buffer del 20% en el timeline, identificar tareas críticas al inicio del sprint y hacer seguimiento diario del progreso. Las acciones son usar planning poker para estimaciones, agregar 20% de contingencia a cada sprint, implementar daily standups de 15 minutos y mantener un gráfico burndown actualizado. La revisión es semanal durante los sprints.
+
+###  Pérdida de datos 1-2 usuarios
+
+El riesgo de pérdida de datos de 1-2 usuarios presenta severidad alta, con probabilidad muy probable e impacto moderado. Se refiere a corrupción de información académica de pocos estudiantes que puede afectar su progreso. El Tech Lead es accountable y el Equipo de Desarrollo es responsable. La estrategia incluye implementar backups automáticos diarios, usar transacciones en base de datos, crear logs de cambios de datos y establecer un proceso de recuperación. Las acciones son configurar backups automáticos en AWS S3 diarios, implementar soft deletes en lugar de hard deletes, crear audit trail de cambios y probar restauración mensualmente. La implementación se realiza en Sprint 1.
+
+###  Vulnerabilidad seguridad leve
+
+El riesgo de vulnerabilidad de seguridad leve presenta severidad alta, con probabilidad muy probable e impacto crítico. Se refiere a exposición de datos no sensibles o de prueba que puede comprometer la privacidad. El Tech Lead es accountable y el Equipo de Desarrollo es responsable. La estrategia incluye encriptación AES-256 de datos, implementar autenticación 2FA, realizar pruebas de seguridad regulares y mantener dependencias actualizadas. Las acciones son encriptar datos personales con AES-256, implementar 2FA obligatorio, hacer testing de penetración trimestral y auditar dependencias en Snyk. La implementación inicia en Sprint 1 y el testing se realiza trimestralmente.
+
+### Falla API IA por mas de una hora
+
+El riesgo de falla de API IA por más de 1 hora presenta severidad extrema, con probabilidad muy probable e impacto catastrófico. Se refiere a indisponibilidad prolongada de servicios Claude/OpenAI que detiene la generación de resúmenes y cuestionarios. El Tech Lead es accountable y el Equipo de Desarrollo es responsable. La estrategia incluye implementar fallback a múltiples APIs, usar caché inteligente de respuestas, crear generador offline y notificar a usuarios. Las acciones son configurar fallback Claude→OpenAI→Cohere, mantener caché de últimas 1000 respuestas, crear generador simple offline y enviar notificaciones por email. La implementación se realiza en Sprints 1-2.
+
+###  Salida desarrollador junior
+
+El riesgo de salida de un desarrollador junior presenta severidad baja, con probabilidad posible e impacto despreciable. Se refiere a rotación de personal no crítica durante el desarrollo que puede afectar productividad. El Scrum Master es accountable y el Product Owner es consultado. La estrategia incluye documentación exhaustiva de código, pair programming 2 veces por semana, mantener salarios competitivos y crear ambiente de trabajo positivo. Las acciones son documentar código con docstrings en cada función, realizar sesiones de pair programming los lunes y miércoles, hacer encuestas de satisfacción mensuales y realizar transferencia de conocimiento trimestral. Esta estrategia se implementa de forma continua.
+
+###  Integración parcial sistemas
+
+El riesgo de integración parcial con sistemas presenta severidad moderada, con probabilidad posible e impacto marginal. Se refiere a conexión limitada con sistemas educativos existentes que puede afectar interoperabilidad. El Tech Lead es accountable y el Cliente es consultado. La estrategia incluye analizar APIs de sistemas existentes, crear adapters modulares, documentar especificaciones de integración y realizar pruebas de integración. Las acciones son investigar APIs de SIEDs comunes, diseñar arquitectura modular para integraciones, crear mock servers para testing y documentar especificaciones en OpenAPI. La implementación se realiza en un sprint de integración específico.
+
+###  Brecha digital zona rural
+
+El riesgo de brecha digital en zona rural presenta severidad alta, con probabilidad posible e impacto moderado. Se refiere a conectividad insuficiente en algunos colegios que impide acceso a la plataforma. El Product Owner es accountable y el Tech Lead es consultado. La estrategia incluye optimizar para conexiones lentas, implementar modo offline, reducir tamaño de datos y usar CDN. Las acciones son crear Progressive Web App (PWA), implementar sincronización offline/online, comprimir imágenes automáticamente, usar CDN para contenido estático y crear versión ultra-ligera para móvil. La implementación se realiza en Sprints 2-3.
+
+###  Competidor menor emerge
+
+El riesgo de competidor menor que emerge presenta severidad alta, con probabilidad posible e impacto crítico. Se refiere a nuevo competidor con características similares que puede capturar mercado. El Product Owner es accountable y los Docentes son responsables de ejecutar. La estrategia incluye validación piloto, feedback loop continuo, marketing dirigido y demostraciones en colegios. Las acciones son seleccionar 3-5 colegios piloto en Q1, realizar focus groups mensuales, crear marketing por rol (docente, directivo) y hacer demostraciones en 10+ colegios. La frecuencia es pre-lanzamiento semanal y semanal durante operación.
+
+###  Cero usuarios post-lanzamiento
+
+El riesgo de cero usuarios post-lanzamiento presenta severidad extrema, con probabilidad posible e impacto catastrófico. Se refiere a falta total de adopción en el mercado que lleva al fracaso del proyecto. El Product Owner es accountable, los Docentes son responsables y el Cliente es consultado. La estrategia incluye validación exhaustiva con colegios piloto, feedback loop continuo, plan de pivotaje documentado y financiamiento de escala. Las acciones son lanzar solo con 5+ colegios validados, realizar focus groups semanales pre-lanzamiento, documentar plan de pivotaje y pre-asignar presupuesto de marketing. La frecuencia es semanal pre-lanzamiento y diaria post-lanzamiento.
+
+###  Rechazo de algunos docentes
+
+El riesgo de rechazo de algunos docentes presenta severidad baja, con probabilidad poco probable e impacto despreciable. Se refiere a resistencia moderada de docentes al cambio tecnológico. El Product Owner es accountable y los Docentes son consultados. La estrategia incluye capacitación continua, canal de feedback directo, interfaz intuitiva y soporte técnico dedicado. Las acciones son crear webinars de capacitación mensuales, desarrollar manuales de usuario en PDF y video, establecer chat de soporte 24/7 y realizar focus groups con docentes. La implementación es pre-lanzamiento y post-lanzamiento.
+
+###  Retrasos 2-4 semanas
+
+El riesgo de retrasos de 2-4 semanas presenta severidad moderada, con probabilidad poco probable e impacto marginal. Se refiere a extensión significativa en el timeline del proyecto que puede afectar cumplimiento. El Scrum Master es responsable y el Product Owner es accountable. La estrategia incluye priorizar core del MVP, crear roadmap detallado, identificar riesgos técnicos al inicio y mantener 20% de reserva. Las acciones son definir funcionalidades core vs nice-to-have, crear roadmap con Gantt chart, hacer risk assessment técnico en semana 1 y reservar 1 sprint de contingencia. La frecuencia es semanal.
+
+###  Falla API IA por tiempo leve
+
+El riesgo de falla de API IA por 30 minutos presenta severidad alta, con probabilidad poco probable e impacto moderado. Se refiere a indisponibilidad temporal de Claude/OpenAI que afecta funcionalidades de IA. El Tech Lead es accountable y el Equipo de Desarrollo es responsable. La estrategia incluye fallback a segunda API, caché de respuestas, monitoreo 24/7 y SLA con proveedores. Las acciones son configurar fallback Claude→OpenAI, implementar caché inteligente de respuestas, crear alertas en tiempo real y mantener SLA con proveedores. La implementación se realiza en Sprint 1.
+
+###  Pérdida datos múltiples usuarios
+
+El riesgo de pérdida de datos de múltiples usuarios presenta severidad alta, con probabilidad poco probable e impacto crítico. Se refiere a corrupción de información de grupos de estudiantes que afecta gravemente su aprendizaje. El Tech Lead es accountable y el Equipo de Desarrollo es responsable. La estrategia incluye backups redundantes en múltiples regiones, replicación de datos en tiempo real y pruebas de restauración. Las acciones son configurar backups en us-east-1 y sa-east-1, implementar replicación RDS Multi-AZ y probar restauración cada 30 días. La implementación se realiza en Sprint 1.
+
+###  Vulnerabilidad crítica LGPD
+
+El riesgo de vulnerabilidad crítica LGPD presenta severidad extrema, con probabilidad poco probable e impacto catastrófico. Se refiere a exposición de datos sensibles de menores que viola leyes de protección de datos. El Tech Lead es accountable y el Product Owner es consultado. La estrategia incluye encriptación end-to-end, compliance LGPD/COPPA desde el inicio, auditorías de seguridad y seguro de ciberseguridad. Las acciones son encriptar datos en tránsito y reposo con AES-256, implementar data privacy by design, realizar auditoría de penetración pre-lanzamiento y contratar seguro ciberseguridad. La implementación se realiza en Sprint 1.
+
+### Falta total financiamiento
+
+El riesgo de falta total de financiamiento presenta severidad baja, con probabilidad rara e impacto despreciable. Se refiere a insolvencia total del proyecto que impide continuidad. El Product Owner es accountable. La estrategia incluye buscar diversas fuentes de financiamiento, crear modelo de negocio sostenible, presentar a inversionistas ángeles y aplicar a programas de aceleración. Las acciones son identificar 10+ inversionistas potenciales, desarrollar pitch deck profesional, aplicar a aceleradoras (Startup Colombia, SENA) y buscar subvenciones de MinTIC. La frecuencia es trimestral.
+
+###  Competidor bien financiado
+
+El riesgo de competidor bien financiado presenta severidad moderada, con probabilidad rara e impacto marginal. Se refiere a competidor con mejor financiamiento y más características que puede dominat el mercado. El Product Owner es accountable y el Cliente es consultado. La estrategia incluye diferenciarse en contexto rural, proteger propiedad intelectual, crear alianzas estratégicas e innovación continua. Las acciones son registrar marca y dominio, patentar modelo pedagógico, crear 5+ alianzas con colegios e implementar features nuevas trimestralmente. La frecuencia es mensual.
+
+###  Rechazo masivo instituciones
+
+El riesgo de rechazo masivo de instituciones presenta severidad moderada, con probabilidad posible e impacto moderado. Se refiere a rechazo total del cambio tecnológico por directivos que impide adopción. El Product Owner es accountable y el Tech Lead es consultado. La estrategia incluye monitorear mercado regularmente, mantener ventaja tecnológica, crear community de usuarios e innovación constante. Las acciones son análisis de competencia mensual, implementar features nuevas trimestralmente, crear comunidad en WhatsApp/Discord y publicar casos de éxito. La frecuencia es mensual.
+
+###  Cambios regulatorios LGPD
+
+El riesgo de cambios regulatorios LGPD presenta severidad moderada, con probabilidad rara e impacto moderado. Se refiere a nuevas leyes que requieren rediseño de arquitectura y procesos. El Tech Lead es accountable y el Product Owner es consultado. La estrategia incluye mantenerse actualizado en normativa, implementar compliance desde el inicio, contratar asesor legal y realizar auditorías. Las acciones son suscribirse a alertas de LGPD, implementar data privacy by design, contratar asesor legal en Q1 y hacer auditoría cada 6 meses. La frecuencia es trimestral.
+
+###  Pérdida total BD 
+
+El riesgo de pérdida total de base de datos más quiebra presenta severidad extrema, con probabilidad rara e impacto catastrófico. Se refiere a fallos graves que causan pérdida completa de información y colapso del proyecto. El Tech Lead es accountable y el Product Owner es consultado. La estrategia incluye backups redundantes en 3+ regiones, disaster recovery plan documentado, plan financiero de contingencia y seguro de responsabilidad. Las acciones son configurar backups en 3 regiones geográficas, probar recuperación cada mes, mantener RTO < 4 horas, asegurar 6 meses de runway financiero y documentar plan de disaster recovery completo. La implementación se realiza en Sprint 1 con pruebas mensuales.
+
 ---
+
 
