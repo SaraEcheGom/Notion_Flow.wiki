@@ -432,4 +432,51 @@ Costos asociados a la cantidad de usuarios activos:
 | Consumo de API | $4.200 |
 | Soporte técnico | $1.680|
 | **TOTAL COSTOS VARIABLES** | **$16.800 por usuario/mes** |
- 
+
+---
+## 4. Riesgos
+
+### 4.1 Inventario de Riesgos
+
+| Código | Riesgo | Descripción |
+|---|---|---|
+| R1 | Cambios menores en UI | Cambios cosméticos en colores o iconos. |
+| R2 | Retrasos leves en reuniones | Reuniones que se extienden unos minutos. |
+| R3 | Errores en documentación | Errores ortográficos en documentos técnicos. |
+| R4 | Falla temporal servidor (5 min) | Caída breve de AWS con recuperación automática. |
+| R5 | Error crítico en deploy | Error grave durante despliegue afectando servicio crítico. |
+| R6 | Falta memoria caché | Ausencia de datos en caché causando reloads. |
+| R7 | Retrasos sprint 3-5 días | Extensión moderada del timeline. |
+| R8 | Pérdida de datos 1-2 usuarios | Corrupción de información de pocos estudiantes. |
+| R9 | Vulnerabilidad seguridad leve | Exposición de datos no sensibles. |
+| R10 | Falla API IA (30 minutos) | Indisponibilidad temporal de Claude/OpenAI. |
+| R11 | Salida desarrollador junior | Rotación de personal durante desarrollo. |
+| R12 | Integración parcial sistemas | Conexión limitada con sistemas educativos. |
+| R13 | Brecha digital zona rural | Conectividad insuficiente en colegios. |
+| R14 | Competidor menor emerge | Nuevo competidor con menor alcance. |
+| R15 | Aumento moderado de costos | Costos APIs más altos que presupuestado. |
+| R16 | Rechazo de algunos docentes | Resistencia moderada al cambio tecnológico. |
+| R17 | Retrasos 2-4 semanas | Extensión significativa en timeline. |
+| R18 | Falla equipos desarrollo | Hardware dañado impidiendo productividad. |
+| R19 | Pérdida datos múltiples usuarios | Corrupción de información de grupos. |
+| R20 | Vulnerabilidad crítica LGPD | Exposición de datos sensibles de menores. |
+| R21 | Falta total financiamiento | Insolvencia total del proyecto. |
+| R22 | Rechazo masivo instituciones | Rechazo total del cambio tecnológico. |
+| R23 | Competidor bien financiado | Competidor con mejor financiamiento. |
+| R24 | Pérdida total BD | Fallos graves causando pérdida completa. |
+| R25 | Cero usuarios post-lanzamiento | Falta total de adopción en mercado. |
+
+### 4.2 Matriz de Probabilidad e Impacto
+
+* _Imagen de guia:_
+<img width="611" height="248" alt="image" src="https://github.com/user-attachments/assets/44c4bd38-832e-42e0-89b0-55c4bcdee982" />
+
+* _Matriz Notion Flow:_ 
+<img width="753" height="151" alt="image" src="https://github.com/user-attachments/assets/eb9f176b-6358-49bb-b6f6-ffc3cbd09846" />
+
+---
+
+
+
+
+
