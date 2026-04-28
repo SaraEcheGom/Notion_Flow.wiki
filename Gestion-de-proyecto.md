@@ -521,6 +521,7 @@ _Para_ acceder a mis funciones según mi rol
 * Redirección según rol
 
 **Responsable:** Juan Pablo Corena
+
 ---
 
 ## Sprint 2
