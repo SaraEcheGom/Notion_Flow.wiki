@@ -156,3 +156,5 @@ Los resultados obtenidos no solo servirán como base para la mejora continua del
 | **Registro y actualización de notas** (profesor puede ingresar y modificar notas de estudiantes) | Unitaria | Existen dos flujos distintos: crear nota nueva y actualizar una existente. Las pruebas unitarias permiten verificar ambos de forma independiente y detectar regresiones fácilmente. |
 | **Publicación de contenido en curso** (profesor publica materiales para sus estudiantes) | Unitaria | La lógica de creación de contenido (título, tipo, URL, fecha automática) se puede validar de forma aislada. No requiere integración con servicios externos para verificar su correcto funcionamiento. |
 | **Consulta de evaluaciones por curso** (estudiante y profesor pueden ver las evaluaciones de un curso) | Unitaria | Se necesita verificar tanto el caso con evaluaciones existentes como el caso de curso sin evaluaciones. La base de datos en memoria permite controlar el estado inicial con precisión. |
+
+<img width="656" height="526" alt="image" src="https://github.com/user-attachments/assets/9fd26963-9bac-45d6-b15b-3e90ff18093d" />
