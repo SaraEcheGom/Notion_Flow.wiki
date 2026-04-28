@@ -144,3 +144,15 @@ A partir de la ejecución de las pruebas de usabilidad se esperan obtener los si
 
 Este protocolo constituye un paso fundamental para validar que la aplicación cumple con los principios básicos de usabilidad en el contexto escolar para el que fue diseñada. A través de una metodología estructurada y centrada en los usuarios finales, se busca garantizar que tanto estudiantes como docentes puedan interactuar con la plataforma de manera intuitiva, eficiente y satisfactoria.
 Los resultados obtenidos no solo servirán como base para la mejora continua del sistema, sino que también orientarán las decisiones de diseño y desarrollo en los sprints siguientes, asegurando que cada iteración responda de forma más precisa a las necesidades reales del entorno educativo.
+
+## Pruebas Automáticas de Software
+
+| Funcionalidad | Tipo de Prueba | Justificación |
+|---|---|---|
+| **Registro de usuario** (estudiante, profesor y admin pueden registrarse) | Unitaria | La lógica de validación de roles y tokens es independiente de la base de datos. Las pruebas unitarias permiten verificar rápidamente los flujos de autorización sin infraestructura adicional. |
+| **Inicio de sesión** (usuario ingresa con email y contraseña) | Unitaria | La generación y validación del token JWT es lógica pura. Se puede aislar y probar sin necesidad de base de datos real, lo que hace las pruebas rápidas y determinísticas. |
+| **Creación de curso** (admin puede crear un curso y asignarlo a un profesor) | Unitaria | Se usa base de datos en memoria (InMemory) para validar que el curso se persiste correctamente con sus atributos. Permite probar la lógica sin depender del servidor PostgreSQL. |
+| **Inscripción de estudiante a curso** (admin asigna estudiantes a un curso existente) | Unitaria | Es necesario verificar la regla de negocio que impide inscripción duplicada. La prueba unitaria permite simular el estado previo de la base de datos de forma controlada. |
+| **Registro y actualización de notas** (profesor puede ingresar y modificar notas de estudiantes) | Unitaria | Existen dos flujos distintos: crear nota nueva y actualizar una existente. Las pruebas unitarias permiten verificar ambos de forma independiente y detectar regresiones fácilmente. |
+| **Publicación de contenido en curso** (profesor publica materiales para sus estudiantes) | Unitaria | La lógica de creación de contenido (título, tipo, URL, fecha automática) se puede validar de forma aislada. No requiere integración con servicios externos para verificar su correcto funcionamiento. |
+| **Consulta de evaluaciones por curso** (estudiante y profesor pueden ver las evaluaciones de un curso) | Unitaria | Se necesita verificar tanto el caso con evaluaciones existentes como el caso de curso sin evaluaciones. La base de datos en memoria permite controlar el estado inicial con precisión. |
