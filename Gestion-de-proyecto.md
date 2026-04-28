@@ -521,3 +521,142 @@ _Para_ acceder a mis funciones según mi rol
 * Redirección según rol
 
 **Responsable:** Juan Pablo Corena
+---
+
+## Sprint 2
+
+El propósito del Sprint 2 es iterar y mejorar la implementación del producto, consolidando la base técnica desarrollada en el Sprint 1 e incorporando nuevas funcionalidades centradas en la gestión de actividades académicas dentro de la aplicación móvil. Durante este sprint se habilitará la creación, edición, eliminación y asignación de actividades, incluyendo actividades tipo cuestionario, avanzando así hacia una versión funcional más completa del MVP.
+Este propósito se encuentra alineado con la Épica 2: Gestión de Actividades, cuyo objetivo es permitir a los profesores crear y administrar actividades académicas y a los estudiantes acceder a ellas dentro de la plataforma. El incremento resultante de este sprint permitirá contar con un sistema funcional de gestión de actividades, requisito indispensable para la implementación posterior del seguimiento del progreso académico y la generación de reportes dentro de la plataforma.
+
+### Capacidad del Sprint
+
+*  **Duración:** Se estima que el desarrollo de las historias de usuario incluidas en este Sprint tendrá una duración aproximada de siete semanas.
+* **Capacidad estimada del equipo:** 15 puntos
+
+### **Historias De Usuario**
+
+**5. Crear actividad tipo cuestionario:**
+_Como_ profesor de la institución
+_Quiero_ crear actividades tipo cuestionario dentro de la plataforma
+_Para_ evaluar el conocimiento de mis estudiantes de manera estructurada y hacer seguimiento a su desempeño académico
+
+**Prioridad:** Alta
+**Estimación:** 5 Puntos
+
+**Tareas:**
+* Diseñar interfaz de creación de cuestionario
+* Implementar formulario con nombre, descripción y fecha límite
+* Implementar lógica para agregar múltiples preguntas y definir su tipo
+* Implementar definición de respuesta correcta por pregunta
+* Implementar asignación del cuestionario a estudiantes o grupos
+* Implementar registro de respuestas de los estudiantes
+* Implementar vista de resultados y calificaciones para el profesor
+* Implementar validaciones y mensajes de error por datos incompletos
+
+**Criterios:**
+*  El sistema debe permitir al profesor crear un cuestionario con un nombre, descripción y fecha límite.
+*  El profesor debe poder agregar múltiples preguntas al cuestionario.
+*  El sistema debe permitir definir el tipo de pregunta.
+*  El profesor debe poder definir la respuesta correcta para cada pregunta.
+*  El sistema debe permitir asignar el cuestionario a uno o varios estudiantes o grupos.
+*  El cuestionario debe quedar guardado y disponible para los estudiantes asignados.
+*  El sistema debe registrar las respuestas de los estudiantes.
+* El sistema debe permitir al profesor visualizar los resultados y calificaciones obtenidas.
+*  En caso de datos incompletos, el sistema debe mostrar mensajes de error antes de guardar.
+
+**Responsable:** Juan Carlos Muñoz
+
+**6. Editar actividad:**
+_Como_ profesor de la institución
+_Quiero_ editar las actividades que he creado dentro de la plataforma
+_Para_ actualizar, corregir o mejorar su contenido según las necesidades académicas
+
+**Prioridad:** Media
+**Estimación:** 3 Puntos
+
+**Tareas:**
+* Diseñar interfaz de edición de actividad
+* Implementar vista de listado de actividades creadas por el profesor
+* Implementar selección de actividad específica para editar
+* Implementar formulario de edición con campos de título, descripción, preguntas, respuestas y fechas
+* Implementar lógica de guardado de cambios
+* Implementar actualización inmediata de los cambios en la plataforma
+* Implementar manejo de modificaciones cuando la actividad ya ha sido respondida por estudiantes
+* Implementar validaciones y mensajes de error por datos inválidos o incompletos
+* Implementar control de permisos para restringir la edición al profesor creador
+
+**Criterios:**
+ * El sistema debe permitir al profesor visualizar la lista de actividades previamente creadas.
+*  El profesor debe poder seleccionar una actividad específica para editarla.
+*  El sistema debe permitir modificar datos como título, descripción, preguntas, respuestas y fechas.
+* El sistema debe guardar los cambios realizados en la actividad.
+*  El sistema debe reflejar inmediatamente las actualizaciones realizadas.
+* Si la actividad ya ha sido respondida por estudiantes, el sistema debe manejar las modificaciones sin afectar la integridad de los resultados o mostrar advertencias.
+*  En caso de datos inválidos o incompletos, el sistema debe mostrar mensajes de error.
+* Solo el profesor que creó la actividad o con permisos adecuados puede editar la actividad.
+
+**Responsable:** Juan Pablo Corena
+
+**7. Eliminar actividad:**
+_Como_ profesor de la institución
+_Quiero_ eliminar actividades creadas dentro de la plataforma
+_Para_ mantener organizado y actualizado mi contenido académico
+
+**Prioridad:** Media
+**Estimación:** 2 Puntos
+
+**Tareas:**
+* Diseñar interfaz de eliminación de actividad
+* Implementar vista de listado de actividades creadas por el profesor
+* Implementar selección de actividad específica para eliminar
+* Implementar modal o pantalla de confirmación antes de eliminar
+* Implementar lógica de eliminación permanente o envío a papelera
+* Implementar actualización automática del listado tras la eliminación
+* Implementar advertencia cuando la actividad tiene respuestas de estudiantes asociadas
+* Implementar control de permisos para restringir la eliminación al profesor creador
+* Implementar mensaje de error en caso de que la acción no pueda completarse
+
+**Criterios:**
+*  El sistema debe permitir al profesor visualizar la lista de sus actividades creadas.
+* El profesor debe poder seleccionar una actividad específica para eliminarla.
+*  El sistema debe solicitar una confirmación antes de eliminar la actividad.
+*  El sistema debe eliminar la actividad seleccionada de forma permanente o enviarla a la papelera.
+*  El sistema debe actualizar el listado de actividades después de la eliminación.
+*  Si la actividad tiene respuestas de estudiantes, el sistema debe mostrar una advertencia antes de eliminarla.
+* Solo el profesor que creó la actividad o con permisos adecuados puede eliminarla.
+*  En caso de error, el sistema debe mostrar un mensaje indicando que la acción no pudo completarse.
+
+**Responsable:** Sara Echeverri Gómez
+
+**8. Asignar actividad:**
+_Como_ profesor de la institución
+_Quiero_ asignar actividades a mis estudiantes a través de la plataforma
+_Para_ que puedan resolverlas de forma autónoma desde casa y reforzar su aprendizaje
+
+**Prioridad:** Alta
+**Estimación:** 5 Puntos
+
+**Tareas:**
+* Diseñar interfaz de asignación de actividad
+* Implementar selección de actividad previamente creada
+* Implementar selección de uno o varios estudiantes como destinatarios
+* Implementar definición de fecha de inicio y fecha límite de entrega
+* Implementar lógica de notificación o visibilidad de la actividad para los estudiantes asignados
+* Implementar visualización de la actividad asignada en el panel del estudiante como pendiente
+* Implementar registro de la asignación en el sistema
+* Implementar vista para que el profesor consulte qué estudiantes tienen la actividad asignada
+* Implementar validaciones y mensajes de error por datos incompletos
+* Implementar control de permisos para que solo el profesor asigne actividades a sus propios estudiantes
+
+**Criterios:**
+ * El sistema debe permitir al profesor seleccionar una actividad previamente creada.
+*  El profesor debe poder elegir uno o varios estudiantes a los cuales asignar la actividad.
+*  El sistema debe permitir definir una fecha de inicio y una fecha límite de entrega.
+*  El sistema debe notificar o hacer visible la actividad a los estudiantes asignados.
+*  La actividad asignada debe aparecer en el panel del estudiante como pendiente.
+*  El sistema debe registrar la asignación de la actividad.
+*  El profesor debe poder visualizar qué estudiantes tienen la actividad asignada.
+*  En caso de datos incompletos, el sistema debe mostrar un mensaje de error.
+*  Solo el profesor puede asignar actividades a sus propios estudiantes.
+
+**Responsable:** Paula Andrea Arroyave
