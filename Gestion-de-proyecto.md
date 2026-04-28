@@ -190,6 +190,201 @@ Juan Carlos Muñoz | Backend | Estabilidad del sistema | Verificó el funcionami
   * Mantener reuniones de seguimiento constantes.
 
 ---
+Aquí está todo organizado en un solo bloque de markdown limpio:
+
+---
+
+## Semana 8
+
+| Responsable | Área | Lo que debía hacer | Lo que realizó esta semana | Bloqueos | Próximas actividades |
+|--|--|--|--|--|--|
+| Sara Echeverri Gómez | Planificación Sprint 2 y Diseño de Contenidos | Definir historias del Sprint 2 y apoyar el diseño del módulo de contenidos | Elaboró la planificación del Sprint 2 y comenzó a diseñar la estructura de tipos de contenido educativo. No logró finalizar la taxonomía de categorías porque los requisitos del módulo aún no estaban completamente definidos por el equipo. | Los requisitos del módulo de contenidos no estaban definidos al momento de iniciar el diseño. | Reunirse con el equipo para aclarar requisitos y retomar el diseño de la taxonomía. |
+| Paula Andrea Arroyave | Coordinación Scrum y Documentación de Flujos | Iniciar el Sprint 2 y documentar los flujos de usuario | Facilitó la reunión de Sprint Planning, distribuyó las tareas del sprint y comenzó a documentar los flujos de interacción del módulo de contenidos. No pudo completar todos los diagramas porque algunos flujos dependían de decisiones de diseño aún pendientes. | Algunos flujos de usuario no podían documentarse porque las decisiones de diseño de interfaz aún no estaban definidas. | Coordinar con Juan Pablo la definición de los flujos pendientes y retomar la documentación. |
+| Juan Pablo Corena | Frontend | Desarrollar módulo de contenidos en el frontend | Inició el desarrollo de las vistas para la gestión de contenidos educativos, incluyendo la pantalla de carga de materiales y el listado de contenidos por curso. | Ajustes en la estructura de rutas de navegación retrasaron el inicio del desarrollo de las vistas. | Resolver la estructura de rutas e integrar vistas con los endpoints del backend. |
+| Juan Carlos Muñoz | Backend | Preparar endpoints para gestión de contenidos | Comenzó el desarrollo de los endpoints del módulo de contenidos. No pudo completarlos porque la estructura de los modelos de datos requirió una revisión inesperada. | La estructura de los modelos de datos requirió una revisión inesperada que retrasó el desarrollo de los endpoints. | Finalizar la revisión de modelos y completar los endpoints del módulo de contenidos. |
+
+### Retrospectiva
+
+- **Objetivo:** Iniciar el Sprint 2 con la planificación definida y avanzar en el módulo de gestión de contenidos educativos.
+
+- **Lo que fue bien:**
+  - La planificación del Sprint 2 quedó estructurada y el equipo tiene claridad sobre los compromisos del sprint.
+  - Todos los miembros identificaron sus bloqueos a tiempo y los comunicaron al equipo.
+
+- **Lo que no fue tan bien:**
+  - El sprint arrancó con bloqueos simultáneos en los cuatro miembros del equipo, lo que redujo el avance general de la semana.
+
+- **Acciones de mejora:**
+  - Realizar una sesión de alineación técnica y de diseño antes de iniciar el desarrollo de cada módulo.
+  - Definir los modelos de datos y los flujos de usuario como paso previo obligatorio al desarrollo.
+
+---
+
+## Semana 9
+
+| Responsable | Área | Lo que debía hacer | Lo que realizó esta semana | Bloqueos | Próximas actividades |
+|--|--|--|--|--|--|
+| Sara Echeverri Gómez | Diseño de Contenidos y Criterios de Aceptación | Finalizar la taxonomía de contenidos y redactar criterios de aceptación | Tras la reunión de alineación definió la taxonomía de tipos de contenido. Intentó redactar los criterios de aceptación del módulo pero las historias de usuario estaban descritas de forma muy general, lo que dificultó establecer condiciones verificables. Los dejó parcialmente redactados. | Las historias de usuario estaban descritas de manera muy general, lo que impidió definir criterios de aceptación precisos. | Refinar las historias junto con el equipo y completar los criterios pendientes. |
+| Paula Andrea Arroyave | Documentación Técnica | Documentar el módulo de contenidos | Completó los flujos de interacción pendientes de la semana anterior y redactó la documentación técnica del módulo de contenidos describiendo los endpoints, modelos de datos y reglas de negocio. | No se presentaron bloqueos. | Elaborar la sección del manual de usuario para el módulo de contenidos. |
+| Juan Pablo Corena | Frontend | Integración del módulo de contenidos | Resolvió la estructura de rutas y conectó las vistas de contenidos con los endpoints del backend. | No se presentaron bloqueos. | Mejorar la experiencia de usuario en las vistas de contenidos. |
+| Juan Carlos Muñoz | Backend | Integración y pruebas del módulo de contenidos | Finalizó la revisión de modelos, completó los endpoints del módulo de contenidos y verificó su funcionamiento junto con el módulo de cursos y usuarios. | No se presentaron bloqueos. | Preparar el módulo de notificaciones del sistema. |
+
+### Retrospectiva
+
+- **Objetivo:** Resolver los bloqueos de la semana anterior e integrar el módulo de contenidos entre frontend y backend.
+
+- **Lo que fue bien:**
+  - Juan Pablo y Juan Carlos resolvieron sus bloqueos y avanzaron de forma significativa.
+  - Paula completó la documentación técnica del módulo de contenidos.
+  - La integración entre frontend y backend avanzó satisfactoriamente.
+
+- **Lo que no fue tan bien:**
+  - Las historias de usuario poco detalladas volvieron a generar dificultades para Sara al definir criterios de aceptación.
+
+- **Acciones de mejora:**
+  - Refinar las historias de usuario con ejemplos concretos antes de comenzar su desarrollo.
+  - Incluir una revisión del nivel de detalle de las historias como parte del proceso de planificación.
+
+---
+
+## Semana 10
+
+| Responsable | Área | Lo que debía hacer | Lo que realizó esta semana | Bloqueos | Próximas actividades |
+|--|--|--|--|--|--|
+| Sara Echeverri Gómez | Pruebas Manuales | Ejecutar casos de prueba del módulo de contenidos | Refinó las historias de usuario pendientes y completó los criterios de aceptación. Intentó ejecutar los casos de prueba manuales pero el entorno de pruebas presentó problemas de configuración que impidieron completar la validación. Solo pudo probar dos de los cinco flujos planificados. | El entorno de pruebas no estaba correctamente configurado, lo que impidió ejecutar la mayoría de los casos de prueba planificados. | Coordinar con Juan Carlos la corrección del entorno y retomar los casos de prueba pendientes. |
+| Paula Andrea Arroyave | Documentación y Diseño de Encuesta | Actualizar la documentación y diseñar un instrumento de evaluación | Elaboró la sección del manual de usuario para el módulo de contenidos y diseñó una encuesta de satisfacción de usuario para aplicar en futuras sesiones de prueba. No pudo validar el instrumento con el equipo porque la reunión de revisión fue cancelada por falta de disponibilidad. | La reunión de revisión de la encuesta fue cancelada por falta de disponibilidad del equipo, dejando el instrumento sin validar. | Reagendar la revisión de la encuesta y ajustarla según el feedback del equipo. |
+| Juan Pablo Corena | Frontend | Mejorar experiencia de usuario | Realizó mejoras visuales en las vistas de contenidos y cursos y ajustó la navegación entre pantallas. | No se presentaron bloqueos. | Desarrollar las vistas de seguimiento del progreso del estudiante. |
+| Juan Carlos Muñoz | Backend | Módulo de notificaciones | Inició el desarrollo del módulo de notificaciones implementando la lógica para generar alertas automáticas al asignar nuevos contenidos a un curso. No pudo avanzar completamente porque la librería de notificaciones seleccionada no era compatible con la versión del framework del proyecto. | La librería de notificaciones seleccionada no era compatible con la versión del framework del proyecto. | Evaluar librerías alternativas y retomar el desarrollo del módulo de notificaciones. |
+
+### Retrospectiva
+
+- **Objetivo:** Avanzar en pruebas manuales, notificaciones y mejoras de experiencia de usuario.
+
+- **Lo que fue bien:**
+  - Juan Pablo avanzó sin bloqueos y mejoró la experiencia visual de la aplicación.
+  - Las historias de usuario quedaron refinadas con criterios de aceptación completos.
+
+- **Lo que no fue tan bien:**
+  - Tres miembros del equipo enfrentaron bloqueos simultáneamente, lo que redujo el avance general.
+  - El problema de compatibilidad de la librería no fue detectado antes de iniciar el desarrollo.
+
+- **Acciones de mejora:**
+  - Verificar la compatibilidad de librerías externas antes de incluirlas en el plan de desarrollo.
+  - Verificar el entorno de pruebas al inicio de cada semana antes de comprometer tareas de validación.
+  - Proteger los espacios de revisión en equipo para que no sean cancelados sin reagendarse de inmediato.
+
+---
+
+## Semana 11
+
+| Responsable | Área | Lo que debía hacer | Lo que realizó esta semana | Bloqueos | Próximas actividades |
+|--|--|--|--|--|--|
+| Sara Echeverri Gómez | Pruebas Manuales | Retomar y completar los casos de prueba pendientes | Retomó la ejecución de los casos de prueba del módulo de contenidos una vez corregido el entorno. Ejecutó tres de los cinco flujos pendientes y detectó dos defectos en el flujo de eliminación de contenidos. No alcanzó a probar los dos flujos restantes por el tiempo perdido la semana anterior. | El tiempo perdido por los problemas del entorno la semana anterior redujo el margen disponible para completar todos los casos de prueba. | Completar los flujos de prueba pendientes y hacer seguimiento a la corrección de los defectos reportados. |
+| Paula Andrea Arroyave | Aplicación de Encuesta y Análisis de Resultados | Validar la encuesta y aplicarla con usuarios internos | Reagendó y realizó la revisión de la encuesta con el equipo, incorporó los ajustes sugeridos y la aplicó con un grupo piloto de tres usuarios internos. Analizó los resultados y documentó hallazgos y recomendaciones. | No se presentaron bloqueos. | Presentar los hallazgos al equipo e incorporarlos al backlog. |
+| Juan Pablo Corena | Frontend | Vistas de progreso del estudiante | Desarrolló las pantallas de seguimiento del progreso del estudiante mostrando el avance por curso y los contenidos completados. Los datos del backend llegaban en un formato diferente al esperado, lo que obligó a detener la integración hasta aclarar el contrato de datos con Juan Carlos. | El formato de los datos de progreso del backend no coincidía con el esperado por el frontend, lo que bloqueó la integración de las vistas. | Definir el contrato de datos con Juan Carlos y retomar la integración de las vistas de progreso. |
+| Juan Carlos Muñoz | Backend | Integración del módulo de notificaciones | Evaluó librerías alternativas, seleccionó una compatible con el framework del proyecto y completó el módulo de notificaciones permitiendo que los estudiantes reciban alertas al añadirse nuevos contenidos a sus cursos. | No se presentaron bloqueos. | Preparar endpoints para el módulo de progreso y definir el contrato de datos con Juan Pablo. |
+
+### Retrospectiva
+
+- **Objetivo:** Retomar las pruebas manuales, integrar notificaciones y avanzar en las vistas de progreso.
+
+- **Lo que fue bien:**
+  - El módulo de notificaciones quedó integrado satisfactoriamente tras resolver el problema de compatibilidad.
+  - Paula completó el ciclo de la encuesta de satisfacción y generó recomendaciones concretas.
+  - Sara detectó defectos reales en el módulo de contenidos.
+
+- **Lo que no fue tan bien:**
+  - La falta de un contrato de datos definido entre frontend y backend bloqueó la integración de las vistas de progreso.
+
+- **Acciones de mejora:**
+  - Definir el contrato de datos antes de iniciar el desarrollo paralelo entre frontend y backend.
+  - Planificar un colchón de tiempo para tareas de prueba que dependan de entornos externos.
+
+---
+
+## Semana 12
+
+| Responsable | Área | Lo que debía hacer | Lo que realizó esta semana | Bloqueos | Próximas actividades |
+|--|--|--|--|--|--|
+| Sara Echeverri Gómez | Pruebas de Regresión y Reporte de Calidad | Cerrar casos de prueba y elaborar el reporte de calidad | Completó los dos flujos de prueba pendientes y verificó que los defectos reportados fueron corregidos. Ejecutó pruebas de regresión sobre los módulos de autenticación y cursos. No pudo entregar el reporte de calidad porque la corrección de uno de los defectos llegó al final de la semana y tuvo que re-ejecutar casos de prueba. | La corrección de un defecto llegó al final de la semana, lo que obligó a re-ejecutar casos de prueba y retrasó la entrega del reporte. | Finalizar el reporte de calidad con los resultados completos para el cierre del sprint. |
+| Paula Andrea Arroyave | Actualización del Manual de Usuario y Sprint Review | Documentar los módulos finales y facilitar el cierre del sprint | Actualizó el manual de usuario incorporando los módulos de notificaciones y progreso del estudiante, organizó el Sprint Review y recopiló el feedback del equipo. | No se presentaron bloqueos. | Iniciar la documentación del siguiente sprint. |
+| Juan Pablo Corena | Frontend | Integración de vistas de progreso | Una vez definido el contrato de datos retomó y completó la integración de las vistas de progreso con el backend. Realizó ajustes finales en la interfaz para garantizar consistencia visual. | No se presentaron bloqueos. | Preparar las interfaces para el protocolo de usabilidad del siguiente sprint. |
+| Juan Carlos Muñoz | Backend | Endpoints de progreso y cierre técnico | Desarrolló los endpoints para el módulo de progreso del estudiante y realizó una revisión general del backend. Durante la revisión detectó un problema de rendimiento en las consultas del módulo de cursos que requirió optimización no planificada. | Un problema de rendimiento en las consultas del módulo de cursos requirió optimización no planificada. | Verificar que la optimización no introdujo regresiones y preparar el entorno de pruebas para el siguiente sprint. |
+
+### Retrospectiva
+
+- **Objetivo:** Cerrar el Sprint 2 con todas las funcionalidades comprometidas y el reporte de calidad del sistema.
+
+- **Lo que fue bien:**
+  - Las vistas de progreso quedaron integradas satisfactoriamente tras definir el contrato de datos.
+  - Paula completó el manual de usuario y facilitó el Sprint Review sin inconvenientes.
+  - Juan Carlos identificó y resolvió un problema de rendimiento antes del cierre del sprint.
+
+- **Lo que no fue tan bien:**
+  - El reporte de calidad de Sara no pudo entregarse en el plazo por la llegada tardía de una corrección.
+  - La optimización no planificada del backend consumió tiempo que Juan Carlos tenía reservado para otras tareas.
+
+- **Acciones de mejora:**
+  - Establecer una fecha límite interna para corrección de defectos, anterior al cierre del sprint, para dar margen a las pruebas finales.
+  - Incluir revisiones de rendimiento como parte del proceso de desarrollo y no solo al final del sprint.
+
+---
+
+## Semana 13
+
+| Responsable | Área | Lo que debía hacer | Lo que realizó esta semana | Bloqueos | Próximas actividades |
+|--|--|--|--|--|--|
+| Sara Echeverri Gómez | Reporte de Calidad y Planificación Sprint 3 | Entregar el reporte pendiente e iniciar la planificación del Sprint 3 | Finalizó y entregó el reporte de calidad del Sprint 2. Comenzó la planificación del Sprint 3 pero no pudo estimar varias historias porque dependían de decisiones técnicas sobre el módulo de evaluaciones que el equipo aún no había tomado. | Decisiones técnicas pendientes bloquearon la estimación de varias historias del Sprint 3. | Retomar la estimación una vez el equipo defina el enfoque técnico del módulo de evaluaciones. |
+| Paula Andrea Arroyave | Coordinación Scrum y Preparación del Protocolo de Usabilidad | Coordinar el cierre del Sprint 2 y apoyar la preparación del protocolo de usabilidad | Coordinó la retrospectiva del Sprint 2 y documentó las acciones de mejora acordadas. Apoyó a Juan Pablo en la estructura del protocolo de usabilidad elaborando los perfiles de usuario y el guion de las sesiones. Tuvo dificultades para conseguir participantes disponibles para la semana siguiente. | Dificultad para confirmar la disponibilidad de participantes externos para las sesiones de usabilidad. | Continuar la convocatoria y garantizar un mínimo de tres personas confirmadas para la semana siguiente. |
+| Juan Pablo Corena | Frontend | Preparación para pruebas de usabilidad | Revisó las interfaces existentes, documentó los flujos de interacción a evaluar y diseñó las tareas representativas del protocolo. No pudo finalizar el guion completo porque requería confirmación de los perfiles de usuario que aún no estaban definidos. | La definición de los perfiles de usuario participante estaba pendiente, lo que impidió finalizar el guion de las sesiones. | Coordinar con Paula la definición de perfiles y completar el guion de las sesiones. |
+| Juan Carlos Muñoz | Backend | Preparación del entorno de pruebas | Configuró el entorno de pruebas, estableció los datos de prueba necesarios y definió los casos de prueba para el módulo de automatización cubriendo los flujos principales del sistema. | No se presentaron bloqueos. | Ejecutar las pruebas de automatización en la semana siguiente. |
+
+### Retrospectiva
+
+- **Objetivo:** Cerrar formalmente el Sprint 2 y preparar las actividades de calidad del Sprint 3.
+
+- **Lo que fue bien:**
+  - El reporte de calidad del Sprint 2 quedó finalizado y entregado.
+  - Juan Carlos dejó el entorno de pruebas listo para la semana siguiente.
+  - La retrospectiva del Sprint 2 generó acciones de mejora concretas y aplicables.
+
+- **Lo que no fue tan bien:**
+  - Las decisiones técnicas pendientes volvieron a bloquear el trabajo de Sara en la planificación.
+  - La falta de coordinación temprana entre Paula y Juan Pablo retrasó la preparación del protocolo de usabilidad.
+
+- **Acciones de mejora:**
+  - Tomar las decisiones técnicas de arquitectura al inicio del sprint, no durante la planificación.
+  - Iniciar la convocatoria de participantes externos con al menos dos semanas de anticipación.
+
+---
+
+## Semana 14
+
+| Responsable | Área | Lo que debía hacer | Lo que realizó esta semana | Bloqueos | Próximas actividades |
+|--|--|--|--|--|--|
+| Sara Echeverri Gómez | Planificación Sprint 3 y Casos de Prueba | Completar la planificación del Sprint 3 y redactar casos de prueba | Una vez el equipo definió el enfoque técnico del módulo de evaluaciones completó la planificación del Sprint 3. Redactó los primeros casos de prueba del módulo pero encontró ambigüedades en la descripción funcional que le impidieron terminarlos. | La descripción funcional del módulo de evaluaciones tenía ambigüedades que dificultaron la redacción de casos de prueba precisos. | Aclarar las ambigüedades con el equipo y finalizar los casos de prueba del módulo de evaluaciones. |
+| Paula Andrea Arroyave | Coordinación de Sesiones de Usabilidad y Análisis | Coordinar la logística del protocolo y documentar los resultados | Confirmó la asistencia de los participantes, coordinó la logística de las sesiones, observó las pruebas tomando notas detalladas y elaboró el informe de resultados con hallazgos, métricas y recomendaciones de mejora. | No se presentaron bloqueos. | Presentar el informe al equipo e incorporar las mejoras al backlog del Sprint 3. |
+| Juan Pablo Corena | Pruebas de Usabilidad | Diseñar y ejecutar el protocolo de usabilidad del sistema | Finalizó el guion de las sesiones con los perfiles confirmados por Paula, facilitó las sesiones con usuarios reales, guió a los participantes a través de los flujos de la aplicación y recopiló los datos de interacción identificando los principales problemas de usabilidad con sus recomendaciones de mejora. | No se presentaron bloqueos. | Implementar las mejoras de usabilidad identificadas en las vistas prioritarias. |
+| Juan Carlos Muñoz | Pruebas de Automatización | Desarrollar y ejecutar pruebas automatizadas del sistema | Desarrolló el conjunto de pruebas de automatización cubriendo los flujos principales de autenticación, gestión de cursos y contenidos educativos. Durante la ejecución detectó que varios casos fallaban por cambios recientes en los endpoints que no habían sido comunicados al equipo, lo que obligó a ajustar los casos antes de obtener resultados válidos. | Cambios recientes en los endpoints no comunicados al equipo invalidaron varios casos de prueba ya desarrollados. | Ampliar la cobertura de pruebas automatizadas a los módulos de progreso y notificaciones. |
+
+### Retrospectiva
+
+- **Objetivo:** Ejecutar el protocolo de usabilidad y las pruebas de automatización, y avanzar en la planificación del Sprint 3.
+
+- **Lo que fue bien:**
+  - El protocolo de usabilidad se ejecutó exitosamente y generó hallazgos concretos y accionables.
+  - El informe de Paula quedó completo y bien documentado para incorporarse al backlog.
+  - La planificación del Sprint 3 quedó finalizada.
+
+- **Lo que no fue tan bien:**
+  - Los cambios en los endpoints sin comunicar al equipo generaron reproceso en las pruebas de Juan Carlos.
+  - Las ambigüedades funcionales bloquearon a Sara por tercera vez en el sprint, evidenciando un problema recurrente en la documentación de requisitos.
+
+- **Acciones de mejora:**
+  - Establecer un proceso formal para comunicar cambios en los endpoints antes de implementarlos.
+  - Revisar la descripción funcional de cada módulo en equipo antes de comenzar su diseño o prueba.
+  - Iniciar la convocatoria de participantes para pruebas de usabilidad con al menos dos semanas de anticipación.
+---
 ## Sprint 1
 El propósito del Sprint 1 es desarrollar e implementar la funcionalidad base del sistema, centrada en la gestión inicial de cuentas y la autenticación de usuarios dentro de la aplicación móvil. Durante este sprint se habilitará el acceso al sistema mediante roles diferenciados (Profesor, Estudiante y Administrador) y se definirá la estructura necesaria para la asignación de estudiantes a docentes.
 
