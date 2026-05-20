@@ -742,3 +742,179 @@ _Para_ que puedan resolverlas de forma autónoma desde casa y reforzar su aprend
 *  Solo el profesor puede asignar actividades a sus propios estudiantes.
 
 **Responsable:** Paula Andrea Arroyave
+
+# Desarrollo de Código — Sprint 3
+
+## Entregable
+
+Desarrollo funcional mínimo viable (MVP) con las funcionalidades planeadas para el Sprint 3, disponible en el repositorio:
+**https://github.com/SaraEcheGom/Notion_Flow**
+
+---
+
+## 1. Cumplimiento Funcional
+
+### 1.1 Historias de usuario implementadas
+
+Todas las historias de usuario comprometidas para el Sprint 3 fueron implementadas correctamente en el MVP.
+
+| ID | Historia de usuario | Prioridad | Puntos | Estado |
+|---|---|---|---|---|
+| HU-09 | Crear y publicar quiz con preguntas | Alta | 8 | Completado |
+| HU-10 | Presentar quiz y recibir calificación automática | Alta | 8 | Completado |
+| HU-11 | Crear y gestionar apuntes por tema | Alta | 5 | Completado |
+| HU-12 | Chat con asistente de inteligencia artificial | Alta | 8 | Completado |
+| HU-13 | Dashboard de seguimiento académico para docentes | Media | 3 | Completado |
+| HU-14 | Despliegue de la aplicación en nube pública | Alta | 2 | Completado |
+| HU-15 | Pruebas automatizadas del sistema | Alta | 2 | Completado |
+
+**Total:** 7 historias de usuario — 36 puntos — 100% completado
+
+### 1.2 Criterios de aceptación verificados
+
+**HU-09 — Crear y publicar quiz:**
+- El sistema permite al docente crear un quiz con título, duración en minutos, número máximo de intentos y fecha de cierre
+- El docente puede agregar preguntas de tipo opción múltiple, verdadero/falso y respuesta corta
+- Cada pregunta permite definir la respuesta correcta y una explicación opcional
+- El quiz queda asociado a un tema y visible para los estudiantes del curso
+
+**HU-10 — Presentar quiz con calificación automática:**
+- El estudiante navega entre preguntas usando los botones Anterior y Siguiente
+- Al enviar respuestas el sistema califica automáticamente las preguntas objetivas y registra el puntaje
+- Si el estudiante supera el número máximo de intentos el sistema bloquea el acceso
+- La pantalla de resultados muestra el puntaje, los aciertos y la retroalimentación por pregunta
+- El historial de intentos muestra fecha, puntaje y número de intento
+
+**HU-11 — Apuntes digitales:**
+- El estudiante puede crear apuntes con título y contenido asociados a un tema específico
+- El sistema solo muestra al estudiante sus propios apuntes
+- El estudiante puede adjuntar imágenes o archivos a sus apuntes
+- Al intentar eliminar un apunte ajeno el sistema retorna error de autorización
+
+**HU-12 — Asistente de IA:**
+- El estudiante puede enviar preguntas sobre el tema activo y recibir respuestas contextualizadas
+- Si el proveedor principal falla el sistema cambia automáticamente al proveedor de respaldo
+- El historial del chat se conserva entre sesiones
+
+**HU-13 — Dashboard de seguimiento:**
+- El dashboard muestra el progreso promedio del curso por tema y el promedio de puntajes en quizzes
+- El docente puede ver el detalle individual de cada estudiante
+
+**HU-14 — Despliegue:**
+- La aplicación está desplegada correctamente en AWS EC2 con contenedores corriendo
+- La API responde al health check con status 200
+- La aplicación es accesible desde internet
+
+**HU-15 — Pruebas automatizadas:**
+- 31 pruebas unitarias pasan sin fallos con el comando `dotnet test`
+- Las pruebas cubren los cinco controladores principales del sistema
+
+---
+
+## 2. Gestión Técnica del Desarrollo
+
+### 2.1 Uso de Git
+
+El equipo utilizó Git como sistema de control de versiones durante todo el Sprint 3 siguiendo las prácticas establecidas desde el inicio del proyecto.
+
+**Flujo de trabajo:**
+- Cada funcionalidad fue desarrollada en una rama independiente con nomenclatura `feature/nombre-funcionalidad`
+- Los cambios se integraron a la rama principal (`main`) mediante pull requests
+- Cada pull request fue revisado por al menos un integrante del equipo antes de hacer merge
+- Los commits tienen mensajes descriptivos que indican el alcance del cambio
+
+**Ramas del Sprint 3:**
+| Rama | Funcionalidad |
+|---|---|
+| `feature/quizzes-controller` | Módulo de quizzes y calificación automática |
+| `feature/notes-controller` | Módulo de apuntes del estudiante |
+| `feature/ai-assistant` | Integración del asistente de IA |
+| `feature/dashboard-progress` | Dashboard de seguimiento del docente |
+| `feature/automated-tests` | Pruebas automatizadas del sistema |
+| `feature/docker-deploy` | Configuración de Docker y despliegue |
+
+### 2.2 Estructura del repositorio
+
+El repositorio está organizado en tres proyectos principales:
+
+```
+Notion_Flow/
+├── NotionFlow.Api/              # API Backend en ASP.NET Core
+│   ├── Controllers/
+│   │   ├── AuthController.cs
+│   │   ├── CoursesController.cs
+│   │   ├── NotesController.cs
+│   │   ├── QuizzesController.cs
+│   │   └── InstitutionsController.cs
+│   ├── Models/
+│   ├── DTOs/
+│   ├── Data/
+│   │   └── AppDbContext.cs
+│   └── Dockerfile
+│
+├── NotionFlow.App/              # App móvil en .NET MAUI
+│   ├── Views/
+│   ├── ViewModels/
+│   └── Services/
+│
+├── NotionFlow.Tests/            # Pruebas automatizadas
+│   └── NotionFlowTests-3.cs
+│
+├── docker-compose.yml           # Orquestación de contenedores
+├── .env.example                 # Variables de entorno de referencia
+└── README.md                    # Documentación del repositorio
+```
+
+### 2.3 Herramientas de desarrollo utilizadas
+
+| Herramienta | Uso |
+|---|---|
+| Git + GitHub | Control de versiones y repositorio remoto |
+| .NET 8 / ASP.NET Core | Desarrollo del backend |
+| .NET MAUI | Desarrollo de la app móvil |
+| Entity Framework Core | ORM y migraciones de base de datos |
+| PostgreSQL | Base de datos relacional |
+| Docker + Docker Compose | Contenedores y despliegue |
+| xUnit + Moq | Pruebas unitarias automatizadas |
+| Postman | Pruebas manuales de la API |
+| GitHub Projects | Gestión del backlog y tablero del sprint |
+
+### 2.4 Código del MVP en el repositorio
+
+El repositorio contiene todo el código correspondiente al MVP del Sprint 3:
+
+- **Controladores implementados:** AuthController, CoursesController, NotesController, QuizzesController, InstitutionsController
+- **Modelos de datos:** User, Course, CourseStudent, Topic, Resource, Quiz, Question, QuizAttempt, QuizAnswer, Note, NoteAttachment, Grade, Evaluation, Institution
+- **Migraciones de base de datos:** actualizadas y aplicadas en producción
+- **Archivo docker-compose.yml:** configuración completa para despliegue local y en nube
+- **Proyecto de pruebas:** 31 pruebas unitarias cubriendo los flujos críticos del sistema
+- **README:** actualizado con instrucciones de instalación, configuración y enlace a la aplicación desplegada
+
+---
+
+## 3. Evidencia del Repositorio
+
+**Repositorio:** https://github.com/SaraEcheGom/Notion_Flow
+
+**Rama principal:** `main`
+
+**Último commit del Sprint 3:** Merge de todas las ramas de funcionalidades con el MVP completo
+
+**Comando para ejecutar las pruebas:**
+```bash
+cd NotionFlow.Tests
+dotnet test --verbosity normal
+```
+
+**Resultado esperado:**
+```
+Passed! - Failed: 0, Passed: 31, Skipped: 0, Total: 31
+```
+
+**Comando para correr el proyecto localmente:**
+```bash
+docker-compose up -d
+```
+
+---
+
