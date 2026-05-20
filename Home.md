@@ -626,6 +626,98 @@ El riesgo de cambios regulatorios LGPD presenta severidad moderada, con probabil
 El riesgo de pérdida total de base de datos más quiebra presenta severidad extrema, con probabilidad rara e impacto catastrófico. Se refiere a fallos graves que causan pérdida completa de información y colapso del proyecto. El Tech Lead es accountable y el Product Owner es consultado. La estrategia incluye backups redundantes en 3+ regiones, disaster recovery plan documentado, plan financiero de contingencia y seguro de responsabilidad. Las acciones son configurar backups en 3 regiones geográficas, probar recuperación cada mes, mantener RTO < 4 horas, asegurar 6 meses de runway financiero y documentar plan de disaster recovery completo. La implementación se realiza en Sprint 1 con pruebas mensuales.
 
 ---
+# 6. Viabilidad del Proyecto
+
+## 6.1 Análisis de Viabilidad
+
+### 6.1.1 Viabilidad Técnica
+
+Notion Flow es técnicamente viable gracias a la madurez de las tecnologías seleccionadas y a la experiencia del equipo en su uso.
+
+**Stack tecnológico consolidado:**
+El backend está construido sobre ASP.NET Core (.NET), uno de los frameworks más robustos y ampliamente soportados del mercado. La app móvil usa .NET MAUI, lo que permite una base de código unificada para iOS y Android. La base de datos PostgreSQL es una solución madura, gratuita y de alto rendimiento. Todos estos componentes tienen comunidades activas, documentación extensa y soporte garantizado a largo plazo.
+
+**Infraestructura escalable:**
+El sistema se despliega mediante Docker y docker-compose, lo que facilita la reproducibilidad del entorno y el despliegue en cualquier proveedor de nube pública (AWS, Azure, Google Cloud). La arquitectura modular por servicios permite escalar componentes de forma independiente según la demanda.
+
+**Integración de IA:**
+La integración con APIs externas de inteligencia artificial (Claude/OpenAI) está técnicamente demostrada y documentada. El sistema incluye mecanismos de fallback entre proveedores, lo que garantiza resiliencia ante interrupciones del servicio.
+
+**Evidencia del Sprint 3:**
+El MVP fue desarrollado e implementado exitosamente. Se ejecutaron 21 pruebas unitarias automatizadas con xUnit y Moq, distribuidas en dos controladores: AuthController (8 pruebas) y CoursesController (13 pruebas). Todas pasaron sin fallos, cubriendo los flujos criticos del sistema: registro por roles, autenticacion con JWT, creacion de cursos, inscripcion de estudiantes, registro y actualizacion de notas, evaluaciones y publicacion de contenidos.
+
+**Limitaciones técnicas identificadas y mitigadas:**
+- La conectividad en zonas rurales puede afectar el rendimiento: se planificó una versión PWA optimizada para redes lentas.
+- La dependencia de APIs de IA externas supone un costo variable: se diseñó un sistema de caché inteligente para reducir llamadas redundantes.
+
+### 6.1.2 Viabilidad Operativa
+
+La viabilidad operativa de Notion Flow es sólida, respaldada por la necesidad real del contexto educativo objetivo y por la estructura organizacional del equipo.
+
+**Adopción por parte de los usuarios:**
+Las pruebas de usabilidad realizadas con 6 participantes (3 estudiantes y 3 docentes) arrojaron una tasa de éxito en tareas superior al 80% y una satisfacción promedio de 4.1/5. Esto confirma que la curva de aprendizaje de la plataforma es adecuada para el perfil tecnológico del público objetivo (estudiantes de 10 a 17 años en contexto rural). Los participantes mostraron disposición positiva a adoptar la herramienta en su vida académica cotidiana.
+
+**Capacidad del equipo:**
+El equipo cuenta con los roles necesarios para la operación: Product Owner (gestión de producto y relación con el cliente), Scrum Master (coordinación y procesos), y dos desarrolladores (mantenimiento técnico). Esta estructura es suficiente para operar el MVP en su fase inicial con el colegio piloto.
+
+**Gestión del cambio:**
+Se desarrolló un Manual de Usuario completo, accesible para estudiantes y docentes sin conocimientos técnicos previos. La interfaz fue validada mediante pruebas de usabilidad y ajustada en función de los hallazgos, reduciendo las barreras de adopción. Adicionalmente, se contempla capacitación inicial en la institución.
+
+**Modelo de soporte:**
+Para la fase inicial, el equipo de desarrollo actuará como soporte técnico directo. En la fase de escalamiento, se incorporará un rol de Community Manager/Soporte técnico (contemplado en el presupuesto operativo a $2.000.000/mes).
+
+**Riesgos operativos gestionados:**
+Los principales riesgos identificados rechazo de docentes, brecha digital, y falta de adopción cuentan con estrategias de mitigación documentadas en la sección 4 de este caso de negocio. La validación con usuarios reales durante el Sprint 3 redujo significativamente el riesgo de rechazo.
+
+### 6.1.3 Análisis Costo-Beneficio
+
+**Costos del proyecto (fase de desarrollo 5 meses):**
+
+| Rubro | Total |
+|---|---|
+| Personal (4 integrantes × 5 meses) | $46.000.000 |
+| APIs de IA | $840.000 |
+| Infraestructura y herramientas | $0 (créditos/gratuito) |
+| Otros (transporte, materiales, publicidad, contingencia) | $3.032.000 |
+| **Total pre-operación** | **$37.872.000** |
+
+*Nota: los salarios del equipo están contabilizados a valor de mercado para profesionales junior en Colombia. En la práctica académica, estos costos son asumidos como parte del proyecto de grado.*
+
+**Costos operativos mensuales (post-lanzamiento):**
+- Costo fijo mensual: $48.620.000
+- Costo variable por usuario: $16.800/mes
+
+**Punto de equilibrio:**
+Con un modelo de suscripción institucional de $15.000 COP por estudiante activo al mes, el punto de equilibrio se alcanza con aproximadamente 3.500 estudiantes activos. Considerando que el mercado objetivo inicial es un colegio piloto con 300-1.500 estudiantes, la viabilidad financiera en el corto plazo depende de la expansión a múltiples instituciones o de alianzas con entidades como el Ministerio de Educación o el SENA.
+
+**Beneficios cuantificables:**
+- Reducción del tiempo de preparación de material de estudio por parte de docentes: estimado en 2-3 horas semanales.
+- Aumento proyectado en tasas de aprobación: estudios de EdTech en contextos similares reportan mejoras del 15-25% en rendimiento académico con uso de plataformas digitales de práctica.
+- Reducción del costo de fotocopias y material físico: estimado en $50.000-$100.000 COP mensuales por docente.
+
+**Beneficios no cuantificables:**
+- Modernización del proceso educativo en una comunidad con brecha digital.
+- Desarrollo de competencias digitales en estudiantes de zonas rurales.
+- Datos académicos estructurados que permiten tomar decisiones pedagógicas informadas.
+- Posicionamiento de la institución como referente de innovación educativa en su región.
+
+---
+
+## 6.2 Conclusión del Caso de Negocio
+
+Notion Flow es un proyecto **viable técnica, operativa y estratégicamente**.
+
+Desde el punto de vista técnico, el MVP desarrollado a lo largo de los tres sprints demuestra que las tecnologías seleccionadas son adecuadas para el contexto de uso y que el equipo tiene la capacidad de implementarlas de forma funcional y estable. La arquitectura modular, el uso de contenedores Docker y el despliegue en nube pública garantizan que la solución puede mantenerse y escalarse.
+
+Desde el punto de vista operativo, las pruebas de usabilidad confirman que la plataforma es accesible para el público objetivo. La tasa de éxito de tareas superior al 80% y la satisfacción promedio de 4.1/5 son indicadores positivos de adopción. El Manual de Usuario y la capacitación planificada refuerzan la probabilidad de una implementación exitosa en la institución.
+
+Desde el punto de vista financiero, si bien los costos operativos son significativos para una etapa inicial, el modelo de negocio tiene potencial de escala. El valor diferencial de Notion Flow enfocado específicamente en contextos educativos con brecha digital, con integración de IA y seguimiento académico le otorga una ventaja competitiva respecto a soluciones genéricas como Notion AI, NotebookLM o Kahoot.
+
+El análisis de riesgos realizado demuestra que los riesgos más críticos (pérdida de datos, vulnerabilidades de seguridad, falla de APIs) cuentan con estrategias de mitigación concretas y técnicamente implementadas. Los riesgos de mercado (rechazo, competencia) son manejables con una estrategia de validación continua con usuarios reales.
+
+En conclusión, Notion Flow no solo resuelve un problema real y desatendido en el sistema educativo colombiano, sino que lo hace con una solución técnicamente sólida, validada con usuarios y con un modelo de crecimiento escalable. Se recomienda proceder con la implementación piloto en la institución objetivo y evaluar la expansión a nuevas instituciones durante el primer año de operación.
+
+---
 # Manual de Usuario Notion Flow
 
 **Versión:** 1.0
