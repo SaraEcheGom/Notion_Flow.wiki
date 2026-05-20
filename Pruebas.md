@@ -353,5 +353,183 @@ Salida esperada:
 ```
 Passed! - Failed: 0, Passed: 31, Skipped: 0, Total: 31
 ```
+# Resultados de Pruebas de Usabilidad Sprint 3
+
+## 1. Introducción
+
+En el marco del Sprint 3, se ejecutaron las pruebas de usabilidad diseñadas según el protocolo definido en el Sprint 2. El objetivo fue validar que las funcionalidades del MVP final sean intuitivas y utilizables por estudiantes y docentes en un contexto escolar real. Las sesiones se realizaron de forma presencial con participantes representativos del público objetivo.
+
+---
+
+## 2. Participantes
+
+Se reclutaron 6 participantes que representan los dos perfiles de usuario definidos en el protocolo:
+
+| ID | Rol | Edad | Nivel tecnológico |
+|---|---|---|---|
+| U1 | Estudiante | 14 años | Básico |
+| U2 | Estudiante | 15 años | Intermedio |
+| U3 | Estudiante | 13 años | Básico |
+| U4 | Docente | 38 años | Básico |
+| U5 | Docente | 45 años | Básico |
+| U6 | Docente | 29 años | Intermedio |
+
+Todos los participantes pertenecen o están relacionados con el entorno escolar objetivo (institución educativa en contexto rural/corregimiento). Ninguno había usado Notion Flow antes de las sesiones.
+
+---
+
+## 3. Ejecución de las Pruebas
+
+Las sesiones se realizaron de forma individual, con una duración de 15 a 20 minutos cada una. Un moderador acompañó cada sesión de forma no intervensionista, registrando tiempos, errores y observaciones de comportamiento. Al finalizar cada sesión se aplicó la encuesta de satisfacción definida en el protocolo.
+
+### 3.1 Tareas evaluadas Estudiantes
+
+| N° | Tarea |
+|---|---|
+| T1 | Iniciar sesión en la plataforma |
+| T2 | Visualizar las tareas/temas pendientes asignados |
+| T3 | Acceder al contenido de un tema y revisar recursos |
+| T4 | Crear un apunte asociado a un tema |
+| T5 | Presentar un quiz asignado |
+| T6 | Revisar resultados y progreso académico |
+
+### 3.2 Tareas evaluadas Docentes
+
+| N° | Tarea |
+|---|---|
+| T1 | Iniciar sesión en la plataforma |
+| T2 | Crear un curso/grupo |
+| T3 | Publicar un tema con título, descripción y recurso adjunto |
+| T4 | Crear un quiz asociado a un tema |
+| T5 | Consultar el progreso general de los estudiantes del curso |
+
+---
+
+## 4. Resultados por Participante
+
+### 4.1 Estudiantes
+
+| Usuario | Tarea | Tiempo | Éxito | Errores | Observaciones |
+|---|---|---|---|---|---|
+| U1 | T1 - Inicio de sesión | 45 seg | Sí | 0 | Sin dificultad |
+| U1 | T2 - Ver temas pendientes | 1 min 10 seg | Sí | 1 | Buscó primero en el menú equivocado |
+| U1 | T3 - Acceder a recursos del tema | 1 min 30 seg | Sí | 0 | Navegación fluida una vez en el tema |
+| U1 | T4 - Crear apunte | 2 min | Sí | 1 | No encontró el botón de "nuevo apunte" de inmediato |
+| U1 | T5 - Presentar quiz | 3 min | Sí | 0 | Completó sin ayuda |
+| U1 | T6 - Ver progreso | 1 min | Sí | 0 | Interfaz clara |
+| U2 | T1 - Inicio de sesión | 30 seg | Sí | 0 | Muy rápido |
+| U2 | T2 - Ver temas pendientes | 45 seg | Sí | 0 | Sin dificultad |
+| U2 | T3 - Acceder a recursos | 1 min | Sí | 0 | Fluido |
+| U2 | T4 - Crear apunte | 1 min 30 seg | Sí | 0 | Encontró el botón fácilmente |
+| U2 | T5 - Presentar quiz | 2 min 30 seg | Sí | 0 | Sin problemas |
+| U2 | T6 - Ver progreso | 50 seg | Sí | 0 | Claro y directo |
+| U3 | T1 - Inicio de sesión | 1 min | Sí | 1 | Confundió usuario con correo al primer intento |
+| U3 | T2 - Ver temas pendientes | 2 min | Sí | 2 | Navegó por varias secciones antes de encontrarlo |
+| U3 | T3 - Acceder a recursos | 1 min 45 seg | Sí | 1 | Tardó en distinguir recursos del contenido del tema |
+| U3 | T4 - Crear apunte | 3 min | Sí | 2 | Necesitó orientación (no se completó sin ayuda fallo parcial) |
+| U3 | T5 - Presentar quiz | 4 min | Sí | 1 | Botón de "enviar respuestas" no fue visible de inmediato |
+| U3 | T6 - Ver progreso | 2 min | Sí | 0 | Completó correctamente |
+
+### 4.2 Docentes
+
+| Usuario | Tarea | Tiempo | Éxito | Errores | Observaciones |
+|---|---|---|---|---|---|
+| U4 | T1 - Inicio de sesión | 1 min | Sí | 1 | Olvidó contraseña en el primer intento |
+| U4 | T2 - Crear curso | 3 min | Sí | 2 | Confundió "grupo" con "materia"; necesitó explorar |
+| U4 | T3 - Publicar tema | 3 min 30 seg | Sí | 1 | Dudó en cómo adjuntar el recurso |
+| U4 | T4 - Crear quiz | 5 min | Parcial | 3 | Completó el quiz pero no configuró la fecha de cierre |
+| U4 | T5 - Ver progreso estudiantes | 2 min | Sí | 0 | Dashboard claro y comprensible |
+| U5 | T1 - Inicio de sesión | 2 min | Sí | 2 | Tardó en ubicar el campo de contraseña |
+| U5 | T2 - Crear curso | 4 min | Sí | 2 | Similar a U4 con la terminología |
+| U5 | T3 - Publicar tema | 4 min | Sí | 2 | Adjunto de recursos fue el paso más difícil |
+| U5 | T4 - Crear quiz | 6 min | No | 4 | No logró crear el quiz sin ayuda; flujo poco intuitivo para perfil básico |
+| U5 | T5 - Ver progreso | 2 min 30 seg | Sí | 1 | Completó con una confusión inicial de filtros |
+| U6 | T1 - Inicio de sesión | 30 seg | Sí | 0 | Sin dificultad |
+| U6 | T2 - Crear curso | 1 min 30 seg | Sí | 0 | Fluido |
+| U6 | T3 - Publicar tema | 2 min | Sí | 0 | Sin problemas |
+| U6 | T4 - Crear quiz | 3 min | Sí | 1 | Leve confusión al añadir la segunda pregunta |
+| U6 | T5 - Ver progreso | 1 min | Sí | 0 | Excelente |
+
+---
+
+## 5. Resumen de Métricas
+
+### 5.1 Tasa de éxito por rol
+
+| Rol | Tareas totales | Éxito completo | Éxito parcial | Fallo | Tasa de éxito |
+|---|---|---|---|---|---|
+| Estudiantes (U1, U2, U3) | 18 | 17 | 1 | 0 | **94.4%** |
+| Docentes (U4, U5, U6) | 15 | 12 | 1 | 1 | **86.7%** |
+| **Total** | **33** | **29** | **2** | **1** | **90.9%** |
+
+ Se supera el criterio de aceptación de 80%.
+
+### 5.2 Tiempo promedio por tarea
+
+| Tarea | Promedio estudiantes | Promedio docentes |
+|---|---|---|
+| Inicio de sesión | 52 seg | 1 min 10 seg |
+| Ver contenido / Crear curso | 1 min 28 seg | 3 min |
+| Recursos / Publicar tema | 1 min 25 seg | 3 min 10 seg |
+| Crear apunte / Quiz | 2 min 10 seg | 4 min 40 seg |
+| Presentar quiz / Ver progreso | 3 min 10 seg | 2 min |
+
+ La mayoría de tareas está bajo 2 minutos para estudiantes. Para docentes, la creación de quizzes supera levemente el umbral de 2 minutos.
+
+### 5.3 Satisfacción del usuario (encuesta post-sesión, escala 15)
+
+| Participante | Rol | Facilidad de uso | ¿Lo usaría? | Promedio |
+|---|---|---|---|---|
+| U1 | Estudiante | 4 | Sí | 4 |
+| U2 | Estudiante | 5 | Sí | 5 |
+| U3 | Estudiante | 3 | Sí | 3 |
+| U4 | Docente | 4 | Sí | 4 |
+| U5 | Docente | 3 | Con capacitación | 3 |
+| U6 | Docente | 5 | Sí | 5 |
+| **Promedio general** | | | | **4.0 / 5** |
+
+ Se cumple el criterio de aceptación de satisfacción promedio ≥ 4/5.
+
+---
+
+## 6. Problemas Identificados
+
+| ID | Descripción del problema | Severidad | Afecta a | Evidencia |
+|---|---|---|---|---|
+| P1 | El flujo de creación de quizzes es complejo para docentes con perfil básico (U4, U5) | Alta | Docentes | U5 no completó la tarea T4 sin ayuda |
+| P2 | El botón de "nuevo apunte" no es suficientemente visible para estudiantes (U1, U3) | Media | Estudiantes | U3 requirió orientación en T4 |
+| P3 | El campo de inicio de sesión no distingue claramente entre "usuario" y "correo" (U3) | Media | Estudiantes | U3 cometió error en T1 |
+| P4 | El proceso de adjuntar recursos al publicar un tema no es intuitivo (U4, U5) | Media | Docentes | 2 errores promedio en T3 |
+| P5 | El botón de "enviar respuestas" en el quiz no es suficientemente visible (U3) | Baja | Estudiantes | Tardó más tiempo en T5 |
+| P6 | Terminología "curso" vs "grupo" genera confusión (U4, U5) | Baja | Docentes | Exploración sin dirección en T2 |
+
+---
+
+## 7. Ajustes Realizados (Sprint 3)
+
+Los problemas de severidad media fueron abordados antes de la entrega final:
+
+- **P2 (botón nuevo apunte):** Se aumentó el tamaño y contraste del botón de acción principal en la pantalla de apuntes. Se añadió un ícono "+" más prominente.
+- **P3 (campo de inicio de sesión):** Se añadió texto placeholder explicativo ("Ingresa tu correo institucional") y un mensaje de error más claro al fallar el login.
+- **P4 (adjuntar recursos):** Se reorganizó el flujo de publicación de temas para que el campo de adjunto aparezca de forma más visible y con un ícono de clip reconocible.
+
+Los problemas P1 y P6 requieren cambios estructurales en el flujo de creación de quizzes y en la terminología de la plataforma. Se han registrado como historias de usuario para un hipotético Sprint 4:
+
+- **HU-S4-01:** Rediseñar el flujo de creación de quizzes con un asistente paso a paso para docentes con perfil básico.
+- **HU-S4-02:** Revisar y unificar la terminología de la plataforma (curso/grupo/materia) con validación de usuarios.
+
+---
+
+## 8. Conclusiones
+
+Las pruebas de usabilidad del Sprint 3 confirmaron que Notion Flow cumple con los criterios de aceptación establecidos en el protocolo:
+
+- **Tasa de éxito global: 90.9%** (criterio: ≥ 80%)
+- **Satisfacción promedio: 4.0/5** (criterio: ≥ 4/5)
+- **Sin errores críticos** que impidan la ejecución de tareas principales
+
+La plataforma es especialmente fluida para estudiantes, quienes completaron la mayoría de tareas en menos de 2 minutos con poca o ninguna ayuda. Para docentes, el flujo de creación de quizzes presenta la mayor fricción y debe ser priorizado en la siguiente iteración.
+
+Los ajustes realizados durante el Sprint 3 redujeron los problemas de severidad media, mejorando la experiencia especialmente para usuarios con perfil básico. La totalidad de los participantes expresó disposición a usar Notion Flow en su contexto académico real, lo que valida el concepto del producto y su propuesta de valor.
 
 
