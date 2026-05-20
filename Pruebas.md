@@ -181,148 +181,156 @@ Se implementaron pruebas unitarias automatizadas para los controladores principa
 
 ## 3. Estructura de las Pruebas
 
-El archivo de pruebas `NotionFlowTests-3.cs` esta organizado en dos clases principales de prueba, mas dos clases auxiliares de soporte:
-
 ```
 NotionFlow.Tests/
-  NotionFlowTests-3.cs
-    DbHelper                  -- Crea base de datos en memoria para cada prueba
-    ControllerHelper          -- Simula usuarios autenticados en el contexto HTTP
-    AuthControllerTests       -- 8 pruebas del controlador de autenticacion
-    CoursesControllerTests    -- 13 pruebas del controlador de cursos
+  NotionFlowTests-3.cs          -- Pruebas originales (AuthController, CoursesController)
+  NotionFlowTests-Adicionales.cs -- Pruebas nuevas (NotesController, QuizzesController, InstitutionsController)
+
+  Clases auxiliares:
+    DbHelper                    -- Crea base de datos en memoria aislada por prueba
+    ControllerHelper            -- Simula usuarios autenticados en el contexto HTTP
 ```
-
-### Clases auxiliares
-
-**DbHelper:** crea una instancia de `AppDbContext` con base de datos en memoria (InMemory) usando un nombre unico por prueba (GUID), garantizando aislamiento total entre tests.
-
-**ControllerHelper:** inyecta un `ClaimsPrincipal` con un `NameIdentifier` especifico al `HttpContext` del controlador, simulando un usuario autenticado con JWT sin necesidad de levantar un servidor HTTP real.
 
 ---
 
-## 4. Pruebas del AuthController
+## 4. Pruebas del AuthController (8 pruebas)
 
-El `AuthController` gestiona el registro e inicio de sesion de usuarios. Se probaron 8 escenarios:
-
-### 4.1 Tabla de pruebas
-
-| ID | Nombre del test | Tipo | Entrada | Resultado esperado | Resultado obtenido |
-|---|---|---|---|---|---|
-| AT-01 | Register_StudentRole_ReturnsOk | Happy Path | Rol: Student, datos validos | 200 OK, "User registered successfully" | PASS |
-| AT-02 | Register_AdminWithoutToken_ReturnsBadRequest | Flujo alternativo | Rol: Admin, token incorrecto "WRONG_TOKEN" | 400 Bad Request, "Invalid administrator token" | PASS |
-| AT-03 | Register_ProfessorWithoutAdminToken_ReturnsBadRequest | Flujo alternativo | Rol: Professor, token vacio | 400 Bad Request, "Only an administrator can create professors" | PASS |
-| AT-04 | Register_IdentityError_ReturnsBadRequest | Flujo alternativo | Password debil, Identity falla | 400 Bad Request | PASS |
-| AT-05 | Login_ValidCredentials_ReturnsOkWithToken | Happy Path | Email y password correctos | 200 OK, token JWT no vacio, nombre correcto | PASS |
-| AT-06 | Login_UserNotFound_ReturnsUnauthorized | Flujo alternativo | Email inexistente | 401 Unauthorized, "Invalid credentials" | PASS |
-| AT-07 | Login_WrongPassword_ReturnsUnauthorized | Flujo alternativo | Password incorrecta | 401 Unauthorized | PASS |
-| AT-08 | Register_TeacherRole_MappedToProfessor_RequiresAdminToken | Flujo alternativo | Rol: Teacher (alias de Professor), sin token | 400 Bad Request, "Only an administrator can create professors" | PASS |
-
-### 4.2 Detalle de casos representativos
-
-**AT-01 — Registro exitoso de estudiante**
-
-Verifica el flujo normal de registro. Se simula que `UserManager.CreateAsync` y `AddToRoleAsync` retornan exito. Se espera un `200 OK` con el mensaje de confirmacion.
-
-```csharp
-var dto = new RegisterDto("Ana Lopez", "ana@test.com", "Pass123!", "Student", "");
-// UserManager simulado retorna IdentityResult.Success
-var result = await _controller.Register(dto);
-// Esperado: 200 OK con "User registered successfully"
-```
-
-**AT-05 — Login con credenciales validas retorna token JWT**
-
-Verifica que al autenticarse con credenciales correctas, la respuesta contiene un token JWT no vacio y el nombre del usuario.
-
-```csharp
-var dto = new LoginDto("ana@test.com", "Pass123!");
-// UserManager encuentra el usuario y valida la password
-var result = await _controller.Login(dto);
-// Esperado: 200 OK, AuthResponseDto con Name="Ana" y Token no vacio
-```
-
-**AT-02 — Registro de Admin con token incorrecto**
-
-Verifica que el sistema rechaza la creacion de cuentas de administrador cuando el token especial de registro no coincide.
+| ID | Nombre del test | Tipo | Resultado esperado | Resultado |
+|---|---|---|---|---|
+| AT-01 | Register_StudentRole_ReturnsOk | Happy Path | 200 OK, "User registered successfully" | PASS |
+| AT-02 | Register_AdminWithoutToken_ReturnsBadRequest | Flujo alternativo | 400 Bad Request, "Invalid administrator token" | PASS |
+| AT-03 | Register_ProfessorWithoutAdminToken_ReturnsBadRequest | Flujo alternativo | 400 Bad Request, "Only an administrator can create professors" | PASS |
+| AT-04 | Register_IdentityError_ReturnsBadRequest | Flujo alternativo | 400 Bad Request | PASS |
+| AT-05 | Login_ValidCredentials_ReturnsOkWithToken | Happy Path | 200 OK, token JWT no vacio, nombre correcto | PASS |
+| AT-06 | Login_UserNotFound_ReturnsUnauthorized | Flujo alternativo | 401 Unauthorized, "Invalid credentials" | PASS |
+| AT-07 | Login_WrongPassword_ReturnsUnauthorized | Flujo alternativo | 401 Unauthorized | PASS |
+| AT-08 | Register_TeacherRole_MappedToProfessor_RequiresAdminToken | Flujo alternativo | 400 Bad Request, "Only an administrator can create professors" | PASS |
 
 ---
 
-## 5. Pruebas del CoursesController
+## 5. Pruebas del CoursesController (13 pruebas)
 
-El `CoursesController` gestiona cursos, inscripciones de estudiantes, calificaciones, evaluaciones y contenidos. Se probaron 13 escenarios:
-
-### 5.1 Tabla de pruebas
-
-| ID | Nombre del test | Tipo | Entrada | Resultado esperado | Resultado obtenido |
-|---|---|---|---|---|---|
-| CT-01 | CreateCourse_AuthenticatedAdmin_ReturnsOk | Happy Path | Admin autenticado, profesor existente, datos validos | 200 OK, curso creado | PASS |
-| CT-02 | CreateCourse_NotAuthenticated_ReturnsUnauthorized | Flujo alternativo | Sin usuario autenticado | 401 Unauthorized | PASS |
-| CT-03 | AssignStudent_ValidStudentAndCourse_ReturnsOk | Happy Path | Estudiante y curso existentes | 200 OK | PASS |
-| CT-04 | AssignStudent_StudentNotFound_ReturnsNotFound | Flujo alternativo | StudentId inexistente | 404 Not Found | PASS |
-| CT-05 | AssignStudent_CourseNotFound_ReturnsNotFound | Flujo alternativo | CourseId inexistente (999) | 404 Not Found | PASS |
-| CT-06 | SaveGrade_NewGrade_ReturnsOkWithGrade | Happy Path | Evaluacion existente, nota nueva 4.5 | 200 OK, Grade con Value=4.5 | PASS |
-| CT-07 | SaveGrade_ExistingGrade_UpdatesValue | Flujo alternativo | Nota existente (3.0), actualizar a 4.8 | 200 OK, Grade con Value=4.8 | PASS |
-| CT-08 | GetEvaluations_ExistingCourse_ReturnsEvaluations | Happy Path | Curso con 2 evaluaciones | 200 OK, lista con 2 items | PASS |
-| CT-09 | GetEvaluations_NoCourseEvaluations_ReturnsEmptyList | Flujo alternativo | Curso sin evaluaciones (id=999) | 200 OK, lista vacia | PASS |
-| CT-10 | PublishContent_ValidData_ReturnsOkWithContent | Happy Path | Titulo, descripcion, tipo y URL validos | 200 OK, Content con titulo correcto y CourseId=10 | PASS |
-| CT-11 | GetContents_NoCourseContents_ReturnsEmptyList | Flujo alternativo | Curso sin contenidos (id=999) | 200 OK, lista vacia | PASS |
-
-### 5.2 Detalle de casos representativos
-
-**CT-01 — Creacion de curso por admin autenticado**
-
-Verifica el flujo completo de creacion de un curso: el admin esta autenticado via JWT simulado, el profesor asignado existe en la base de datos, y el curso se crea correctamente.
-
-```csharp
-// Admin y profesor simulados en UserManager
-ControllerHelper.SetAuthenticatedUser(controller, "admin-1");
-var dto = new CreateCourseDto("Matematicas", "Algebra Lineal", "Curso de algebra", "teacher-1");
-var result = await controller.CreateCourse(dto);
-// Esperado: 200 OK con el objeto del curso creado
-```
-
-**CT-06 y CT-07 — Guardar y actualizar notas**
-
-Verifica dos comportamientos del endpoint de notas: cuando no existe nota previa se crea una nueva, y cuando ya existe se actualiza su valor. Ambos retornan el objeto `Grade` con el valor correcto.
-
-**CT-08 — Obtener evaluaciones de un curso**
-
-Verifica que el endpoint retorna exactamente las evaluaciones asociadas al `CourseId` especificado, sin mezclar evaluaciones de otros cursos.
+| ID | Nombre del test | Tipo | Resultado esperado | Resultado |
+|---|---|---|---|---|
+| CT-01 | CreateCourse_AuthenticatedAdmin_ReturnsOk | Happy Path | 200 OK, curso creado con datos correctos | PASS |
+| CT-02 | CreateCourse_NotAuthenticated_ReturnsUnauthorized | Flujo alternativo | 401 Unauthorized | PASS |
+| CT-03 | AssignStudent_ValidStudentAndCourse_ReturnsOk | Happy Path | 200 OK | PASS |
+| CT-04 | AssignStudent_StudentNotFound_ReturnsNotFound | Flujo alternativo | 404 Not Found | PASS |
+| CT-05 | AssignStudent_CourseNotFound_ReturnsNotFound | Flujo alternativo | 404 Not Found | PASS |
+| CT-06 | SaveGrade_NewGrade_ReturnsOkWithGrade | Happy Path | 200 OK, Grade con Value=4.5 | PASS |
+| CT-07 | SaveGrade_ExistingGrade_UpdatesValue | Flujo alternativo | 200 OK, Grade actualizado a Value=4.8 | PASS |
+| CT-08 | GetEvaluations_ExistingCourse_ReturnsEvaluations | Happy Path | 200 OK, lista con 2 evaluaciones | PASS |
+| CT-09 | GetEvaluations_NoCourseEvaluations_ReturnsEmptyList | Flujo alternativo | 200 OK, lista vacia | PASS |
+| CT-10 | PublishContent_ValidData_ReturnsOkWithContent | Happy Path | 200 OK, Content con titulo correcto y CourseId=10 | PASS |
+| CT-11 | GetContents_NoCourseContents_ReturnsEmptyList | Flujo alternativo | 200 OK, lista vacia | PASS |
+| CT-12 | SaveGrade_EvaluationNotFound_ReturnsNotFound | Flujo alternativo | 404 Not Found | PASS |
+| CT-13 | AssignStudent_AlreadyEnrolled_ReturnsBadRequest | Flujo alternativo | 400 Bad Request, "Student already enrolled" | PASS |
 
 ---
 
-## 6. Resumen de Resultados
+## 6. Pruebas del NotesController (5 pruebas)
 
-| Controlador | Total de pruebas | Pasaron | Fallaron |
+| ID | Nombre del test | Tipo | Resultado esperado | Resultado |
+|---|---|---|---|---|
+| NT-01 | CreateNote_AuthenticatedStudent_ReturnsOkWithNote | Happy Path | 200 OK, Note con titulo y StudentId correctos | PASS |
+| NT-02 | CreateNote_NotAuthenticated_ReturnsUnauthorized | Flujo alternativo | 401 Unauthorized | PASS |
+| NT-03 | GetNotes_StudentWithNotes_ReturnsOnlyOwnNotes | Happy Path | 200 OK, solo los 2 apuntes del estudiante autenticado | PASS |
+| NT-04 | DeleteNote_OwnNote_ReturnsOk | Happy Path | 200 OK, apunte eliminado de la base de datos | PASS |
+| NT-05 | DeleteNote_NotOwnNote_ReturnsForbid | Flujo alternativo | 403 Forbid | PASS |
+
+### Detalle NT-03 — El estudiante solo ve sus propios apuntes
+
+Se crean 3 apuntes en el mismo curso: 2 pertenecen a `student-1` y 1 a `student-2`. Se verifica que al llamar a `GetNotes` con `student-1` autenticado, solo se retornan sus 2 apuntes y no el del otro estudiante.
+
+```csharp
+// 3 notas en DB: 2 de student-1, 1 de student-2
+ControllerHelper.SetAuthenticatedUser(controller, "student-1");
+var result = await controller.GetNotes(courseId: 1);
+// Esperado: lista de 2 notas, todas con StudentId == "student-1"
+```
+
+### Detalle NT-05 — Prohibicion de eliminar apuntes ajenos
+
+Verifica que un estudiante no puede eliminar apuntes que pertenecen a otro usuario, recibiendo un `403 Forbid`.
+
+---
+
+## 7. Pruebas del QuizzesController (4 pruebas)
+
+| ID | Nombre del test | Tipo | Resultado esperado | Resultado |
+|---|---|---|---|---|
+| QT-01 | CreateQuiz_ValidData_ReturnsOkWithQuiz | Happy Path | 200 OK, Quiz con titulo y CourseId correctos | PASS |
+| QT-02 | SubmitQuizAttempt_CorrectAnswers_ReturnsScore | Happy Path | 200 OK, QuizAttempt con Score=100.0 | PASS |
+| QT-03 | SubmitQuizAttempt_MaxAttemptsReached_ReturnsBadRequest | Flujo alternativo | 400 Bad Request, "Maximum number of attempts reached" | PASS |
+| QT-04 | GetQuizResults_StudentHasAttempts_ReturnsAttemptHistory | Happy Path | 200 OK, historial de intentos del estudiante | PASS |
+
+### Detalle QT-02 — Calificacion automatica de respuestas correctas
+
+Se crean 2 preguntas (una V/F y una de opcion multiple) con sus respuestas correctas en la base de datos. El estudiante envia exactamente las respuestas correctas. Se espera un `Score` de 100.0 en el objeto `QuizAttempt` retornado.
+
+```csharp
+// Preguntas con CorrectAnswer definida
+var answers = new List<QuizAnswerDto>
+{
+    new QuizAnswerDto(QuestionId: 1, Answer: "true"),   // correcto
+    new QuizAnswerDto(QuestionId: 2, Answer: "46")      // correcto
+};
+var result = await controller.SubmitAttempt(quizId: 1, answers);
+// Esperado: 200 OK, attempt.Score == 100.0
+```
+
+### Detalle QT-03 — Bloqueo al superar el maximo de intentos
+
+El quiz tiene `MaxAttempts = 1` y ya existe un intento previo del estudiante en la base de datos. Al intentar enviar nuevamente, el sistema retorna `400 Bad Request` con el mensaje "Maximum number of attempts reached".
+
+---
+
+## 8. Pruebas del InstitutionsController (1 prueba)
+
+| ID | Nombre del test | Tipo | Resultado esperado | Resultado |
+|---|---|---|---|---|
+| IT-01 | GetInstitution_ExistingId_ReturnsInstitution | Happy Path | 200 OK, Institution con nombre correcto | PASS |
+
+---
+
+## 9. Resumen Total de Resultados
+
+| Controlador | Pruebas | Pasaron | Fallaron |
 |---|---|---|---|
 | AuthController | 8 | 8 | 0 |
 | CoursesController | 13 | 13 | 0 |
-| **Total** | **21** | **21** | **0** |
+| NotesController | 5 | 5 | 0 |
+| QuizzesController | 4 | 4 | 0 |
+| InstitutionsController | 1 | 1 | 0 |
+| **Total** | **31** | **31** | **0** |
 
-Todas las pruebas pasan. Cobertura funcional de los flujos criticos: autenticacion, registro por roles, gestion de cursos, inscripcion de estudiantes, evaluaciones, notas y contenidos.
+Todas las pruebas pasan. Cobertura funcional de los flujos criticos del sistema.
 
 ---
 
-## 7. Cobertura Funcional
-
-Las pruebas automaticas cubren las siguientes historias de usuario del backlog:
+## 10. Cobertura Funcional por Historia de Usuario
 
 | Historia de usuario | Endpoint cubierto | Pruebas |
 |---|---|---|
-| HU-01: Registro de usuarios | POST /auth/register | AT-01, AT-02, AT-03, AT-04, AT-08 |
-| HU-02: Inicio de sesion | POST /auth/login | AT-05, AT-06, AT-07 |
+| HU-01: Registro de usuarios por rol | POST /auth/register | AT-01, AT-02, AT-03, AT-04, AT-08 |
+| HU-02: Inicio de sesion con JWT | POST /auth/login | AT-05, AT-06, AT-07 |
 | HU-03: Crear curso | POST /courses | CT-01, CT-02 |
-| HU-04: Inscribir estudiante | POST /courses/{id}/students | CT-03, CT-04, CT-05 |
-| HU-05: Registrar nota | POST /courses/evaluations/{id}/grades | CT-06, CT-07 |
-| HU-06: Consultar evaluaciones | GET /courses/{id}/evaluations | CT-08, CT-09 |
-| HU-07: Publicar contenido | POST /courses/{id}/contents | CT-10 |
-| HU-08: Consultar contenidos | GET /courses/{id}/contents | CT-11 |
+| HU-04: Inscribir estudiante a curso | POST /courses/{id}/students | CT-03, CT-04, CT-05, CT-13 |
+| HU-05: Registrar y actualizar nota | POST /courses/evaluations/{id}/grades | CT-06, CT-07, CT-12 |
+| HU-06: Consultar evaluaciones de curso | GET /courses/{id}/evaluations | CT-08, CT-09 |
+| HU-07: Publicar contenido en curso | POST /courses/{id}/contents | CT-10 |
+| HU-08: Consultar contenidos de curso | GET /courses/{id}/contents | CT-11 |
+| HU-09: Crear apunte personal | POST /notes | NT-01, NT-02 |
+| HU-10: Consultar apuntes propios | GET /notes/{courseId} | NT-03 |
+| HU-11: Eliminar apunte | DELETE /notes/{id} | NT-04, NT-05 |
+| HU-12: Crear quiz con preguntas | POST /quizzes | QT-01 |
+| HU-13: Presentar quiz y recibir puntaje | POST /quizzes/{id}/attempts | QT-02, QT-03 |
+| HU-14: Ver historial de intentos | GET /quizzes/{id}/attempts | QT-04 |
+| HU-15: Consultar institucion | GET /institutions/{id} | IT-01 |
 
 ---
 
-## 8. Ejecucion de las Pruebas
-
-Para ejecutar las pruebas localmente:
+## 11. Ejecucion de las Pruebas
 
 ```bash
 # Desde la raiz del repositorio
@@ -331,27 +339,23 @@ cd NotionFlow.Tests
 # Ejecutar todas las pruebas
 dotnet test
 
-# Ejecutar con detalle de cada prueba
+# Ejecutar con detalle
 dotnet test --verbosity normal
 
-# Ejecutar solo las pruebas de autenticacion
+# Filtrar por controlador
 dotnet test --filter "ClassName=AuthControllerTests"
-
-# Ejecutar solo las pruebas de cursos
 dotnet test --filter "ClassName=CoursesControllerTests"
+dotnet test --filter "ClassName=NotesControllerTests"
+dotnet test --filter "ClassName=QuizzesControllerTests"
 ```
 
 Salida esperada:
 ```
-Test run for NotionFlow.Tests.dll (.NETCoreApp,Version=v8.0)
-Microsoft (R) Test Execution Command Line Tool Version 17.x
-
-Starting test execution, please wait...
-
-Passed! - Failed: 0, Passed: 21, Skipped: 0, Total: 21
+Passed! - Failed: 0, Passed: 31, Skipped: 0, Total: 31
 ```
 
 ---
 
 *Pruebas Automaticas — Notion Flow v1.0 — Sprint 3*
+
 
