@@ -384,6 +384,87 @@ Aquí está todo organizado en un solo bloque de markdown limpio:
   - Establecer un proceso formal para comunicar cambios en los endpoints antes de implementarlos.
   - Revisar la descripción funcional de cada módulo en equipo antes de comenzar su diseño o prueba.
   - Iniciar la convocatoria de participantes para pruebas de usabilidad con al menos dos semanas de anticipación.
+
+## Semana 15
+
+| Responsable | Área | Lo que debía hacer | Lo que realizó esta semana | Bloqueos | Próximas actividades |
+|--|--|--|--|--|--|
+| Sara Echeverri Gómez | Planificación Sprint 3 y Casos de Prueba | Finalizar la planificación del Sprint 3 y redactar casos de prueba para el módulo de quizzes | Finalizó los casos de prueba del módulo de evaluaciones tras aclarar las ambigüedades funcionales con el equipo. Redactó casos para los flujos de creación de quiz, envío de respuestas y calificación automática. También definió las historias de usuario del Sprint 3 con criterios de aceptación completos. | No se presentaron bloqueos. | Validar los casos de prueba con el equipo y comenzar ejecución en paralelo al desarrollo. |
+| Paula Andrea Arroyave | Coordinación Scrum y Ejecución de Pruebas de Usabilidad | Coordinar el Sprint Planning del Sprint 3 y ejecutar el protocolo de pruebas de usabilidad | Coordinó la ceremonia de Sprint Planning del Sprint 3, actualizó el tablero de gestión del proyecto y ejecutó las sesiones de pruebas de usabilidad con los 6 participantes confirmados. Documentó los resultados en la wiki con hallazgos, métricas de éxito y recomendaciones. | No se presentaron bloqueos. | Presentar el informe de usabilidad al equipo e incorporar las mejoras prioritarias al backlog. |
+| Juan Pablo Corena | Frontend | Implementar pantalla del asistente de IA y mejoras de usabilidad | Diseñó e implementó la pantalla del chat con el asistente de IA contextual por tema. Aplicó las correcciones de usabilidad identificadas en las pruebas: aumentó el tamaño del botón de nuevo apunte, añadió texto placeholder en el campo de login y reorganizó el ícono de adjunto al publicar temas. | No se presentaron bloqueos. | Integrar el chat de IA con el endpoint del backend. |
+| Juan Carlos Muñoz | Backend | Implementar endpoint del asistente de IA y pruebas automatizadas | Implementó el endpoint del asistente de IA integrando la API de Claude (Anthropic) con contexto del tema activo. Configuró el fallback hacia OpenAI en caso de falla del proveedor primario. Amplió la cobertura de pruebas automatizadas al módulo de apuntes (NotesController) con 5 nuevos casos. | No se presentaron bloqueos. | Implementar sistema de cache para respuestas de IA y pruebas del módulo de quizzes. |
+
+### Retrospectiva
+
+* **Objetivo:** Iniciar el Sprint 3, ejecutar las pruebas de usabilidad y comenzar el desarrollo del asistente de IA.
+
+* **Lo que fue bien:**
+  * Las pruebas de usabilidad se ejecutaron sin inconvenientes y arrojaron resultados concretos y accionables.
+  * El equipo aplicó de inmediato las correcciones de usabilidad de severidad media, sin necesidad de planearlas para el siguiente sprint.
+  * La integración de la IA con fallback quedó funcionando desde la primera semana del sprint.
+
+* **Lo que no fue tan bien:**
+  * La integración del chat de IA en el frontend quedó pendiente para la siguiente semana.
+
+* **Acciones de mejora:**
+  * Coordinar con mayor anticipación las integraciones frontend-backend para evitar que queden pendientes al cierre de semana.
+
+---
+
+## Semana 16
+
+| Responsable | Área | Lo que debía hacer | Lo que realizó esta semana | Bloqueos | Próximas actividades |
+|--|--|--|--|--|--|
+| Sara Echeverri Gómez | Caso de Negocio — Sección 6 Viabilidad | Redactar el análisis de viabilidad técnica, operativa y financiera del proyecto | Redactó la sección completa de viabilidad del Caso de Negocio, incluyendo el análisis técnico del stack, la viabilidad operativa basada en los resultados de usabilidad, el análisis costo-beneficio con los datos reales del presupuesto y la conclusión final del documento. | No se presentaron bloqueos. | Revisar la coherencia del Caso de Negocio completo antes de la entrega final. |
+| Paula Andrea Arroyave | Manual de Usuario y Documentación de Despliegue | Redactar el manual de usuario y documentar el proceso de despliegue en nube | Redactó el manual de usuario completo dividido en guías para estudiantes, docentes y administradores, incluyendo pasos numerados y tablas de navegación. Documentó el proceso de despliegue en AWS EC2 con Docker, incluyendo variables de entorno, comandos paso a paso y checklist de verificación. | No se presentaron bloqueos. | Revisar el manual con el equipo y ajustar según feedback antes de la entrega al cliente. |
+| Juan Pablo Corena | Frontend | Integrar chat de IA y pantalla de resultados de quiz | Completó la integración del chat del asistente de IA con el endpoint del backend. Implementó la pantalla de resultados del quiz mostrando el puntaje obtenido, las respuestas correctas e incorrectas y la retroalimentación por pregunta. Realizó ajustes de diseño en el dashboard de progreso. | Ajustes menores en el manejo del historial del chat entre sesiones. | Resolver el manejo del historial del chat y preparar las vistas para la sustentación final. |
+| Juan Carlos Muñoz | Backend | Pruebas automatizadas del módulo de quizzes y despliegue en nube | Desarrolló las pruebas automatizadas del QuizzesController: creación de quiz, envío de respuestas con calificación automática y validación del límite de intentos. Configuró el entorno de producción en AWS EC2, ejecutó el docker-compose en el servidor y verificó que todos los contenedores estuvieran corriendo correctamente. | Ajuste menor en la configuración de las variables de entorno en el servidor de producción. | Verificar el despliegue completo y actualizar el README con el enlace a la aplicación. |
+
+### Retrospectiva
+
+* **Objetivo:** Completar el asistente de IA, avanzar en la documentación final y desplegar la aplicación en producción.
+
+* **Lo que fue bien:**
+  * El despliegue en AWS EC2 se completó exitosamente con todos los contenedores corriendo.
+  * La documentación del Caso de Negocio, manual de usuario y despliegue avanzó de forma paralela al desarrollo.
+  * Las pruebas del módulo de quizzes quedaron implementadas y pasando.
+
+* **Lo que no fue tan bien:**
+  * El manejo del historial del chat entre sesiones generó un ajuste adicional no planificado.
+  * La configuración de variables de entorno en producción requirió más tiempo del estimado.
+
+* **Acciones de mejora:**
+  * Documentar las variables de entorno requeridas desde el inicio del sprint para agilizar el despliegue.
+  * Probar el comportamiento del chat entre sesiones antes de integrarlo con el backend.
+
+---
+
+## Semana 17
+
+| Responsable | Área | Lo que debía hacer | Lo que realizó esta semana | Bloqueos | Próximas actividades |
+|--|--|--|--|--|--|
+| Sara Echeverri Gómez | Revisión final del Caso de Negocio y preparación de la sustentación | Revisar el Caso de Negocio completo y preparar la presentación para la sustentación | Revisó la coherencia del Caso de Negocio completo, verificó que todos los números del análisis financiero fueran consistentes entre secciones y realizó ajustes de redacción. Preparó y revisó la presentación de sustentación del Sprint 3, asegurando que cubriera todos los entregables evaluables. | No se presentaron bloqueos. | Entregar todos los documentos en la wiki y el README antes del cierre del sprint. |
+| Paula Andrea Arroyave | Cierre del Sprint 3 y ceremonias finales | Coordinar el Sprint Review, la retrospectiva final y el cierre del backlog | Coordinó la reunión de Sprint Review con el cliente, facilitó la retrospectiva final del equipo y documentó las acciones de mejora acordadas. Verificó que todas las historias de usuario del Sprint 3 estuvieran cerradas en el tablero de gestión del proyecto. Actualizó la wiki con los documentos finales de la entrega. | No se presentaron bloqueos. | Entregar la documentación completa y apoyar la preparación de la sustentación. |
+| Juan Pablo Corena | Frontend | Ajustes finales y preparación de la demo | Resolvió el manejo del historial del chat entre sesiones implementando persistencia local. Realizó ajustes visuales finales en las pantallas de quiz y progreso. Preparó el flujo de demo de la aplicación para la sustentación, documentando los pasos y datos de prueba necesarios. | No se presentaron bloqueos. | Apoyar la sustentación con la demo en vivo de la aplicación. |
+| Juan Carlos Muñoz | Backend | Verificación del despliegue y pruebas automatizadas finales | Verificó que el despliegue en producción fuera estable y que el health check respondiera correctamente. Actualizó el README con el enlace a la aplicación desplegada. Completó el conjunto final de pruebas automatizadas alcanzando 31 pruebas en total (AuthController, CoursesController, NotesController, QuizzesController e InstitutionsController), todas pasando sin fallos. | No se presentaron bloqueos. | Apoyar la sustentación técnica con la documentación del despliegue y las pruebas. |
+
+### Retrospectiva
+
+* **Objetivo:** Cerrar el Sprint 3 con todos los entregables completos, el sistema desplegado en producción y la documentación finalizada.
+
+* **Lo que fue bien:**
+  * El sistema quedó completamente desplegado en producción y accesible desde internet.
+  * Los 31 casos de prueba automatizados pasan sin fallos, cubriendo los flujos críticos del sistema.
+  * Todos los documentos de la entrega (Caso de Negocio, Manual de Usuario, Pruebas de Usabilidad, Documentación de Despliegue) quedaron completos y publicados en la wiki.
+  * El equipo cerró el sprint con todas las historias comprometidas implementadas.
+
+* **Lo que no fue tan bien:**
+  * Algunos ajustes de último momento en el frontend y el backend generaron tensión en la semana de cierre.
+
+* **Acciones de mejora:**
+  * Reservar los últimos dos días del sprint exclusivamente para pruebas finales, ajustes menores y documentación, sin comprometer nuevo desarrollo.
+  * Definir un checklist de cierre del sprint que incluya verificación del despliegue, pruebas y documentación.
+
 ---
 ## Sprint 1
 El propósito del Sprint 1 es desarrollar e implementar la funcionalidad base del sistema, centrada en la gestión inicial de cuentas y la autenticación de usuarios dentro de la aplicación móvil. Durante este sprint se habilitará el acceso al sistema mediante roles diferenciados (Profesor, Estudiante y Administrador) y se definirá la estructura necesaria para la asignación de estudiantes a docentes.
