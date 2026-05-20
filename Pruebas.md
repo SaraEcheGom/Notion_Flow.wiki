@@ -354,8 +354,4 @@ Salida esperada:
 Passed! - Failed: 0, Passed: 31, Skipped: 0, Total: 31
 ```
 
----
-
-*Pruebas Automaticas — Notion Flow v1.0 — Sprint 3*
-
 
