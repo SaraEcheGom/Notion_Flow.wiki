@@ -626,5 +626,347 @@ El riesgo de cambios regulatorios LGPD presenta severidad moderada, con probabil
 El riesgo de pérdida total de base de datos más quiebra presenta severidad extrema, con probabilidad rara e impacto catastrófico. Se refiere a fallos graves que causan pérdida completa de información y colapso del proyecto. El Tech Lead es accountable y el Product Owner es consultado. La estrategia incluye backups redundantes en 3+ regiones, disaster recovery plan documentado, plan financiero de contingencia y seguro de responsabilidad. Las acciones son configurar backups en 3 regiones geográficas, probar recuperación cada mes, mantener RTO < 4 horas, asegurar 6 meses de runway financiero y documentar plan de disaster recovery completo. La implementación se realiza en Sprint 1 con pruebas mensuales.
 
 ---
+# Manual de Usuario Notion Flow
+
+**Versión:** 1.0
+**Fecha:** Mayo 2026
+**Aplicación:** Notion Flow Plataforma Educativa con Inteligencia Artificial
+
+---
+
+## ¿Qué es Notion Flow?
+
+Notion Flow es una aplicación educativa que te ayuda a organizar tus materias, estudiar con el apoyo de inteligencia artificial, practicar con quizzes automáticos y hacer seguimiento de tu progreso académico. Está diseñada para estudiantes y docentes de colegios que quieren mejorar su experiencia de aprendizaje de forma digital.
+
+---
+
+# PARTE 1 GUÍA PARA ESTUDIANTES
+
+## Paso 1: Ingresar a la aplicación
+
+1. Abre la aplicación Notion Flow en tu celular o computador.
+2. Verás la pantalla de inicio de sesión.
+3. Ingresa tu **correo institucional** (el que te dio el colegio).
+4. Ingresa tu **contraseña**.
+5. Toca el botón **"Iniciar sesión"**.
+
+> **¿Olvidaste tu contraseña?** Toca el enlace "¿Olvidaste tu contraseña?" y sigue las instrucciones que llegarán a tu correo.
+
+---
+
+## Paso 2: Conocer el menú principal
+
+Una vez que ingreses, verás el menú principal con estas secciones:
+
+| Sección | ¿Para qué sirve? |
+|---|---|
+| **Inicio** | Resumen de tus actividades recientes y pendientes |
+| **Mis Materias** | Lista de los cursos a los que estás inscrito |
+| **Apuntes** | Tus notas y apuntes personales por tema |
+| **Quizzes** | Evaluaciones y cuestionarios de práctica |
+| **Mi Progreso** | Tu historial de resultados y avance académico |
+| **Asistente IA** | Chat con inteligencia artificial para resolver dudas |
+
+---
+
+## Paso 3: Ver tus materias y temas
+
+1. Toca **"Mis Materias"** en el menú.
+2. Verás la lista de cursos en los que estás inscrito.
+3. Toca el nombre de una materia para ver su contenido.
+4. Dentro de la materia, encontrarás los **temas** publicados por tu profesor.
+5. Toca un tema para ver su descripción y los recursos adjuntos (documentos, imágenes, enlaces).
+
+> Puedes marcar un tema como **"En progreso"** o **"Completado"** tocando el ícono de estado al lado del título.
+
+---
+
+## Paso 4: Acceder a recursos de un tema
+
+1. Entra a una materia y selecciona un tema.
+2. Desplázate hacia abajo para ver la sección **"Recursos"**.
+3. Aquí encontrarás archivos PDF, imágenes o enlaces que tu profesor publicó.
+4. Toca el recurso para abrirlo o descargarlo.
+
+---
+
+## Paso 5: Crear y gestionar apuntes
+
+Los apuntes son notas personales que puedes crear para cada tema.
+
+**Para crear un apunte:**
+1. Entra al tema sobre el que quieres tomar apuntes.
+2. Toca el botón **"+" (Nuevo apunte)** en la esquina inferior derecha.
+3. Escribe el **título** de tu apunte.
+4. Escribe el **contenido** de tu nota en el campo de texto.
+5. Si quieres adjuntar una imagen o archivo, toca el ícono de **clip **.
+6. Toca **"Guardar"** cuando termines.
+
+**Para editar un apunte existente:**
+1. Ve a **"Apuntes"** en el menú principal.
+2. Busca el apunte que quieres editar.
+3. Tócalo para abrirlo.
+4. Toca el ícono de **lápiz ** para editar.
+5. Realiza tus cambios y toca **"Guardar"**.
+
+**Para eliminar un apunte:**
+1. Abre el apunte.
+2. Toca el ícono de **tres puntos ⋮** en la esquina superior derecha.
+3. Selecciona **"Eliminar"** y confirma.
+
+---
+
+## Paso 6: Presentar un quiz
+
+Los quizzes son evaluaciones de práctica creadas por tu profesor.
+
+1. Ve a **"Quizzes"** en el menú principal, o búscalos dentro del tema correspondiente.
+2. Verás los quizzes disponibles con su nombre, número de preguntas y fecha límite.
+3. Toca el quiz que quieres presentar.
+4. Lee las instrucciones y toca **"Comenzar"**.
+5. Responde cada pregunta:
+ - **Selección múltiple:** toca la opción correcta.
+ - **Verdadero/Falso:** toca la opción correspondiente.
+ - **Respuesta corta:** escribe tu respuesta en el campo de texto.
+6. Usa los botones **"Anterior"** y **"Siguiente"** para navegar entre preguntas.
+7. Cuando termines todas las preguntas, toca el botón **"Enviar respuestas"** al final.
+8. Verás tu puntaje inmediatamente para preguntas objetivas.
+
+> **Importante:** Una vez que envíes el quiz, no podrás modificar tus respuestas. Revisa bien antes de enviar.
+
+---
+
+## Paso 7: Revisar tu progreso
+
+1. Toca **"Mi Progreso"** en el menú.
+2. Verás un resumen de tu desempeño en cada materia.
+3. Podrás ver:
+ - **Puntajes** de cada quiz presentado.
+ - **Historial de intentos** (fecha, puntaje, número de intento).
+ - **Progreso por tema** (pendiente, en progreso, completado).
+
+---
+
+## Paso 8: Usar el Asistente de IA
+
+El asistente de inteligencia artificial puede ayudarte a entender los temas de tus materias.
+
+1. Entra al tema sobre el que tienes dudas.
+2. Toca el botón **"Preguntar a la IA "**.
+3. Escribe tu pregunta en el chat. Por ejemplo:
+ - *"¿Puedes explicarme qué es la fotosíntesis?"*
+ - *"Dame un ejemplo de la ley de Newton"*
+ - *"Hazme 3 preguntas de práctica sobre este tema"*
+4. La IA responderá usando el contenido del tema.
+5. Puedes seguir haciendo preguntas en el mismo chat.
+6. El historial del chat se guarda automáticamente.
+
+> **Tip:** La IA funciona mejor cuando tus preguntas están relacionadas con el tema que estás estudiando. ¡Sé específico en tus preguntas!
+
+---
+
+## Paso 9: Actualizar tu perfil
+
+1. Toca el ícono de **perfil ** en la esquina superior.
+2. Toca **"Editar perfil"**.
+3. Puedes actualizar tu nombre, foto de perfil y grado/curso.
+4. Toca **"Guardar cambios"**.
+
+---
+
+# PARTE 2 GUÍA PARA DOCENTES
+
+## Paso 1: Ingresar a la aplicación
+
+1. Abre Notion Flow en tu celular, computador o tablet.
+2. Ingresa tu **correo institucional** y **contraseña**.
+3. Toca **"Iniciar sesión"**.
+
+> Como docente, tendrás acceso a funcionalidades adicionales en comparación con los estudiantes.
+
+---
+
+## Paso 2: Conocer el panel del docente
+
+El menú principal del docente incluye:
+
+| Sección | ¿Para qué sirve? |
+|---|---|
+| **Inicio** | Resumen de actividad reciente de tus cursos |
+| **Mis Cursos** | Lista de los cursos/grupos que gestionas |
+| **Crear tema** | Publicar nuevo contenido para un curso |
+| **Crear Quiz** | Diseñar evaluaciones de práctica |
+| **Seguimiento** | Ver el progreso y puntajes de tus estudiantes |
+
+---
+
+## Paso 3: Crear un curso o grupo
+
+1. Ve a **"Mis Cursos"** y toca el botón **"+ Nuevo Curso"**.
+2. Completa los campos:
+ - **Nombre del curso:** ej. "Matemáticas 8°"
+ - **Descripción:** breve descripción de la materia
+ - **Grado/Grupo:** ej. "Octavo A"
+3. Toca **"Crear"**.
+4. Una vez creado, puedes empezar a añadir estudiantes y publicar contenido.
+
+> El administrador del sistema puede encargarse de matricular estudiantes a tu curso si prefieres.
+
+---
+
+## Paso 4: Publicar un tema
+
+1. Entra a tu curso y toca **"+ Nuevo Tema"**.
+2. Completa la información:
+ - **Título del tema:** ej. "Ecuaciones de primer grado"
+ - **Descripción:** explicación breve de lo que cubre el tema
+ - **Fecha de publicación:** se completa automáticamente con la fecha de hoy
+3. Para adjuntar recursos, toca el ícono de **clip ** y selecciona:
+ - Un archivo PDF o imagen desde tu dispositivo, o
+ - Un enlace web externo
+4. Puedes adjuntar varios recursos.
+5. Toca **"Publicar"** cuando esté listo.
+
+> Los estudiantes recibirán una notificación automática cuando publiques un nuevo tema.
+
+---
+
+## Paso 5: Crear un quiz
+
+1. Entra al tema al que quieres añadir un quiz.
+2. Toca **"+ Crear Quiz"**.
+3. Configura el quiz:
+ - **Título:** ej. "Quiz Ecuaciones Semana 3"
+ - **Duración:** en minutos (ej. 30 minutos)
+ - **Número de intentos permitidos:** ej. 2
+ - **Fecha de cierre:** fecha límite para presentarlo
+
+**Agregar preguntas:**
+
+4. Toca **"+ Agregar pregunta"**.
+5. Elige el tipo de pregunta:
+
+ **Opción múltiple:**
+ - Escribe el enunciado de la pregunta.
+ - Escribe entre 3 y 4 opciones de respuesta.
+ - Toca el círculo al lado de la **opción correcta** para marcarla.
+ - Puedes agregar una explicación que se mostrará al estudiante después del quiz.
+
+ **Verdadero/Falso:**
+ - Escribe el enunciado.
+ - Selecciona si la afirmación es verdadera o falsa.
+
+ **Respuesta corta:**
+ - Escribe la pregunta.
+ - Escribe la respuesta esperada (para calificación manual posterior).
+
+6. Toca **"Agregar"** para guardar cada pregunta.
+7. Repite el paso anterior para todas las preguntas que necesites.
+8. Cuando termines, toca **"Publicar Quiz"**.
+
+> Las preguntas de opción múltiple y verdadero/falso se califican automáticamente. Las de respuesta corta requieren revisión manual del docente.
+
+---
+
+## Paso 6: Calificar respuestas cortas
+
+1. Ve a **"Seguimiento"** y selecciona el quiz.
+2. Verás la lista de estudiantes que lo presentaron.
+3. Toca el nombre de un estudiante para ver sus respuestas.
+4. Para las preguntas de respuesta corta, verás el campo de calificación manual.
+5. Ingresa el puntaje correspondiente y toca **"Guardar"**.
+
+---
+
+## Paso 7: Ver el progreso de tus estudiantes
+
+1. Toca **"Seguimiento"** en el menú principal.
+2. Selecciona el curso que quieres revisar.
+3. Verás el **dashboard del curso** con:
+ - Progreso promedio por tema.
+ - Puntajes promedio en quizzes.
+ - Lista de estudiantes con su desempeño individual.
+4. Toca el nombre de un estudiante para ver su detalle: puntajes por quiz, número de intentos, temas completados.
+5. Para exportar un reporte, toca el botón **"Exportar"** y elige el formato (CSV o PDF).
+
+---
+
+## Paso 8: Editar o archivar un tema
+
+**Para editar:**
+1. Entra al tema.
+2. Toca el ícono de **tres puntos ⋮** en la esquina superior.
+3. Selecciona **"Editar"**, haz tus cambios y toca **"Guardar"**.
+
+**Para archivar:**
+1. Toca los **tres puntos ⋮** del tema.
+2. Selecciona **"Archivar"**.
+3. El tema dejará de ser visible para los estudiantes pero se conservará en tu historial.
+
+---
+
+# PARTE 3 GUÍA PARA ADMINISTRADORES
+
+## Funciones del administrador
+
+El administrador gestiona los usuarios, cursos y configuraciones globales del sistema.
+
+**Gestión de usuarios:**
+1. Ve a **"Usuarios"** en el panel de administración.
+2. Puedes **crear, editar, desactivar o eliminar** cuentas de estudiantes, docentes u otros administradores.
+3. Usa el botón **"+ Nuevo Usuario"** para crear una cuenta.
+4. Completa nombre, correo, contraseña temporal y rol (Estudiante / Docente / Administrador).
+5. Toca **"Crear"**.
+
+**Gestión de cursos y matrículas:**
+1. Ve a **"Cursos"** en el panel.
+2. Puedes crear cursos, asignar profesores y matricular o desmatricular estudiantes.
+3. Para matricular estudiantes, entra al curso, ve a la pestaña **"Estudiantes"** y toca **"+ Matricular"**.
+
+**Configuración del sistema:**
+1. Ve a **"Configuración"**.
+2. Aquí puedes ajustar políticas globales como:
+ - Número máximo de intentos en quizzes.
+ - Habilitación/deshabilitación del módulo de IA por curso.
+ - Configuración de notificaciones.
+
+---
+
+# PARTE 4 PREGUNTAS FRECUENTES
+
+**¿Puedo usar Notion Flow sin conexión a internet?**
+Por el momento, Notion Flow requiere conexión a internet para funcionar. Se recomienda tener conexión WiFi o datos móviles al usarla.
+
+**¿Mis apuntes se pueden perder?**
+No. Todos los apuntes se guardan automáticamente en la nube. Puedes acceder a ellos desde cualquier dispositivo.
+
+**¿Cuántas veces puedo presentar un quiz?**
+Depende de lo que haya configurado tu profesor. El número máximo de intentos está visible antes de empezar el quiz.
+
+**¿La IA puede responderme cualquier pregunta?**
+El asistente de IA está diseñado para responder preguntas relacionadas con los temas de tus materias. No responde preguntas fuera del contexto académico.
+
+**¿Qué hago si tengo un problema técnico?**
+Contacta a tu docente o al administrador del sistema en tu institución.
+
+**¿Cómo recupero mi contraseña?**
+En la pantalla de inicio de sesión, toca **"¿Olvidaste tu contraseña?"** e ingresa tu correo. Recibirás un enlace para restablecerla.
+
+---
+
+# PARTE 5 GLOSARIO
+
+| Término | Significado |
+|---|---|
+| **Materia / Curso** | Asignatura a la que estás inscrito (ej. Matemáticas, Español) |
+| **Tema** | Unidad de contenido dentro de una materia |
+| **Recurso** | Archivo o enlace que el profesor adjunta a un tema |
+| **Quiz** | Evaluación de práctica con preguntas |
+| **Intento** | Cada vez que presentas un quiz |
+| **Asistente IA** | Chat con inteligencia artificial para ayudarte a estudiar |
+| **Apunte** | Nota personal que creas para estudiar un tema |
+| **Dashboard** | Panel de resumen con información de tu progreso o el de tus estudiantes |
+
+---
 
 
